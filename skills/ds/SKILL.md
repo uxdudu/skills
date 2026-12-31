@@ -1,6 +1,6 @@
 ---
 name: ds
-description: Routes design system tasks to the installed specialist for colors, typography, foundations, shared components and design-code parity, documentation, token maps, adherence audits, architecture, synchronization, governance, accessibility, tooling, or releases. Use for design system work spanning multiple specialties or when the intended workflow is unclear.
+description: Routes design system tasks to the installed specialist for colors, typography, foundations, shared components and design-code parity, documentation, token maps, adherence audits, architecture, synchronization, governance, accessibility, platform implementation, tooling, or releases. Use for design system work spanning multiple specialties or when the intended workflow is unclear.
 ---
 
 # Design system
@@ -16,6 +16,7 @@ Identify the requested outcome, read project instructions, and load the installe
 | Library-wide synchronization, snapshots, drift, and reconciliation | `ds-sync` |
 | Establish or restructure token architecture, scales, names, modes, and platform contracts | `ds-architecture` |
 | Contribution, ownership, adoption, change review, and AI safeguards | `ds-governance` |
+| Implement or adapt the system for web, native mobile, or hybrid platforms | `ds-platforms` |
 | Select or configure token pipeline, catalog, visual testing, and CI tooling | `ds-tooling` |
 | Component or foundation documentation in code, catalog, and Figma | `ds-docs` |
 | Interactive token dependency and usage map | `ds-tokens-map` |

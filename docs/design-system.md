@@ -12,6 +12,7 @@ A collection of skills for maintaining a design system across different projects
 | `ds-sync` | Compare normalized design and code snapshots and plan library-wide reconciliation |
 | `ds-architecture` | Establish layers, token nomenclature, scales, modes, and platform contracts |
 | `ds-governance` | Establish contribution, ownership, change approvals, adoption, and agent safeguards |
+| `ds-platforms` | Adapt token and component contracts to web, native iOS/Android and hybrid implementations |
 | `ds-tooling` | Choose and configure token generation, documentation catalogs, visual testing, and CI |
 | `ds-release` | Prepare and publish an authorized release using the project’s existing distribution and deployment workflow |
 | `ds-docs` | Document components and foundations: Storybook stories, component documentation, and Figma frames |
@@ -21,7 +22,7 @@ A collection of skills for maintaining a design system across different projects
 
 ## Installation
 
-From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all thirteen specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
+From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all fourteen specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
 
 
 ## Example requests
