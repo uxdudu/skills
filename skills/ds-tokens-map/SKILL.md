@@ -1,8 +1,11 @@
 ---
 name: ds-tokens-map
 description: Generates an interactive map of design tokens — primitives, semantic roles, component tokens, and the files that use each one — with mode switching (light and dark), search, and the full chain down to the resolved value. Use to understand how tokens connect, find unused tokens and broken references, and identify where each color or dimension is applied.
+disable-model-invocation: true
 ---
 # Token map
+
+Generate the library token map only when explicitly requested. A routine token lookup does not require generating a complete map.
 
 The result is a single HTML page with columns for each level (primitives → roles → components → used in). Click a token to see its incoming and outgoing dependency chains, its value in each mode, and the files that use it. Switch the mode at the top; the value and color of each token update.
 

@@ -1,8 +1,11 @@
 ---
 name: ds-sync
 description: Audit design system synchronization across an entire design library and implementation. Compare normalized design and code snapshots for component identity, variants, defaults, token types, aliases, modes, and unmatched items. Use for a library-wide drift assessment, a reviewed reconciliation plan, or post-change sync verification without assuming that design or code is universally authoritative.
+disable-model-invocation: true
 ---
 # Design system synchronization
+
+Run a library-wide synchronization assessment only when explicitly requested; ordinary component work may check its affected contract without launching a full sync.
 
 Use `ds-contracts` to establish a reviewable component contract where the project needs one. A snapshot comparison observes current evidence; a validated contract records intended behavior, and neither by itself proves visual or runtime parity.
 

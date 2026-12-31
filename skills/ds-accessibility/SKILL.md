@@ -14,9 +14,6 @@ Design components and foundations that support different sensory, motor, cogniti
 - Apply WCAG web criteria directly to web content, including hybrid web surfaces. For native applications, consult platform semantics and the relevant accessibility standard, such as [WCAG2ICT guidance](https://www.w3.org/TR/wcag2ict-22/); do not treat CSS pixel thresholds as universal native-platform units.
 - A Figma or token review can identify visual or proposed design issues but cannot verify runtime semantics, keyboard behavior, announcements, or full-page conformance. Report the scope and evidence per check. Do not infer legal compliance or complete conformance from a component or sample.
 
-## Output language
-
-Default to English for generated reports and documentation. Use Portuguese or another language when explicitly requested. Preserve the project's required locale, existing UI labels, and technical identifiers.
 
 ## 1. Measure visual foundations
 

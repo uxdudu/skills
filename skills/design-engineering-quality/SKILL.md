@@ -10,7 +10,7 @@ description: >-
 
 # Design Engineering Quality
 
-Help designers and engineers ship maintainable, accessible interfaces without turning visual work into unplanned changes to application behavior. Fit the codebase rather than imposing a preferred stack.
+Help designers and engineers ship maintainable, accessible interfaces without turning visual work into unplanned changes to application behavior. Fit the codebase rather than imposing a preferred stack. For existing design systems, use the actual public components, variants and semantic tokens; do not recreate them for a screen. If installed, load ds-components for component reuse and composition. Keep this check local to the task rather than starting an unsolicited library-wide audit.
 
 ## 1. Understand the project before changing it
 

@@ -19,6 +19,20 @@ npx skills add uxdudu/skills --skill ds-docs
 
 Use the [Skills CLI](https://github.com/vercel-labs/skills) or copy a skill's entire folder into your agent's project skills directory (`.agents/skills/` for Codex or `.claude/skills/` for Claude Code). Install the linked specialists when using the Design System router.
 
+## Use only what you need
+
+The collection is modular. Install a single specialist, or the full collection and let the router load the relevant instructions progressively. Installing all skills does not mean their entire contents are loaded for every request.
+
+| Mode | Skills |
+| --- | --- |
+| Contextual, automatically eligible | Component reuse, foundation/token work, accessibility, architecture, contracts, documentation, content, tooling, platforms and governance; the agent chooses only what applies. |
+| Explicitly invoked workflow | `ds-audit`, `ds-sync`, `ds-tokens-map`, `ds-release`. These do not launch automatically in supported clients. |
+| Orchestrate multiple specialties | `ds`, including a progressive build from scratch when requested. |
+
+Examples: invoke `ds-sync` to compare Figma and code, `ds-release` for a release, or `ds` to start a complete system. In Claude Code, use the slash command (for example, `/ds-sync`); in Codex CLI, use `$ds-sync`. Explicit selection is also available through supported skill pickers. The collection provides client-specific invocation settings for [Claude Code](https://code.claude.com/docs/en/skills) and [Codex](https://learn.chatgpt.com/docs/build-skills); other agents may not implement these metadata fields.
+
+For day-to-day screen work, the components skill should discover and compose existing public controls and semantic tokens before creating anything. Do not run a full audit, generate a full token map, synchronize a library or release a package simply because the user asked for a screen.
+
 ## Product design & engineering
 
 | Skill | What it does |

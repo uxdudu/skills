@@ -28,6 +28,10 @@ A collection of skills for maintaining a design system across different projects
 From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all seventeen specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
 
 
+## Workflow selection
+
+Invoke an individual skill for a bounded task or `ds` to orchestrate a broader workflow. The four explicit-only workflows are `ds-audit`, `ds-sync`, `ds-tokens-map`, and `ds-release`. Contextual implementation tasks should still verify existing components, semantic tokens, and affected behavior without automatically running a whole-library workflow. See the router for staged system construction.
+
 ## Example requests
 
 - `ds`: "The button loses contrast in dark mode; find out whether it is the theme alias or the component and fix it at the source."

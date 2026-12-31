@@ -1,6 +1,6 @@
 ---
 name: ds
-description: Routes design system tasks to the installed specialist for colors, typography, foundations, shared components and design-code parity, machine-readable contracts, documentation, token maps, adherence audits, architecture, synchronization, governance, research, brand and content, accessibility, platform implementation, tooling, or releases. Use for design system work spanning multiple specialties or when the intended workflow is unclear.
+description: Routes design system tasks to the installed specialist for colors, typography, foundations, shared components and design-code parity, machine-readable contracts, documentation, token maps, adherence audits, architecture, synchronization, governance, research, brand and content, accessibility, platform implementation, tooling, or releases. Use for design system work spanning multiple specialties, constructing a system from scratch, or when the intended workflow is unclear.
 ---
 
 # Design system
@@ -30,3 +30,7 @@ Identify the requested outcome, read project instructions, and load the installe
 In a package checkout, specialists live at `skills/<name>/SKILL.md`. If one is not installed, state the missing skill and how to install it; do not pretend to have executed it.
 
 When a task spans specialties, follow the dependency order. For example, a danger button that loses contrast in dark mode starts with colors; move to components only if the component misuses the token. A mismatch between one Figma variant and the implementation starts with component parity; recurring drift across a library starts with synchronization. Reuse evidence and return one coherent result. Keep audits read-only unless corrections are requested.
+
+## Building or restructuring a complete design system
+
+For a broad request, use [the progressive build workflow](references/build-workflow.md). Load specialists only when the next deliverable needs them. Do not load the entire collection into context. If explicitly requested checks or releases are needed, invoke the named skill through the client; if a client prevents internal invocation of a manual-only skill, provide the exact next command rather than bypassing that behavior. A complete design-system build does not by itself authorize external publication.

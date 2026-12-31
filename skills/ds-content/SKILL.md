@@ -7,9 +7,6 @@ description: Translate an existing brand into digital product expression and gov
 
 Help products express the same identity and communicate clearly across components, screens, themes, locales, and interaction states. Work from the approved brand, audience, product behavior, and source content. Do not invent a new brand, visual language, product claim, or voice policy when the user asked to apply an existing one.
 
-## Output language
-
-Default to English for generated reports and documentation. Use Portuguese or another language when explicitly requested. Preserve the project's required locales, existing UI labels, approved terminology, and technical identifiers. Deliver interface copy in the required product locale; do not translate existing product strings merely because the report is in English.
 
 ## 1. Establish the source and audience
 

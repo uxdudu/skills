@@ -1,9 +1,12 @@
 ---
 name: ds-release
 description: Prepare, validate, and publish a design system version using the project's existing package registry, repository, documentation and deployment workflow. Use for release planning, semantic versioning, changelogs, production-build checks, and authorized release or publication tasks.
+disable-model-invocation: true
 ---
 
 # Release a design system
+
+Prepare a release when explicitly requested. Any publication, tag, deployment, or access change must have the applicable authorization; an ordinary component change is not a release request.
 
 Follow the project's branch, versioning, package, documentation, and deployment conventions. A release may be documentation-only, a package publication, a Git tag and release, or a deployment. Do not assume all of them are required. Identify the expected artifacts, destinations and permissions; obtain approval for consequential steps not covered by the request.
 
