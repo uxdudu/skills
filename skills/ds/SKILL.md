@@ -25,11 +25,12 @@ Identify the requested outcome, read project instructions, and load the installe
 | Interactive token dependency and usage map | `ds-tokens-map` |
 | Product-wide adherence, library health, and AI handoff readiness | `ds-audit` |
 | WCAG accessibility audit, assistive technology, and inclusive interaction | `ds-accessibility` |
+| Migrate existing product consumers to an approved target system | `ds-migrate` |
 | Versioning, changelog, release readiness, and authorized publication | `ds-release` |
 
 In a package checkout, specialists live at `skills/<name>/SKILL.md`. If one is not installed, state the missing skill and how to install it; do not pretend to have executed it.
 
-When a task spans specialties, follow the dependency order. For example, a danger button that loses contrast in dark mode starts with colors; move to components only if the component misuses the token. A mismatch between one Figma variant and the implementation starts with component parity; recurring drift across a library starts with synchronization. Reuse evidence and return one coherent result. Keep audits read-only unless corrections are requested.
+When a task spans specialties, follow the dependency order. For example, a danger button that loses contrast in dark mode starts with colors; move to components only if the component misuses the token. A mismatch between one Figma variant and the implementation starts with component parity; recurring drift across a library starts with synchronization. Reuse evidence and return one coherent result. Keep audits read-only unless corrections are requested. For an explicit product adoption/migration request, use ds-migrate. An unclear whole-product request starts with bounded diagnosis and a proposed plan, never an automatic migration. Distinguish creating a system, replacing legacy consumer implementations, and synchronizing design/code.
 
 ## Building or restructuring a complete design system
 

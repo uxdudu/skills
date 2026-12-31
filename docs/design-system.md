@@ -17,6 +17,7 @@ A collection of skills for maintaining a design system across different projects
 | `ds-content` | Align brand expression, voice, tone, accessible copy and reusable content patterns |
 | `ds-platforms` | Adapt token and component contracts to web, native iOS/Android and hybrid implementations |
 | `ds-tooling` | Choose and configure token generation, documentation catalogs, visual testing, and CI |
+| `ds-migrate` | Plan and carry out explicitly requested incremental product adoption of an existing design system |
 | `ds-release` | Prepare and publish an authorized release using the project’s existing distribution and deployment workflow |
 | `ds-docs` | Document components and foundations: Storybook stories, component documentation, and Figma frames |
 | `ds-tokens-map` | Interactive token map with mode switching, usage by file, unused tokens, and broken references |
@@ -25,12 +26,12 @@ A collection of skills for maintaining a design system across different projects
 
 ## Installation
 
-From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all seventeen specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
+From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all eighteen specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
 
 
 ## Workflow selection
 
-Invoke an individual skill for a bounded task or `ds` to orchestrate a broader workflow. The four explicit-only workflows are `ds-audit`, `ds-sync`, `ds-tokens-map`, and `ds-release`. Contextual implementation tasks should still verify existing components, semantic tokens, and affected behavior without automatically running a whole-library workflow. See the router for staged system construction.
+Invoke an individual skill for a bounded task or `ds` to orchestrate a broader workflow. The five explicit-only workflows are `ds-audit`, `ds-sync`, `ds-tokens-map`, `ds-migrate`, and `ds-release`. Contextual implementation tasks should still verify existing components, semantic tokens, and affected behavior without automatically running a whole-library workflow. See the router for staged system construction.
 
 ## Example requests
 

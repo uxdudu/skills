@@ -55,7 +55,7 @@ Describe how changes pass from editable sources to generated destinations, how a
 
 See [Architecture decision example and migration](references/decisions.md). Treat existing public token paths, component APIs, Figma bindings, variants, and package versions as consumer contracts. Map the old system to the target before renaming or deleting anything.
 
-Start with a pilot slice that exposes key differences in themes, density, accessibility, and platform behavior. Validate each consumer, record measured gaps and unavailable evidence, and adjust architecture before widening the rollout. Preserve compatibility through aliases or adapters where feasible, deprecate with a documented replacement, and schedule removals with owners and a version boundary. Use `ds-audit` for evidence, `ds-release` for release preparation and authorized publication.
+Start with a pilot slice that exposes key differences in themes, density, accessibility, and platform behavior. Validate each consumer, record measured gaps and unavailable evidence, and adjust architecture before widening the rollout. Preserve compatibility through aliases or adapters where feasible, deprecate with a documented replacement, and schedule removals with owners and a version boundary. Use `ds-audit` for evidence, `ds-migrate` for explicitly requested product adoption, and `ds-release` for release preparation and authorized publication.
 
 ## Deliver
 

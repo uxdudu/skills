@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../skills/', import.meta.url));
 const dirs = readdirSync(root, { withFileTypes: true }).filter(d => d.isDirectory());
-const explicit = new Set(['ds-audit', 'ds-sync', 'ds-tokens-map', 'ds-release']);
+const explicit = new Set(['ds-audit', 'ds-sync', 'ds-tokens-map', 'ds-release', 'ds-migrate']);
 test('explicit-only workflows declare Claude and Codex invocation policies', () => {
   for (const { name } of dirs) {
     const file = readFileSync(resolve(root, name, 'SKILL.md'), 'utf8');
@@ -24,4 +24,14 @@ test('router references every design system specialist without duplicating names
 test('standalone core reuse and full build references are packaged', () => {
   assert.ok(existsSync(resolve(root, 'ds-components/references/composition.md')));
   assert.ok(existsSync(resolve(root, 'ds/references/build-workflow.md')));
+});
+
+test('migration is an independent, opt-in adoption workflow with a packaged record', () => {
+  const file = readFileSync(resolve(root, 'ds-migrate/SKILL.md'), 'utf8');
+  assert.match(file, /\*\*Plan\*\* \(default\)/);
+  assert.match(file, /Do not edit application code/);
+  assert.match(file, /only when the user requests implementation/);
+  assert.ok(existsSync(resolve(root, 'ds-migrate/references/migration-record.md')));
+  const workflow = readFileSync(resolve(root, 'ds/references/build-workflow.md'), 'utf8');
+  assert.match(workflow, /Optional adoption \| ds-migrate/);
 });

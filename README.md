@@ -26,7 +26,7 @@ The collection is modular. Install a single specialist, or the full collection a
 | Mode | Skills |
 | --- | --- |
 | Contextual, automatically eligible | Component reuse, foundation/token work, accessibility, architecture, contracts, documentation, content, tooling, platforms and governance; the agent chooses only what applies. |
-| Explicitly invoked workflow | `ds-audit`, `ds-sync`, `ds-tokens-map`, `ds-release`. These do not launch automatically in supported clients. |
+| Explicitly invoked workflow | `ds-audit`, `ds-sync`, `ds-tokens-map`, `ds-migrate`, `ds-release`. These do not launch automatically in supported clients. |
 | Orchestrate multiple specialties | `ds`, including a progressive build from scratch when requested. |
 
 Examples: invoke `ds-sync` to compare Figma and code, `ds-release` for a release, or `ds` to start a complete system. In Claude Code, use the slash command (for example, `/ds-sync`); in Codex CLI, use `$ds-sync`. Explicit selection is also available through supported skill pickers. The collection provides client-specific invocation settings for [Claude Code](https://code.claude.com/docs/en/skills) and [Codex](https://learn.chatgpt.com/docs/build-skills); other agents may not implement these metadata fields.
@@ -63,6 +63,7 @@ Start with [DS](skills/ds/SKILL.md) for multi-step work, or install a specialty 
 | [DS Content](skills/ds-content/SKILL.md) | Translate brand identity, voice, tone and reusable content patterns into system contracts. |
 | [DS Platforms](skills/ds-platforms/SKILL.md) | Adapt shared token and component contracts to web, native and hybrid implementations. |
 | [DS Tooling](skills/ds-tooling/SKILL.md) | Choose and configure token generation, catalogs, visual review, and CI tooling. |
+| [DS Migrate](skills/ds-migrate/SKILL.md) | Plan and execute explicitly requested incremental adoption of an existing design system in products. |
 | [DS Release](skills/ds-release/SKILL.md) | Prepare, validate and publish releases through the project's existing workflow. |
 
 Read the [Design System guide](docs/design-system.md) for examples and more detail.
@@ -73,6 +74,7 @@ Read the [Design System guide](docs/design-system.md) for examples and more deta
 | --- | --- |
 | Create or restructure the system | `ds` → research, architecture, foundations, platform and component contracts. |
 | Consume it in everyday UI work | `ds-components` → find a component or screen template by purpose, reuse public tokens and components, verify the affected interface. |
+| Migrate a legacy product | `ds-migrate` → inventory, readiness, pilot, reviewed adoption waves and regression evidence. |
 | Govern and improve it | `ds-governance` → capture genuine gaps; explicitly invoke audit, synchronization or release when needed. |
 
 ## Make a design system agent-ready
@@ -113,7 +115,7 @@ The [DS Sync comparator](skills/ds-sync/references/snapshots.md) includes synthe
 
 ## Development
 
-The collection contains 21 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
+The collection contains 22 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
 
 Run the tests for the Design System tools:
 
@@ -132,3 +134,5 @@ We use public design system work as references, including [Southleft’s DS Audi
 ## Author
 
 [Eduardo Amaral](https://eduardoamaral.me) · Product Design & Design Engineering
+
+[design.how](https://github.com/arla6ka/design.how) is a further reference for staged adoption, regression checks and evidence-based component documentation. The workflows here are independently written and adapt to the consumer’s existing platform, tools and permissions.

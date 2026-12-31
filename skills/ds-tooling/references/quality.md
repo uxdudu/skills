@@ -23,6 +23,12 @@ Add checks at the narrowest useful scope, using the project's existing CI and la
 
 Pin dependencies through the project's lockfile, use a consistent runner/environment, and fail honestly when a required verification cannot run. Use protected branches, minimum permissions, and approved secret storage; do not expose project or customer data in logs, screenshots or hosted artifacts. [GitHub Actions](https://docs.github.com/en/actions/get-started/understand-github-actions) is one CI option, not a prerequisite. Reuse the existing CI provider when it fits. Keep fast checks on ordinary changes and use broader checks for shared dependencies or releases where risk and execution cost warrant it.
 
+## Prove that a gate detects regressions
+
+When adding a rule, include a small known-good fixture and a deliberately nonconforming fixture. Verify that the rule accepts the first and rejects the second. Prefer a disposable test fixture rather than planting a violation in live product source. Review the false-positive cases before making the rule blocking. If the checker is incomplete, label the coverage; do not equate syntax detection with design-system conformity.
+
+When a legacy baseline prevents an immediate zero-violation gate, record existing exceptions with scope, rationale, owner and removal condition. Block new violations and review reductions to the exception set; keep identity stable so renames do not hide regressions. Do not remove valid exceptions solely to lower a count. Compare like-for-like inventory scope and distinguish counts of occurrences, files and unique rules. Changes to gates and exceptions should be reviewable.
+
 ## Integrate publication with the existing workflow
 
 CI validates artifacts. A review preview lets people inspect a candidate. A release versions and distributes intended artifacts. A live deployment updates a hosted environment. These are different actions.

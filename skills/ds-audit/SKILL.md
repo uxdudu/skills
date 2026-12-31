@@ -35,6 +35,8 @@ node scripts/scan-code.mjs --tokens <sources...> --src <directory> --components 
 
 The scanner searches for literal colors, spacing values, radii, shadows, and font sizes in CSS, SCSS, Vue, Svelte, HTML, and JSX inline styles, and suggests a corresponding token. It also searches for HTML elements covered by the design system (`button`, `input`, `select`, `textarea`, `dialog`, `table`) and locally redefined components that share a name with a design system component. Each finding includes the file, line number, what was found, and what to use instead. A value identical to an existing token has high priority; a close match has medium priority and requires confirmation, because the design may be correct and a token may be missing.
 
+Treat scanner suggestions as candidates, not automatic replacements. A numerically identical token may represent the wrong semantic role. For review, classify each occurrence against the relevant property, role and resolved values in supported modes: exact semantic match, compatible candidate requiring approval, ambiguous candidates, or unresolved gap. Include all plausible semantic candidates when necessary, especially when multiple tokens resolve to the same value. The existing lightweight scanner is not a full parser or a semantic classifier; verify its candidates with the declared source and actual call site before changing code. If sources, mode resolution or context are incomplete, say so. This classification does not change the scanner's existing scoring behavior.
+
 For a published page, read the computed styles in the browser and add the findings in the same format. For Figma, follow [figma.md](references/figma.md).
 
 ## 3. Calculate the score

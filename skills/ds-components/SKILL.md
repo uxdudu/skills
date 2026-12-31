@@ -22,6 +22,8 @@ For every UI implementation in an existing system, inspect its public component 
 | Audit equivalence between a design library and its implementation | [Design-to-code parity](references/parity.md) |
 | Align both design and code | Establish discrepancies using the parity workflow, then apply the implementation workflow only to the authorized sources |
 
+When changing a shared primitive, compare representative legacy consumers with the proposed API, including meaningful slots/parts, defaults, required/disabled/error/pending behavior, focus and localization. Document gaps before broad adoption; use ds-migrate for explicitly requested product-wide migration.
+
 For a read-only audit, do not silently change either artifact. Record the version, scope and evidence before comparing. If the design and code disagree, identify which source governs each dimension rather than assuming either is always authoritative.
 
 ## Related skills

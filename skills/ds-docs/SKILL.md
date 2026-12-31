@@ -24,6 +24,10 @@ Do not write changelogs, versions, or release notes. Those belong to `ds-release
 5. **Figma.** If Figma documentation is in scope, use the project’s documentation pattern and link to the code catalog when available. See [figma.md](references/figma.md).
 6. **Verify.** Run the supported catalog, open the affected stories, and check links and console. For Figma changes, capture screenshots of changed frames. Confirm the documentation is consistent across the surfaces actually in scope.
 
+## Trace documentation to evidence
+
+For an API, variant, token or accessibility claim, include a source reference at the appropriate granularity (public type/export, implementation, story, Figma mapping or observed interaction). Include representative real or explicitly planned use cases when available. Usage guidance should explain a condition, recommended action, rationale and a concrete misuse or counterexample. Mark inferred claims as such and surface unresolved conflicts and known defects; do not invent examples, variants or guarantees to fill a template. Keep scope local to the documentation request.
+
 ## Writing rules
 
 Use short, direct sentences in everyday language for people who design and implement screens. Keep the copy concise: explain what the component is and when to use it, leaving technical details to the API table. Avoid promotional language. Code terminology belongs in the API and component description, not in the frames.

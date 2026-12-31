@@ -33,7 +33,7 @@ Build a local, searchable index of validated contracts:
 node scripts/index.mjs examples/action-button.json --query "save draft"
 ```
 
-The index lists matches by declared purpose and use cases. Consult avoid cases, lifecycle and public mapping status before selecting a component; treat proposed and unknown mappings as gaps rather than live pointers. It validates contract structure, not runtime behavior or current library availability. See [the discovery index guide](references/format.md#discovery-index). Share only information authorized for the intended audience.
+The index lists matches by declared purpose and use cases. Consult avoid cases, lifecycle and public mapping status before selecting a component; treat proposed and unknown mappings as gaps rather than live pointers. It validates contract structure, not runtime behavior or current library availability. The index is lexical, not a semantic search engine. For a request in a different language or with different wording, also try the canonical terms in the contracts and inspect relevant declared use cases and actual exports. A query with no matches is not proof that a reusable component is absent. See [the discovery index guide](references/format.md#discovery-index). Share only information authorized for the intended audience.
 
 ## Apply and verify only with approval
 

@@ -11,6 +11,7 @@ For a request to create or substantially restructure a complete design system, u
 | Document and enable | ds-docs, ds-content, ds-governance | Consumer docs, agent entry points, examples, ownership and change gates |
 | Verify the pilot | ds-accessibility, ds-platforms, ds-tooling | Runtime behavior, design and platform evidence, tests and unresolved gaps |
 | Optional diagnostic | ds-audit, ds-sync, ds-tokens-map | Explicitly requested adherence/health audit, drift comparison or token map |
+| Optional adoption | ds-migrate | Explicitly requested adoption plan or authorized migration in verified slices |
 | Optional release | ds-release | Explicitly requested release plan, validation and authorized publication |
 
 For incremental work, start at the relevant stage. Do not redesign the system or require all prior deliverables for a small component change. Conversely, a new architecture without a pilot should be labeled proposed rather than proven.
