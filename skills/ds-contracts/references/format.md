@@ -51,3 +51,16 @@ node scripts/validate.mjs path/to/a.json path/to/b.json
 ```
 
 Exit 0: structurally valid; unresolved claims can remain. Exit 2: malformed input or validation errors; review the JSON output. Component IDs must be unique across the supplied files (validate a single selected revision per component). The validator does not access design files, read component code, prove accessibility compliance, validate token existence in an external registry, or execute changes.
+
+## Discovery index
+
+```bash
+node scripts/index.mjs examples/action-button.json
+node scripts/index.mjs examples/action-button.json --query "save draft"
+```
+
+The standalone read-only index validates all input contracts before indexing them. It emits stable component IDs and revisions, lifecycle, purpose, use and avoid cases, surface status and unresolved claims, plus a deterministic term-to-ID lookup drawn from the component name, purpose and use cases. Optional query matches are ordered by the number of exact normalized query terms present, then by stable ID; they are not a semantic recommendation or proof of suitability. Read each component's use and avoid cases and contract before selection, especially if a component is retired, draft, or incompletely mapped. No result means no matching declared term, not that a component does not exist.
+
+For code pointers only `package`, `export`, and `adapter` fields are included; for design only `componentKey`, `nodeId`, `fileKey`, and `library` are included. Other pointer fields (including private source paths) and evidence contents are not indexed. Treat selected inputs and these allowlisted values as intended for the target audience; verify sharing permission separately before publishing any generated index.
+
+Each pointer is labeled `observed` or `proposed`; pointers declared `unknown` are omitted. The surface summary is `observed`, `proposed`, `unknown`, or `mixed`, based solely on its declared mappings. An observed mapping requires evidence records to pass contract validation, but the index does not inspect those records or verify current imports, design file access, library publication, or parity. Use independent verification before treating the pointer as live. A draft contract remains a draft regardless of its mapping status.

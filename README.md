@@ -67,13 +67,21 @@ Start with [DS](skills/ds/SKILL.md) for multi-step work, or install a specialty 
 
 Read the [Design System guide](docs/design-system.md) for examples and more detail.
 
+## Create, consume, and govern a design system
+
+| Journey | Start here |
+| --- | --- |
+| Create or restructure the system | `ds` → research, architecture, foundations, platform and component contracts. |
+| Consume it in everyday UI work | `ds-components` → find a component or screen template by purpose, reuse public tokens and components, verify the affected interface. |
+| Govern and improve it | `ds-governance` → capture genuine gaps; explicitly invoke audit, synchronization or release when needed. |
+
 ## Make a design system agent-ready
 
 1. Use DS Architecture to define token roles, naming, modes and platform boundaries.
 2. Use DS Contracts and DS Docs to record component APIs, anatomy, states, composition and usage.
-3. Give agents an explicit project entry point with approved imports, source-of-truth paths and examples (DS Governance).
+3. Give agents an explicit project entry point with approved imports, source-of-truth paths, a contract-derived discovery catalog and examples (DS Contracts and DS Governance).
 4. Verify design-code alignment with DS Sync and readiness/adherence with DS Audit and DS Accessibility.
-5. Ship through the existing tooling and release workflow, with evidence from checks.
+5. Ship through the existing tooling and release workflow, with evidence from checks and a reviewable list of genuine gaps.
 
 ## Example requests
 
@@ -119,7 +127,7 @@ For behavioral evaluation of agents, see the [evaluation protocol](docs/evaluati
 
 ## Related work
 
-We use public design system work as references, including [Southleft’s DS Audit](https://github.com/southleft/ds-audit), [Figmalint](https://github.com/southleft/figmalint), and [DS Contracts](https://dscontracts.pages.dev/). These are independent tools; the skills here are original guidance and examples, not wrappers or forks of those projects. DS Contracts is a candidate format in public beta, not a formal standard.
+We use public design system work as references, including [Southleft’s DS Audit](https://github.com/southleft/ds-audit), [Figmalint](https://github.com/southleft/figmalint), and [DS Contracts](https://dscontracts.pages.dev/). We also draw on [Nayara Marques’s AI-ready design system case study](https://nayaramarques.com/design-system) and its [public framework](https://github.com/nayyymarques-eng/ai-ready-design-system) for the relationship between contracts, screen templates, verification and contribution triage. These are independent tools and approaches; the skills here are original guidance and examples, not wrappers or forks. DS Contracts is a candidate format in public beta, not a formal standard.
 
 ## Author
 

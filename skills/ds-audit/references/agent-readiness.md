@@ -51,6 +51,14 @@ Separate deterministic observations (bindings, inventory, package resolution, li
 
 Before using an external model, hosted plugin, remote endpoint or connector, verify the approved provider, data boundaries, minimum necessary content, credential handling, and project privacy requirements. A local plugin audit and optional AI-generated descriptions may have different data flows. Use deterministic/local inspection without external AI if authorization is absent; never send private designs, code, customer information, or secrets without appropriate authority.
 
+### Trace each check to a source
+
+For repeatable reviews, assign stable identifiers to project-specific rules and checks (for example, `LIB-EXPORT-01` or `UI-FOCUS-02`), or use an existing project identifier. A rule defines the expected contract; a check defines how to observe that rule in a specific artifact or environment. Preserve links between rules, component contracts, checks and results so maintainers can reproduce a finding and update the rule when the contract changes.
+
+Record the rule/check ID, source and version, applicable target/state, method (static, runtime, manual or qualitative), actual evidence, expected result, observed status and any approved exception. For automated checks, include the command/rule version and output location. For visual or runtime checks, include the inspected revision, route or component, environment and reproducible observation. A skipped check, inferred intent or unreviewed AI suggestion is not equivalent to a verified pass.
+
+Example: `LIB-EXPORT-01 | Public package manifest and component contract @ inspected commit | StatusBadge / web build | package import smoke test | exported symbol resolves | observed import succeeds | pass`. The identifier is project-specific and the evidence is illustrative. Use traceability to explain results; do not add a new grade, weight or score merely because IDs have been assigned.
+
 ## 5. Optional library-health rubric
 
 Use a separate rubric with the same documented population, version, rules, categories, and weights over time. This is distinct from the product-adherence score in this skill; do not combine them or reuse product-adherence weighting for library health.

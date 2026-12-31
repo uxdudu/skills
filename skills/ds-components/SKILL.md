@@ -16,6 +16,7 @@ For every UI implementation in an existing system, inspect its public component 
 | Requested outcome | Read |
 | --- | --- |
 | Build a product screen or new composition out of existing components | [Composition and reuse](references/composition.md) |
+| Choose, document or validate a reusable screen template (collection, detail, form or overview) | [Screen templates](references/screen-templates.md) |
 | Create, fix, or evolve a shared component, variant, or composition | [Implementation](references/implementation.md) |
 | Define anatomy, variants, state matrices and patterns for controls, forms, cards, overlays, or feedback | [Component patterns](references/patterns.md) |
 | Audit equivalence between a design library and its implementation | [Design-to-code parity](references/parity.md) |

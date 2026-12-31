@@ -25,6 +25,16 @@ node scripts/validate.mjs examples/action-button.json
 
 Validate one or multiple files to catch inconsistent values, duplicate identities, unrecognized references, missing mapping evidence, and invalid version/type declarations. Read validation issues as structural findings, not proof of parity. A valid contract can still contain unknown or draft fields and has not been verified against a live component merely because the script passed.
 
+## Discover reusable components
+
+Build a local, searchable index of validated contracts:
+
+```bash
+node scripts/index.mjs examples/action-button.json --query "save draft"
+```
+
+The index lists matches by declared purpose and use cases. Consult avoid cases, lifecycle and public mapping status before selecting a component; treat proposed and unknown mappings as gaps rather than live pointers. It validates contract structure, not runtime behavior or current library availability. See [the discovery index guide](references/format.md#discovery-index). Share only information authorized for the intended audience.
+
 ## Apply and verify only with approval
 
 Recommend fixes to the contract and its associated implementation/design. If the user explicitly approves changes, follow the project workflow. Do not automatically modify or publish code, design nodes, token identities, or mappings. Verify the observed source after each change and update evidence. Use the synchronization audit when the user needs library-wide drift evidence.

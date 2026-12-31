@@ -69,6 +69,58 @@ Provide small runnable examples for common compositions, including default, load
 6. Document the evidence, affected consumers and unresolved decisions. If a required tool or library is unavailable, use ds-tooling to identify supported alternatives and report the remaining gap; do not invent test results or bypass protections.
 7. Route contribution review through the project's normal governance and release process. A passing check or accepted design decision does not authorize publication, deployment, permission changes or external communication.
 
+## Capture and review local experiments and genuine gaps
+
+An agent should exhaust approved components, variants, compositions and semantic tokens before proposing a new design system capability. If an existing component can serve the same need, reuse it; avoid treating an unfamiliar API as a missing API.
+
+A project may explicitly allow isolated local experimentation to explore genuine gaps. Keep candidates in the authorized feature or prototype boundary, use existing compatible primitives and tokens, and do not export or present them as shared library components before the appropriate owner decides. If experimentation is not authorized, document the requested outcome and await the decision rather than adding code or design definitions.
+
+For each proposed refinement or candidate, capture the following in the team's approved local record format:
+
+- Purpose, user need and affected component, composition or flow.
+- Existing comparable contracts or variants inspected, and evidence of why they cannot satisfy the need.
+- Existing token roles and components used, any genuinely missing semantic role, and how the candidate avoids bypassing the supported system.
+- Scope and known affected screens, modes, states, platforms and consumers.
+- Candidate artifact/version, relevant screenshots or runtime evidence, validation results, and unknowns.
+- Proposed classification, accountable review role, current status and next decision.
+
+Distinguish these outcomes during review:
+
+| Finding | Decision |
+| --- | --- |
+| Existing capability meets the need | Use the canonical API and remove the unnecessary duplicate or workaround. |
+| Existing rule or contract was violated without a genuine missing capability | Fix the nonconforming usage; do not classify it as a new component opportunity. |
+| A legitimate product-specific composition serves only the local feature | Keep it local with documented ownership and scope; continue to reuse approved shared building blocks. |
+| A real, repeated or sufficiently justified cross-product capability gap exists | Propose promotion or refinement of the shared contract with compatibility, accessibility, token usage, design/code counterparts, docs and adoption review. |
+| Evidence is insufficient, or the owning team has not decided | Keep the proposal pending and mark unresolved checks; do not promote by default. |
+
+A useful synthetic record might look like this (field names and identifiers are illustrative, not mandated schema):
+
+~~~yaml
+id: GAP-EXAMPLE-001
+purpose: Allow users to review a long-lived device connection state.
+existing_candidates:
+  - component: StatusBadge
+    checked: Public contract and supported states
+    why_insufficient: Represents a label but cannot convey the required progress history.
+  - component: ActivityList
+    checked: Existing supported composition and example contexts
+    why_insufficient: Does not support this compact single-device timeline without losing necessary detail.
+candidate: Feature-local ConnectionHistory composition
+scope: Device details screen only
+affected_states: [connecting, connected, failed]
+tokens_used: [surface-subtle, text-secondary, action-focus]
+missing_token_roles: []
+evidence: Local runtime preview; keyboard check completed; consumer adoption unknown.
+status: Pending review
+decision_owner: Design system maintainer
+next_decision: Keep as a local composition, adapt an existing pattern, or propose shared promotion.
+~~~
+
+Write records only inside the approved workspace and link to verifiable artifacts. Do not file external issues automatically, publish candidates, change permissions, or merge into the design library solely because an experiment passed its checks. Follow the contribution review, approval and release process. A prototype's permission to experiment is not permission to change shared contracts or ship it.
+
+As further reading, [Nayara Marques's public design system case study](https://nayaramarques.com/design-system) illustrates treating new AI-assisted parts as reviewable candidates. Adapt the principle to the actual project's authorities, tooling and existing contracts rather than adopting its implementation or conventions wholesale.
+
 ## Deliver and maintain
 
 Return an agent-readiness assessment listing discoverability, authority, stable contracts, example coverage, automated checks, boundary gaps and owner decisions. Propose concise entry-point changes and verifiable catalog/contract improvements; implement only the authorized files. Test the workflow on a representative UI task against actual project artifacts and verify whether the agent selected approved components and tokens rather than merely describing the desired rules.
