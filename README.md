@@ -17,6 +17,7 @@ Or install one skill at a time:
 ```bash
 npx skills add uxdudu/skills --skill design-critique
 npx skills add uxdudu/skills --skill design-engineering-quality
+npx skills add uxdudu/skills --skill idiomatic-ui-code
 ```
 
 You can also copy the individual skill folder, including its references, to your agent's project skills directory (for example, `.agents/skills/` in Codex or `.claude/skills/` in Claude Code).
@@ -27,12 +28,14 @@ You can also copy the individual skill folder, including its references, to your
 | --- | --- |
 | [Design Critique](skills/design-critique/SKILL.md) | Reviews interfaces against UX principles, accessibility and visual consistency, delivering prioritized improvements. |
 | [Design Engineering Quality](skills/design-engineering-quality/SKILL.md) | Helps design and engineering teams implement and review maintainable frontend code, reuse design systems and protect existing behavior. |
+| [Idiomatic UI Code](skills/idiomatic-ui-code/SKILL.md) | Writes and reviews frontend code using the conventions of the project’s framework, with guidance for component libraries and adapters. |
 
 ## Example prompts
 
 - "Review this screen using Design Critique and prioritize the issues."
 - "Use Design Engineering Quality to adjust this component without changing its behavior."
 - "Review this UI pull request for component reuse, accessibility, code quality and regression risk."
+- "Review this component using Idiomatic UI Code. Simplify the implementation while preserving the public API."
 
 ## Repository structure
 
@@ -45,6 +48,10 @@ skills/
     references/
       architecture.md
       review.md
+  idiomatic-ui-code/
+    SKILL.md
+    references/
+      frameworks.md
 docs/
   figma-design.md
 ```
