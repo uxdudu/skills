@@ -22,6 +22,7 @@ For a read-only audit, do not silently change either artifact. Record the versio
 
 - Component and foundation documentation across supported surfaces: `ds-docs`.
 - Product-wide design system adherence and scoring: `ds-audit`.
+- Machine-readable component API, anatomy, states and token contracts: `ds-contracts`.
 - Library-wide snapshot drift and reconciliation: `ds-sync`.
 - Changes to token definitions and foundations: `ds-colors`, `ds-typography`, or `ds-foundations`.
 - Cross-cutting accessibility and WCAG verification: `ds-accessibility`.

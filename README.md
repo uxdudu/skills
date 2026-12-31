@@ -1,6 +1,8 @@
-# Skills for Product Designers
+# Design System Skills for AI Agents
 
-A collection of agent skills by [Eduardo Amaral](https://eduardoamaral.me) for designing, building, reviewing, and maintaining digital products. Built on the [Agent Skills](https://agentskills.io/specification) format, with guidance that adapts to each project's existing tools and conventions.
+A collection of [Agent Skills](https://agentskills.io/specification) by [Eduardo Amaral](https://eduardoamaral.me) to help AI agents create, consume, audit, and maintain design systems. The skills are designed to work with a project’s existing language, framework, tools, and source-of-truth conventions.
+
+Make the system understandable to people and agents: expose semantic tokens, component contracts, examples, supported states and composition rules. Ground changes in actual design and code, and verify them before shipping.
 
 ## Install
 
@@ -35,6 +37,7 @@ Start with [DS](skills/ds/SKILL.md) for multi-step work, or install a specialty 
 | [DS Typography](skills/ds-typography/SKILL.md) | Audit and evolve text scales, fonts, readability and typography tokens. |
 | [DS Foundations](skills/ds-foundations/SKILL.md) | Audit borders, radii, spacing, elevation, layout, icons, imagery, and motion. |
 | [DS Components](skills/ds-components/SKILL.md) | Evolve shared components and verify individual design-code contracts. |
+| [DS Contracts](skills/ds-contracts/SKILL.md) | Describe machine-readable component contracts for reliable agent consumption and validation. |
 | [DS Sync](skills/ds-sync/SKILL.md) | Track drift across design and code snapshots, with evidence and a reviewable reconciliation plan. |
 | [DS Docs](skills/ds-docs/SKILL.md) | Document components and foundations across code, catalogs and Figma. |
 | [DS Tokens Map](skills/ds-tokens-map/SKILL.md) | Visualize token dependencies, modes and usage in an interactive report. |
@@ -48,6 +51,14 @@ Start with [DS](skills/ds/SKILL.md) for multi-step work, or install a specialty 
 
 Read the [Design System guide](docs/design-system.md) for examples and more detail.
 
+## Make a design system agent-ready
+
+1. Use DS Architecture to define token roles, naming, modes and platform boundaries.
+2. Use DS Contracts and DS Docs to record component APIs, anatomy, states, composition and usage.
+3. Give agents an explicit project entry point with approved imports, source-of-truth paths and examples (DS Governance).
+4. Verify design-code alignment with DS Sync and readiness/adherence with DS Audit and DS Accessibility.
+5. Ship through the existing tooling and release workflow, with evidence from checks.
+
 ## Example requests
 
 - "Audit the checkout against our design system and prioritize fixes."
@@ -56,6 +67,8 @@ Read the [Design System guide](docs/design-system.md) for examples and more deta
 - "Build a token map and highlight broken or unused aliases."
 - "Compare the design library and code snapshots, and prepare a reconciliation plan."
 - "Choose a token naming convention and define how our themes and scales fit together."
+- "Make our component library discoverable for AI coding agents without introducing new primitives."
+- "Create and validate machine-readable contracts for the existing Button and TextField."
 - "Improve this component's UI without changing its data flow."
 
 ## Report examples
@@ -76,7 +89,7 @@ The [DS Sync comparator](skills/ds-sync/references/snapshots.md) includes synthe
 
 ## Development
 
-The collection contains 18 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
+The collection contains 19 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
 
 Run the tests for the Design System tools:
 
@@ -85,6 +98,10 @@ node --test tests/*.test.mjs
 ```
 
 The [older Figma export guide](docs/figma-design.md) is retained as a separate reference. It may require updated tool names in newer integrations.
+
+## Related work
+
+We use public design system work as references, including [Southleft’s DS Audit](https://github.com/southleft/ds-audit), [Figmalint](https://github.com/southleft/figmalint), and [DS Contracts](https://dscontracts.pages.dev/). These are independent tools; the skills here are original guidance and examples, not wrappers or forks of those projects. DS Contracts is a candidate format in public beta, not a formal standard.
 
 ## Author
 

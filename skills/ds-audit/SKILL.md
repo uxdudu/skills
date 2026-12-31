@@ -1,12 +1,19 @@
 ---
 name: ds-audit
-description: Audits a product (code, page, or design file) for adherence to its design system and returns a score from 0 to 100, with a table showing where to make corrections. Compares against a declared source of truth, such as the design system's tokens, components, and variants, or Figma. Use to assess how closely a screen or project follows the design system and where improvements are needed.
+description: Audits a product (code, page, or design file) for adherence to its design system and returns a score from 0 to 100, with a table showing where to make corrections. Compares against a declared source of truth, such as the design system's tokens, components, and variants, or Figma. Use to assess how closely a screen or project follows the design system and where improvements are needed. Also evaluates design-system library health and AI-assisted handoff readiness as a separate review, with optional evidence-based scoring.
 ---
 # Design system adherence audit
 
 Answer two questions: how closely does this product follow its design system, and where should it be corrected? Return an overall score from 0 to 100, scores by category, and a table with the file and line number, what was found, what to use instead, and the priority.
 
-This skill only measures and reports how products consume the declared system. To compare the system’s design and code definitions library-wide, use `ds-sync`. To make corrections, use `ds-colors`, `ds-typography`, `ds-foundations`, or `ds-components`; the latter also handles component-level design-code parity.
+This skill measures and reports without changing design or code. To compare the system’s design and code definitions library-wide, use `ds-sync`. To make corrections, use `ds-colors`, `ds-typography`, `ds-foundations`, or `ds-components`; the latter also handles component-level design-code parity.
+
+## Choose the audit
+
+- **Product adherence:** Follow the scoring workflow below to compare product consumption against an established design system.
+- **Library health and AI handoff readiness:** Follow [agent-readiness.md](references/agent-readiness.md) to inspect the design library and code package themselves, including structured Figma metadata, live evidence, implementation mappings, tooling, and agent-facing guidance. Keep this separate from the product-adherence score; do not use the scanner below as a general library-health grade.
+
+Default to English for generated findings and reports; use Portuguese or another language when explicitly requested. Preserve the project's required locale, existing UI labels, and technical identifiers.
 
 ## 1. Declare the source of truth
 

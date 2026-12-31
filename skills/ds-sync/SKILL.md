@@ -4,6 +4,8 @@ description: Audit design system synchronization across an entire design library
 ---
 # Design system synchronization
 
+Use `ds-contracts` to establish a reviewable component contract where the project needs one. A snapshot comparison observes current evidence; a validated contract records intended behavior, and neither by itself proves visual or runtime parity.
+
 Produce an inventory of known differences, confirmed matches, unmatched items, and unknowns across the selected library and implementation. A synchronization audit is read-only unless the user separately requests specific changes.
 
 ## 1. Establish scope and authority

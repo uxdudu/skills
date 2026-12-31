@@ -1,0 +1,63 @@
+{
+  "format": "portable-component/0.1",
+  "identity": { "id": "example.action-button", "name": "ActionButton", "version": "0.1.0" },
+  "lifecycle": "draft",
+  "intent": {
+    "purpose": "Starts an explicit user action.",
+    "useCases": ["Save a draft", "Confirm a form"],
+    "avoidCases": ["Linking to another page without submitting or changing data"]
+  },
+  "interface": {
+    "inputs": [
+      { "id": "tone", "kind": "enum", "required": false, "options": ["primary", "secondary"], "default": "primary" },
+      { "id": "disabled", "kind": "boolean", "required": false, "default": false },
+      { "id": "label", "kind": "string", "required": true },
+      { "id": "leadingIcon", "kind": "slot", "required": false },
+      { "id": "onActivate", "kind": "event", "required": false }
+    ],
+    "parts": [
+      { "id": "root", "kind": "element", "description": "Interactive button surface" },
+      { "id": "label", "kind": "element", "description": "Visible action label" },
+      { "id": "leadingIcon", "kind": "slot", "description": "Optional decorative icon" }
+    ]
+  },
+  "stateCases": [
+    { "id": "disabled", "conditions": [{ "input": "disabled", "equals": true }], "affects": ["root", "label"], "behavior": "Prevents activation." }
+  ],
+  "tokenRoles": [
+    { "id": "surface.base", "token": "color.action.primary", "type": "color" },
+    { "id": "surface.disabled", "token": "color.action.disabled", "type": "color" },
+    { "id": "label.base", "token": "color.action.onPrimary", "type": "color" }
+  ],
+  "bindings": [
+    { "part": "root", "role": "surface.base", "property": "background-color" },
+    { "part": "root", "role": "surface.disabled", "property": "background-color", "case": "disabled" },
+    { "part": "label", "role": "label.base", "property": "color" }
+  ],
+  "a11y": [
+    { "id": "name", "statement": "Provide an accessible name that describes the action.", "status": "proposed", "affects": ["root", "label"] },
+    { "id": "keyboard", "statement": "Support native keyboard activation and visible focus.", "status": "proposed", "affects": ["root"] }
+  ],
+  "composition": {
+    "allowed": ["Text plus an optional decorative leading icon"],
+    "prohibited": ["Nested interactive controls"]
+  },
+  "surfaceLinks": [
+    {
+      "id": "example-web",
+      "surface": "code",
+      "status": "proposed",
+      "pointer": { "package": "@example/ui", "export": "ActionButton", "path": "src/action-button.tsx" },
+      "evidence": []
+    },
+    {
+      "id": "example-design",
+      "surface": "design",
+      "status": "unknown",
+      "evidence": []
+    }
+  ],
+  "unknowns": [
+    { "id": "library-id", "field": "surfaceLinks.example-design", "reason": "No live design library is associated with this synthetic example." }
+  ]
+}

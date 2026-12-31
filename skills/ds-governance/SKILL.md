@@ -47,7 +47,7 @@ For token proposals, search existing semantics before introducing a new name. De
 
 ## 4. Apply review gates, including AI-assisted work
 
-Use the same acceptance bar regardless of whether a change was authored by a person or assisted by AI. AI output is a proposal; it does not grant decisions, permissions, or design authority.
+Use the same acceptance bar regardless of whether a change was authored by a person or assisted by AI. AI output is a proposal; it does not grant decisions, permissions, or design authority. Read [Agent-ready workflow](references/agent-workflow.md) when the task involves making project instructions, component/token contracts, examples, and verification discoverable to coding or design agents.
 
 Require evidence proportionate to the change: reuse of approved existing components and tokens, coherent public contracts, matching design and implementation, accessibility checks, relevant runtime or visual tests, impact assessment, migration/docs when required, and human review when project policy requires it.
 
