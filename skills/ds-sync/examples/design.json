@@ -1,0 +1,11 @@
+{
+  "source": { "name": "Synthetic design", "revision": "d1", "capturedAt": "2026-01-10T00:00:00Z", "scope": "Example library", "complete": { "components": true, "tokens": true } },
+  "components": [
+    {"id":"design:button","name":"Button","properties":{"size":{"type":"enum","values":["small","large"],"default":"small"},"disabled":{"type":"boolean","default":false}}},
+    {"id":"design:badge","name":"Badge","properties":{"tone":{"type":"enum","values":["info","success"],"default":"info"}}}
+  ],
+  "tokens": [
+    {"id":"design:base","name":"color.base","type":"color","modes":{"day":{"value":"#123456"},"night":{"value":"#abcdef"}}},
+    {"id":"design:accent","name":"color.accent","type":"color","modes":{"day":{"alias":"design:base"},"night":{"alias":"design:base"}}}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": { "name": "Synthetic implementation", "revision": "c1", "capturedAt": "2026-01-10T00:00:00Z", "scope": "Example library", "complete": { "components": true, "tokens": true } },
+  "components": [
+    {"id":"pkg:Button","name":"Button","properties":{"size":{"type":"enum","values":["large","small"],"default":"large"},"disabled":{"type":"boolean","default":false}}},
+    {"id":"pkg:Badge","name":"Badge","properties":{"tone":{"type":"enum","values":["success","info"],"default":"info"}}}
+  ],
+  "tokens": [
+    {"id":"pkg:base","name":"color.base","type":"color","modes":{"light":{"value":"#123456"},"dark":{"value":"#abcdef"}}},
+    {"id":"pkg:accent","name":"color.accent","type":"color","modes":{"light":{"alias":"pkg:base"},"dark":{"alias":"pkg:base"}}}
+  ]
+}

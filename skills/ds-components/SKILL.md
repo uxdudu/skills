@@ -12,6 +12,7 @@ Work from the existing component contract, design library and actual consumers. 
 | Requested outcome | Read |
 | --- | --- |
 | Create, fix, or evolve a shared component, variant, or composition | [Implementation](references/implementation.md) |
+| Define anatomy, variants, state matrices and patterns for controls, forms, cards, overlays, or feedback | [Component patterns](references/patterns.md) |
 | Audit equivalence between a design library and its implementation | [Design-to-code parity](references/parity.md) |
 | Align both design and code | Establish discrepancies using the parity workflow, then apply the implementation workflow only to the authorized sources |
 
@@ -21,7 +22,9 @@ For a read-only audit, do not silently change either artifact. Record the versio
 
 - Component and foundation documentation across supported surfaces: `ds-docs`.
 - Product-wide design system adherence and scoring: `ds-audit`.
+- Library-wide snapshot drift and reconciliation: `ds-sync`.
 - Changes to token definitions and foundations: `ds-colors`, `ds-typography`, or `ds-foundations`.
+- Cross-cutting accessibility and WCAG verification: `ds-accessibility`.
 - Code quality and safe integration independent of a design system: `design-engineering-quality`.
 
 Use the project's actual validation commands and the corresponding design or runtime evidence. Explain the changes, affected consumers and any limitations. Do not expand into release, publishing or access changes without authorization.

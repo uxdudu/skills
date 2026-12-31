@@ -7,16 +7,21 @@ A collection of skills for maintaining a design system across different projects
 | `ds` | Route requests and combine specialists without repeating the diagnosis |
 | `ds-colors` | Create palettes and modes, measure contrast, audit usage and variables, document roles, and distribute tokens |
 | `ds-typography` | Audit scales, styles, fonts, readability, and usage; map unbound values and export typography tokens |
-| `ds-foundations` | Audit borders, radii, spacing, shadows, grids, icons, and motion, with a visual report for each foundation |
-| `ds-components` | Evolve shared components and compare Figma and code contracts |
+| `ds-foundations` | Audit borders, radii, spacing, shadows, grids, icons, imagery, and motion, with a visual report for each foundation |
+| `ds-components` | Evolve shared components and compare individual Figma and code contracts |
+| `ds-sync` | Compare normalized design and code snapshots and plan library-wide reconciliation |
+| `ds-architecture` | Establish layers, token nomenclature, scales, modes, and platform contracts |
+| `ds-governance` | Establish contribution, ownership, change approvals, adoption, and agent safeguards |
+| `ds-tooling` | Choose and configure token generation, documentation catalogs, visual testing, and CI |
 | `ds-release` | Prepare and publish an authorized release using the project’s existing distribution and deployment workflow |
 | `ds-docs` | Document components and foundations: Storybook stories, component documentation, and Figma frames |
 | `ds-tokens-map` | Interactive token map with mode switching, usage by file, unused tokens, and broken references |
 | `ds-audit` | Score product adherence to the DS from 0 to 100, with a table of locations to fix |
+| `ds-accessibility` | Evaluate WCAG criteria, inclusive interaction and assistive technology behavior |
 
 ## Installation
 
-From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all eight specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
+From a consuming project, install from a local checkout with `npx skills add /path/to/skills` (replace the path with the actual folder). Use `--list` to inspect or `--skill ds-colors` to install only that specialist. Select the router and all thirteen specialists to give it access to every design-system workflow. The public collection is `uxdudu/skills`: `npx skills add uxdudu/skills`. No npm package publication is required. Invocation prefixes depend on the agent: use `$ds-colors` in Codex or `/ds-colors` in clients that expose skills as slash commands.
 
 
 ## Example requests

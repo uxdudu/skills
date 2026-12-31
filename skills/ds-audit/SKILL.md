@@ -6,7 +6,7 @@ description: Audits a product (code, page, or design file) for adherence to its 
 
 Answer two questions: how closely does this product follow its design system, and where should it be corrected? Return an overall score from 0 to 100, scores by category, and a table with the file and line number, what was found, what to use instead, and the priority.
 
-This skill only measures and reports. To make corrections, use `ds-colors`, `ds-typography`, `ds-foundations`, or `ds-components`; the latter also handles component-level design-code parity.
+This skill only measures and reports how products consume the declared system. To compare the system’s design and code definitions library-wide, use `ds-sync`. To make corrections, use `ds-colors`, `ds-typography`, `ds-foundations`, or `ds-components`; the latter also handles component-level design-code parity.
 
 ## 1. Declare the source of truth
 

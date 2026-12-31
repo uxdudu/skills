@@ -33,11 +33,16 @@ Start with [DS](skills/ds/SKILL.md) for multi-step work, or install a specialty 
 | --- | --- |
 | [DS Colors](skills/ds-colors/SKILL.md) | Create and audit color scales, semantic roles, contrast, themes and exports. |
 | [DS Typography](skills/ds-typography/SKILL.md) | Audit and evolve text scales, fonts, readability and typography tokens. |
-| [DS Foundations](skills/ds-foundations/SKILL.md) | Audit borders, radii, spacing, elevation, layout, icons and motion. |
-| [DS Components](skills/ds-components/SKILL.md) | Evolve shared components and verify parity between design and code. |
+| [DS Foundations](skills/ds-foundations/SKILL.md) | Audit borders, radii, spacing, elevation, layout, icons, imagery, and motion. |
+| [DS Components](skills/ds-components/SKILL.md) | Evolve shared components and verify individual design-code contracts. |
+| [DS Sync](skills/ds-sync/SKILL.md) | Track drift across design and code snapshots, with evidence and a reviewable reconciliation plan. |
 | [DS Docs](skills/ds-docs/SKILL.md) | Document components and foundations across code, catalogs and Figma. |
 | [DS Tokens Map](skills/ds-tokens-map/SKILL.md) | Visualize token dependencies, modes and usage in an interactive report. |
 | [DS Audit](skills/ds-audit/SKILL.md) | Measure product-wide adherence against a declared design system. |
+| [DS Accessibility](skills/ds-accessibility/SKILL.md) | Evaluate WCAG, inclusive interaction, contrast, motion, and assistive technology behavior. |
+| [DS Architecture](skills/ds-architecture/SKILL.md) | Plan token layers, naming, themes, scales, and platform contracts. |
+| [DS Governance](skills/ds-governance/SKILL.md) | Define ownership, contribution, adoption, and safeguards for shared changes. |
+| [DS Tooling](skills/ds-tooling/SKILL.md) | Choose and configure token generation, catalogs, visual review, and CI tooling. |
 | [DS Release](skills/ds-release/SKILL.md) | Prepare, validate and publish releases through the project's existing workflow. |
 
 Read the [Design System guide](docs/design-system.md) for examples and more detail.
@@ -48,6 +53,8 @@ Read the [Design System guide](docs/design-system.md) for examples and more deta
 - "Document our Select component in Figma and Storybook."
 - "Compare the Figma button variants with our public component API."
 - "Build a token map and highlight broken or unused aliases."
+- "Compare the design library and code snapshots, and prepare a reconciliation plan."
+- "Choose a token naming convention and define how our themes and scales fit together."
 - "Improve this component's UI without changing its data flow."
 
 ## Report examples
@@ -62,9 +69,13 @@ These are example outputs generated from synthetic fixtures. Download or open th
 | Tokens | [Interactive dependency map](skills/ds-tokens-map/examples/product-map/index.html) |
 | Audit | [Design system adherence](skills/ds-audit/examples/product/report/report.html) |
 
+## Synchronization example
+
+The [DS Sync comparator](skills/ds-sync/references/snapshots.md) includes synthetic design and code snapshots for detecting drift without changing either source.
+
 ## Development
 
-The collection contains 12 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
+The collection contains 17 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
 
 Run the tests for the Design System tools:
 

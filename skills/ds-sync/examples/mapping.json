@@ -1,0 +1,5 @@
+{
+  "components": {"design:button":"pkg:Button","design:badge":"pkg:Badge"},
+  "tokens": {"design:base":"pkg:base","design:accent":"pkg:accent"},
+  "modes": {"day":"light","night":"dark"}
+}
