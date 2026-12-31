@@ -44,7 +44,9 @@ Start with [DS](skills/ds/SKILL.md) for multi-step work, or install a specialty 
 | [DS Audit](skills/ds-audit/SKILL.md) | Measure product-wide adherence against a declared design system. |
 | [DS Accessibility](skills/ds-accessibility/SKILL.md) | Evaluate WCAG, inclusive interaction, contrast, motion, and assistive technology behavior. |
 | [DS Architecture](skills/ds-architecture/SKILL.md) | Plan token layers, naming, themes, scales, and platform contracts. |
-| [DS Governance](skills/ds-governance/SKILL.md) | Define ownership, contribution, adoption, and safeguards for shared changes. |
+| [DS Governance](skills/ds-governance/SKILL.md) | Define ownership, contribution, adoption, DesignOps and safeguards for shared changes. |
+| [DS Research](skills/ds-research/SKILL.md) | Research consumer needs, validate gaps, run pilots and prioritize evidence-based improvements. |
+| [DS Content](skills/ds-content/SKILL.md) | Translate brand identity, voice, tone and reusable content patterns into system contracts. |
 | [DS Platforms](skills/ds-platforms/SKILL.md) | Adapt shared token and component contracts to web, native and hybrid implementations. |
 | [DS Tooling](skills/ds-tooling/SKILL.md) | Choose and configure token generation, catalogs, visual review, and CI tooling. |
 | [DS Release](skills/ds-release/SKILL.md) | Prepare, validate and publish releases through the project's existing workflow. |
@@ -89,7 +91,7 @@ The [DS Sync comparator](skills/ds-sync/references/snapshots.md) includes synthe
 
 ## Development
 
-The collection contains 19 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
+The collection contains 21 independently installable skills. Each has a `SKILL.md` entry point; more detailed guidance and tools are bundled with the relevant skill.
 
 Run the tests for the Design System tools:
 
@@ -98,6 +100,8 @@ node --test tests/*.test.mjs
 ```
 
 The [older Figma export guide](docs/figma-design.md) is retained as a separate reference. It may require updated tool names in newer integrations.
+
+For behavioral evaluation of agents, see the [evaluation protocol](docs/evaluation.md). Unit tests validate the bundled scripts; agent quality requires controlled trials and review.
 
 ## Related work
 

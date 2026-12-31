@@ -1,19 +1,17 @@
 ---
 name: ds-governance
-description: Establish or improve how teams own, contribute to, review, maintain, and adopt a design system. Use for decision rights, contribution intake, design-to-code responsibilities, token naming governance, AI-assisted contributions, exceptions, deprecation, adoption metrics, and release coordination.
+description: Establish or improve how teams own, contribute to, review, maintain, and adopt a design system. Use for decision rights, contribution intake, design-to-code responsibilities, token naming governance, AI-assisted contributions, exceptions, deprecation, adoption metrics, release coordination, DesignOps operating models, leadership, roadmap prioritization, service support, and maturity.
 ---
 
 # Design system governance
 
 Design a lightweight operating model that helps product teams move quickly while protecting shared contracts. Fit the model to the project's maturity, resources, and existing decision-making process rather than imposing an organization chart or committee.
 
-## Output language
-
-Default to English for generated reports and documents. Use Portuguese or another language when explicitly requested. Preserve the project's required locale, existing UI labels, and technical identifiers.
-
 ## 1. Understand the operating context
 
 Identify the system's users, maintainers, repositories, design libraries, product surfaces, token sources, and distribution channels. Read existing contribution policies, ownership rules, recent changes and recurring exceptions before proposing new processes.
+
+For operating model, DesignOps, leadership, roadmap, service support or maturity questions, use [Operating models](references/operating-models.md) to choose lightweight or distributed practices appropriate to the team.
 
 Separate observed practice from proposed policy. Ask for a decision if ownership, authority, or the scope of a shared contract is unknown. Do not assign responsibilities to people or enforce a policy on their behalf without approval.
 

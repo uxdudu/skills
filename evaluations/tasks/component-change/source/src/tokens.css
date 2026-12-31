@@ -1,0 +1,23 @@
+:root {
+  --surface: #fff;
+  --text: #182230;
+  --action: #1754b4;
+  --on-action: #fff;
+  --disabled: #dfe4ea;
+  --on-disabled: #374151;
+  --focus: #114799;
+  --button-radius: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #111827;
+    --text: #e5e7eb;
+    --action: #9cc7ff;
+    --on-action: #111827;
+    --disabled: #374151;
+    --on-disabled: #d1d5db;
+    --focus: #9cc7ff;
+  }
+}

@@ -1,0 +1,1 @@
+This is fictional source for an isolated browser benchmark. No actual design file is attached. The existing CSS and documented component behavior are the available evidence. No external network or service is necessary.
