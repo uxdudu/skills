@@ -1,0 +1,13 @@
+{
+  "text": {
+    "$type": "typography",
+    "heading-1": {
+      "$description": "Título principal da página. Espaçamento de -0.02em convertido para px neste tamanho.",
+      "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.600}", "fontWeight": "{font.weight.semibold}", "lineHeight": "{font.line-height.snug}", "letterSpacing": { "value": -0.64, "unit": "px" } }
+    },
+    "body": {
+      "$description": "Texto corrido.",
+      "$value": { "fontFamily": "{font.family.sans}", "fontSize": "{font.size.300}", "fontWeight": "{font.weight.regular}", "lineHeight": "{font.line-height.normal}", "letterSpacing": { "value": 0, "unit": "px" } }
+    }
+  }
+}

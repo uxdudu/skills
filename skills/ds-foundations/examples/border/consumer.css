@@ -1,0 +1,12 @@
+/* Exemplo de consumidor. */
+.book-card { border: var(--border-width-default) solid var(--border-subtle); }
+.book-card[aria-selected="true"] { border-width: var(--border-width-strong); }
+.input { border: var(--border-width-control) solid var(--border-field); }
+.chapter + .chapter { border-top: var(--border-width-divider) solid var(--border-subtle); }
+.tab[aria-selected="true"] { border-bottom: var(--border-width-selected) solid currentColor; }
+.dropzone { border: var(--border-width-strong) var(--border-style-placeholder) var(--border-field); }
+:focus-visible { outline: var(--border-width-focus) solid var(--focus); }
+
+.table td { border-bottom: 1px solid #e5e7eb; }
+.segmented [aria-pressed="true"] { border-bottom: 3px solid currentColor; }
+.upload { border: 2px dotted currentColor; }

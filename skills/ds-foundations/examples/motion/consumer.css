@@ -1,0 +1,12 @@
+/* Exemplo de consumidor. */
+.button { transition: background-color var(--motion-duration-hover) var(--motion-easing-standard); }
+.dialog[open] { animation: dialog-in var(--motion-duration-dialog-enter) var(--motion-easing-enter); }
+.dialog.is-closing { animation: dialog-out var(--motion-duration-dialog-exit) var(--motion-easing-exit); }
+.drawer { transition: transform var(--motion-duration-moderate) var(--motion-easing-drawer); }
+.toast { animation: toast-in var(--motion-duration-toast) var(--motion-easing-decelerate); }
+.skeleton { animation: pulse var(--motion-duration-skeleton) var(--motion-easing-linear) infinite; }
+.carousel__track { transition: transform var(--motion-duration-slow) var(--motion-easing-overshoot); }
+
+.menu { animation: fade-in 180ms ease-out; }
+.chip { transition: opacity 250ms ease-in-out, transform 250ms ease-in-out; }
+.tooltip { transition-duration: 120ms; transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }

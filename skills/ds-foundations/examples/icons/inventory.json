@@ -1,0 +1,331 @@
+{
+  "title": "Reading library",
+  "foundation": "icons",
+  "scope": "Illustrative example · 1 stylesheet and 1 component · data does not represent a real product.",
+  "modes": [
+    "padrão"
+  ],
+  "baseUnit": 4,
+  "iconLibrary": {
+    "set": "Hugeicons",
+    "style": "stroke-rounded"
+  },
+  "files": [
+    "consumer.css",
+    "consumer.tsx"
+  ],
+  "tokens": {
+    "icon.size.xs": {
+      "layer": "primitive",
+      "values": {
+        "*": "12px"
+      },
+      "css": "--icon-size-xs",
+      "purpose": "Icon inside badges.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.size.sm": {
+      "layer": "primitive",
+      "values": {
+        "*": "16px"
+      },
+      "css": "--icon-size-sm",
+      "purpose": "Icon next to 14 px text.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.size.md": {
+      "layer": "primitive",
+      "values": {
+        "*": "20px"
+      },
+      "css": "--icon-size-md",
+      "purpose": "Button icon.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.size.lg": {
+      "layer": "primitive",
+      "values": {
+        "*": "24px"
+      },
+      "css": "--icon-size-lg",
+      "purpose": "Navigation icon.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.size.xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "30px"
+      },
+      "css": "--icon-size-xl",
+      "purpose": "Empty-state icon.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.size.2xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "40px"
+      },
+      "css": "--icon-size-2xl",
+      "purpose": "Minimal illustration.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.size.tiny": {
+      "layer": "primitive",
+      "values": {
+        "*": "10px"
+      },
+      "css": "--icon-size-tiny",
+      "purpose": "Notification indicator.",
+      "example": "",
+      "source": "inventory.json · icon library",
+      "type": "dimension"
+    },
+    "icon.stroke.default": {
+      "layer": "primitive",
+      "values": {
+        "*": "1.5px"
+      },
+      "css": "--icon-stroke-default",
+      "purpose": "Library stroke.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "role": "stroke",
+      "type": "dimension"
+    },
+    "icon.stroke.bold": {
+      "layer": "primitive",
+      "values": {
+        "*": "2px"
+      },
+      "css": "--icon-stroke-bold",
+      "purpose": "Stroke for icons 16 px or smaller.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "role": "stroke",
+      "type": "dimension"
+    },
+    "icon.target.compact": {
+      "layer": "primitive",
+      "values": {
+        "*": "20px"
+      },
+      "css": "--icon-target-compact",
+      "purpose": "Action within dense tables.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "role": "target",
+      "type": "dimension"
+    },
+    "icon.target.default": {
+      "layer": "primitive",
+      "values": {
+        "*": "32px"
+      },
+      "css": "--icon-target-default",
+      "purpose": "Default icon button.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "role": "target",
+      "type": "dimension"
+    },
+    "icon.target.touch": {
+      "layer": "primitive",
+      "values": {
+        "*": "44px"
+      },
+      "css": "--icon-target-touch",
+      "purpose": "Mobile icon button.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · icon library",
+      "role": "target",
+      "type": "dimension"
+    },
+    "icon.search": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "search-01"
+        }
+      },
+      "purpose": "Search the catalog.",
+      "example": "Search field.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library"
+    },
+    "icon.close": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "cancel-01"
+        }
+      },
+      "purpose": "Close layers.",
+      "example": "Close dialog.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library",
+      "standalone": true,
+      "label": "Close"
+    },
+    "icon.delete": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "delete-02"
+        }
+      },
+      "purpose": "Remove from bookshelf.",
+      "example": "Remove book button.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library",
+      "standalone": true
+    },
+    "icon.settings": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "settings-02"
+        }
+      },
+      "purpose": "Open preferences.",
+      "example": "Settings gear in the reader.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library",
+      "standalone": true,
+      "label": "Reading settings"
+    },
+    "icon.notification": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "solid-rounded",
+          "name": "notification-01"
+        }
+      },
+      "purpose": "Return notices.",
+      "example": "Bell in the header.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library",
+      "standalone": true,
+      "label": "Notices"
+    },
+    "icon.alert": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "alert-02"
+        }
+      },
+      "purpose": "Attention in messages.",
+      "example": "Loan due soon.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library"
+    },
+    "icon.success": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "tick-02"
+        }
+      },
+      "purpose": "Confirmation.",
+      "example": "Book returned.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library"
+    },
+    "icon.menu": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "menu-01"
+        }
+      },
+      "purpose": "Open navigation.",
+      "example": "Mobile menu.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library",
+      "standalone": true,
+      "label": "Open menu"
+    },
+    "icon.trash": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "delete-02"
+        }
+      },
+      "purpose": "Clear history.",
+      "example": "Clear reading history.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library"
+    },
+    "icon.home": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "home-01"
+        }
+      },
+      "purpose": "Return to home.",
+      "example": "Home tab.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library"
+    },
+    "icon.mail": {
+      "layer": "semantic",
+      "type": "icon",
+      "values": {
+        "*": {
+          "set": "Hugeicons",
+          "style": "stroke-rounded",
+          "name": "mail-01"
+        }
+      },
+      "purpose": "Contact the library.",
+      "example": "Footer.",
+      "avoid": "Do not use for another meaning.",
+      "source": "inventory.json · icon library",
+      "deprecated": "Replaced by the message channel."
+    }
+  }
+}

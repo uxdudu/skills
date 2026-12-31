@@ -1,0 +1,16 @@
+/* Exemplo de consumidor. */
+.card { padding: var(--space-inset-md); }
+.dialog { padding: var(--space-inset-md); }
+.chip { padding: var(--space-inset-sm) var(--space-inset-md); }
+.reader { padding-inline: var(--space-page-margin); }
+.chapter + .chapter { margin-top: var(--space-stack-md); }
+.summary { margin-block-end: var(--space-stack-md); }
+.chapter-list { display: grid; gap: var(--space-gap-list); }
+.cover { margin-top: var(--space-overlap); }
+.form-row { gap: var(--space-legacy-14); }
+.icon-label { gap: var(--space-2); }
+
+.book-card { padding: 18px 24px; }
+.toolbar { gap: 10px; }
+.hero { margin-block: 3.5rem; }
+.list { margin: 0 auto; }

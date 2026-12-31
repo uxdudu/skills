@@ -1,0 +1,204 @@
+{
+  "title": "Reading library",
+  "foundation": "radius",
+  "scope": "Illustrative example · 1 stylesheet · data does not represent a real product.",
+  "modes": [
+    "padrão"
+  ],
+  "baseUnit": 2,
+  "files": [
+    "consumer.css"
+  ],
+  "tokens": {
+    "radius.none": {
+      "layer": "primitive",
+      "values": {
+        "*": "0px"
+      },
+      "css": "--radius-none",
+      "purpose": "No curve: tables and dividers.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.xs": {
+      "layer": "primitive",
+      "values": {
+        "*": "2px"
+      },
+      "css": "--radius-xs",
+      "purpose": "Small marks and indicators.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.sm": {
+      "layer": "primitive",
+      "values": {
+        "*": "4px"
+      },
+      "css": "--radius-sm",
+      "purpose": "Tags and dense fields.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.md": {
+      "layer": "primitive",
+      "values": {
+        "*": "8px"
+      },
+      "css": "--radius-md",
+      "purpose": "Controls.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.lg": {
+      "layer": "primitive",
+      "values": {
+        "*": "12px"
+      },
+      "css": "--radius-lg",
+      "purpose": "Cards.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "15px"
+      },
+      "css": "--radius-xl",
+      "purpose": "Side panels.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.2xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "24px"
+      },
+      "css": "--radius-2xl",
+      "purpose": "Dialogs.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.3xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "24px"
+      },
+      "css": "--radius-3xl",
+      "purpose": "Sheets on mobile.",
+      "example": "",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.full": {
+      "layer": "primitive",
+      "values": {
+        "*": "9999px"
+      },
+      "css": "--radius-full",
+      "purpose": "Pills and avatars.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · radius scale",
+      "type": "dimension"
+    },
+    "radius.control": {
+      "layer": "semantic",
+      "values": {
+        "*": "@radius.md"
+      },
+      "css": "--radius-control",
+      "purpose": "Buttons and fields.",
+      "example": "Continue reading button.",
+      "avoid": "Do not use on large surfaces.",
+      "source": "inventory.json · shape contract",
+      "type": "dimension"
+    },
+    "radius.card": {
+      "layer": "semantic",
+      "values": {
+        "*": "@radius.lg"
+      },
+      "css": "--radius-card",
+      "purpose": "Book cards.",
+      "example": "Card on the shelf.",
+      "avoid": "Do not use on controls.",
+      "source": "inventory.json · shape contract",
+      "type": "dimension"
+    },
+    "radius.card.media": {
+      "layer": "semantic",
+      "values": {
+        "*": "@radius.lg"
+      },
+      "css": "--radius-card-media",
+      "purpose": "Cover image inside the card.",
+      "example": "Cover on the shelf.",
+      "avoid": "Do not use outside cards.",
+      "source": "inventory.json · shape contract",
+      "type": "dimension"
+    },
+    "radius.dialog": {
+      "layer": "semantic",
+      "values": {
+        "*": "@radius.2xl"
+      },
+      "css": "--radius-dialog",
+      "purpose": "Dialogs.",
+      "example": "Loan dialog.",
+      "avoid": "Do not use on cards.",
+      "source": "inventory.json · shape contract",
+      "type": "dimension"
+    },
+    "radius.chip": {
+      "layer": "semantic",
+      "values": {
+        "*": "@radius.full"
+      },
+      "css": "--radius-chip",
+      "purpose": "Filter chips.",
+      "example": "Fiction filter.",
+      "source": "inventory.json · shape contract",
+      "type": "dimension"
+    },
+    "radius.tooltip": {
+      "layer": "semantic",
+      "values": {
+        "*": "6px"
+      },
+      "css": "--radius-tooltip",
+      "purpose": "Tooltips.",
+      "example": "Tooltip for the favorite button.",
+      "avoid": "Do not use on menus.",
+      "source": "inventory.json · shape contract",
+      "type": "dimension"
+    }
+  },
+  "pairs": [
+    {
+      "label": "Cover inside the card",
+      "outer": "radius.card",
+      "inner": "radius.card.media",
+      "padding": "8px"
+    },
+    {
+      "label": "Field inside the dialog",
+      "outer": "radius.dialog",
+      "inner": "radius.control",
+      "padding": "16px"
+    },
+    {
+      "label": "Thumbnail in the cover button",
+      "outer": "radius.control",
+      "inner": "radius.card",
+      "padding": "4px"
+    }
+  ]
+}

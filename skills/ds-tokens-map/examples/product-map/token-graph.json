@@ -1,0 +1,687 @@
+{
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "nodes": [
+    {
+      "id": "color.gray.50",
+      "tier": 0,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-gray-50",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "#f9fafb",
+          "path": [
+            "color.gray.50"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#f9fafb",
+          "path": [
+            "color.gray.50"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "color.text.default",
+        "color.surface.subtle"
+      ]
+    },
+    {
+      "id": "color.gray.200",
+      "tier": 0,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-gray-200",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "#e5e7eb",
+          "path": [
+            "color.gray.200"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#e5e7eb",
+          "path": [
+            "color.gray.200"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "color.text.muted"
+      ]
+    },
+    {
+      "id": "color.gray.600",
+      "tier": 0,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-gray-600",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "#4b5563",
+          "path": [
+            "color.gray.600"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#4b5563",
+          "path": [
+            "color.gray.600"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "color.text.muted",
+        "color.surface.subtle"
+      ]
+    },
+    {
+      "id": "color.gray.900",
+      "tier": 0,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-gray-900",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "#111827",
+          "path": [
+            "color.gray.900"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#111827",
+          "path": [
+            "color.gray.900"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "color.text.default",
+        "color.surface.default"
+      ]
+    },
+    {
+      "id": "color.blue.600",
+      "tier": 0,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-blue-600",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "#2563eb",
+          "path": [
+            "color.blue.600"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#2563eb",
+          "path": [
+            "color.blue.600"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "color.action.primary"
+      ]
+    },
+    {
+      "id": "color.red.600",
+      "tier": 0,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-red-600",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "#dc2626",
+          "path": [
+            "color.red.600"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#dc2626",
+          "path": [
+            "color.red.600"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "color.feedback.error"
+      ]
+    },
+    {
+      "id": "color.text.default",
+      "tier": 1,
+      "type": "color",
+      "purpose": "Main text.",
+      "css": "--color-text-default",
+      "refs": [
+        "color.gray.900",
+        "color.gray.50"
+      ],
+      "values": {
+        "light": {
+          "text": "#111827",
+          "path": [
+            "color.text.default",
+            "color.gray.900"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#f9fafb",
+          "path": [
+            "color.text.default",
+            "color.gray.50"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "color.text.muted",
+      "tier": 1,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-text-muted",
+      "refs": [
+        "color.gray.600",
+        "color.gray.200"
+      ],
+      "values": {
+        "light": {
+          "text": "#4b5563",
+          "path": [
+            "color.text.muted",
+            "color.gray.600"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#e5e7eb",
+          "path": [
+            "color.text.muted",
+            "color.gray.200"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "color.surface.default",
+      "tier": 1,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-surface-default",
+      "refs": [
+        "color.gray.900"
+      ],
+      "values": {
+        "light": {
+          "text": "#ffffff",
+          "path": [
+            "color.surface.default"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#111827",
+          "path": [
+            "color.surface.default",
+            "color.gray.900"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "color.surface.subtle",
+      "tier": 1,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-surface-subtle",
+      "refs": [
+        "color.gray.50",
+        "color.gray.600"
+      ],
+      "values": {
+        "light": {
+          "text": "#f9fafb",
+          "path": [
+            "color.surface.subtle",
+            "color.gray.50"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#4b5563",
+          "path": [
+            "color.surface.subtle",
+            "color.gray.600"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "color.action.primary",
+      "tier": 1,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-action-primary",
+      "refs": [
+        "color.blue.600"
+      ],
+      "values": {
+        "light": {
+          "text": "#2563eb",
+          "path": [
+            "color.action.primary",
+            "color.blue.600"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#2563eb",
+          "path": [
+            "color.action.primary",
+            "color.blue.600"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "color.feedback.error",
+      "tier": 1,
+      "type": "color",
+      "purpose": null,
+      "css": "--color-feedback-error",
+      "refs": [
+        "color.red.600"
+      ],
+      "values": {
+        "light": {
+          "text": "#dc2626",
+          "path": [
+            "color.feedback.error",
+            "color.red.600"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "#dc2626",
+          "path": [
+            "color.feedback.error",
+            "color.red.600"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "space.1",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--space-1",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "4px",
+          "path": [
+            "space.1"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "4px",
+          "path": [
+            "space.1"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "space.2",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--space-2",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "8px",
+          "path": [
+            "space.2"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "8px",
+          "path": [
+            "space.2"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "space.3",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--space-3",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "12px",
+          "path": [
+            "space.3"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "12px",
+          "path": [
+            "space.3"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "space.4",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--space-4",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "16px",
+          "path": [
+            "space.4"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "16px",
+          "path": [
+            "space.4"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "space.inset.card"
+      ]
+    },
+    {
+      "id": "space.6",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--space-6",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "24px",
+          "path": [
+            "space.6"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "24px",
+          "path": [
+            "space.6"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "space.inset.card",
+      "tier": 1,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--space-inset-card",
+      "refs": [
+        "space.4"
+      ],
+      "values": {
+        "light": {
+          "text": "16px",
+          "path": [
+            "space.inset.card",
+            "space.4"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "16px",
+          "path": [
+            "space.inset.card",
+            "space.4"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "radius.sm",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--radius-sm",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "4px",
+          "path": [
+            "radius.sm"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "4px",
+          "path": [
+            "radius.sm"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "radius.md",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--radius-md",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "8px",
+          "path": [
+            "radius.md"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "8px",
+          "path": [
+            "radius.md"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": [
+        "radius.card"
+      ]
+    },
+    {
+      "id": "radius.card",
+      "tier": 1,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--radius-card",
+      "refs": [
+        "radius.md"
+      ],
+      "values": {
+        "light": {
+          "text": "8px",
+          "path": [
+            "radius.card",
+            "radius.md"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "8px",
+          "path": [
+            "radius.card",
+            "radius.md"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "font.size.sm",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--font-size-sm",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "14px",
+          "path": [
+            "font.size.sm"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "14px",
+          "path": [
+            "font.size.sm"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "font.size.md",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--font-size-md",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "16px",
+          "path": [
+            "font.size.md"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "16px",
+          "path": [
+            "font.size.md"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    },
+    {
+      "id": "font.size.lg",
+      "tier": 0,
+      "type": "dimension",
+      "purpose": null,
+      "css": "--font-size-lg",
+      "refs": [],
+      "values": {
+        "light": {
+          "text": "20px",
+          "path": [
+            "font.size.lg"
+          ],
+          "broken": false
+        },
+        "dark": {
+          "text": "20px",
+          "path": [
+            "font.size.lg"
+          ],
+          "broken": false
+        }
+      },
+      "uses": null,
+      "dependents": []
+    }
+  ],
+  "issues": [],
+  "unused": null
+}

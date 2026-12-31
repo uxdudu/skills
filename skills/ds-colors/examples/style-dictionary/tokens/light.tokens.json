@@ -1,0 +1,13 @@
+{
+  "color": {
+    "$type": "color",
+    "text": {
+      "$value": "{palette.ink}",
+      "$description": "Texto padrão sobre a superfície de leitura."
+    },
+    "surface": {
+      "$value": "{palette.paper}",
+      "$description": "Fundo de leitura."
+    }
+  }
+}

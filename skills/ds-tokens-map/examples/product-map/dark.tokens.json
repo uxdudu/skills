@@ -1,0 +1,105 @@
+{
+  "color": {
+    "$type": "color",
+    "gray": {
+      "50": {
+        "$value": "#f9fafb"
+      },
+      "200": {
+        "$value": "#e5e7eb"
+      },
+      "600": {
+        "$value": "#4b5563"
+      },
+      "900": {
+        "$value": "#111827"
+      }
+    },
+    "blue": {
+      "600": {
+        "$value": "#2563eb"
+      }
+    },
+    "red": {
+      "600": {
+        "$value": "#dc2626"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.gray.50}",
+        "$description": "Main text."
+      },
+      "muted": {
+        "$value": "{color.gray.200}"
+      }
+    },
+    "surface": {
+      "default": {
+        "$value": "{color.gray.900}"
+      },
+      "subtle": {
+        "$value": "{color.gray.600}"
+      }
+    },
+    "action": {
+      "primary": {
+        "$value": "{color.blue.600}"
+      }
+    },
+    "feedback": {
+      "error": {
+        "$value": "{color.red.600}"
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": {
+      "$value": "4px"
+    },
+    "2": {
+      "$value": "8px"
+    },
+    "3": {
+      "$value": "12px"
+    },
+    "4": {
+      "$value": "16px"
+    },
+    "6": {
+      "$value": "24px"
+    },
+    "inset": {
+      "card": {
+        "$value": "{space.4}"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": "4px"
+    },
+    "md": {
+      "$value": "8px"
+    },
+    "card": {
+      "$value": "{radius.md}"
+    }
+  },
+  "font": {
+    "size": {
+      "$type": "dimension",
+      "sm": {
+        "$value": "14px"
+      },
+      "md": {
+        "$value": "16px"
+      },
+      "lg": {
+        "$value": "20px"
+      }
+    }
+  }
+}

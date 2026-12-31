@@ -1,0 +1,155 @@
+{
+  "title": "Reading library",
+  "foundation": "grid",
+  "scope": "Illustrative example · 1 stylesheet · data does not represent a real product.",
+  "modes": [
+    "padrão"
+  ],
+  "baseUnit": 4,
+  "files": [
+    "consumer.css"
+  ],
+  "tokens": {
+    "breakpoint.sm": {
+      "layer": "primitive",
+      "values": {
+        "*": "640px"
+      },
+      "css": "--breakpoint-sm",
+      "purpose": "Large phones and small tablets.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · layout contract",
+      "type": "dimension"
+    },
+    "breakpoint.md": {
+      "layer": "primitive",
+      "values": {
+        "*": "768px"
+      },
+      "css": "--breakpoint-md",
+      "purpose": "Portrait tablet.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · layout contract",
+      "type": "dimension"
+    },
+    "breakpoint.lg": {
+      "layer": "primitive",
+      "values": {
+        "*": "1024px"
+      },
+      "css": "--breakpoint-lg",
+      "purpose": "Landscape tablet and laptop.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · layout contract",
+      "type": "dimension"
+    },
+    "breakpoint.xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "1280px"
+      },
+      "css": "--breakpoint-xl",
+      "purpose": "Desktop.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · layout contract",
+      "type": "dimension"
+    },
+    "breakpoint.2xl": {
+      "layer": "primitive",
+      "values": {
+        "*": "1200px"
+      },
+      "css": "--breakpoint-2xl",
+      "purpose": "Wide monitor.",
+      "example": "",
+      "source": "inventory.json · layout contract",
+      "type": "dimension"
+    },
+    "grid.mobile": {
+      "layer": "semantic",
+      "type": "grid",
+      "values": {
+        "*": {
+          "minWidth": "0px",
+          "columns": 4,
+          "gutter": "16px",
+          "margin": "16px"
+        }
+      },
+      "css": "--grid-mobile",
+      "purpose": "Mobile reading screens.",
+      "example": "Two-column bookshelf.",
+      "avoid": "Do not use on tables.",
+      "source": "inventory.json · layout contract"
+    },
+    "grid.table-mobile": {
+      "layer": "semantic",
+      "type": "grid",
+      "values": {
+        "*": {
+          "minWidth": "0px",
+          "columns": 10,
+          "gutter": "32px",
+          "margin": "24px"
+        }
+      },
+      "css": "--grid-table-mobile",
+      "purpose": "Mobile loan table.",
+      "example": "Loan history.",
+      "source": "inventory.json · layout contract"
+    },
+    "grid.tablet": {
+      "layer": "semantic",
+      "type": "grid",
+      "values": {
+        "*": {
+          "minWidth": "600px",
+          "columns": 12,
+          "gutter": "32px",
+          "margin": "48px"
+        }
+      },
+      "css": "--grid-tablet",
+      "purpose": "Tablet.",
+      "example": "Three-column bookshelf.",
+      "avoid": "Do not use in the reader.",
+      "source": "inventory.json · layout contract"
+    },
+    "grid.desktop": {
+      "layer": "semantic",
+      "type": "grid",
+      "values": {
+        "*": {
+          "minWidth": "1024px",
+          "columns": 12,
+          "gutter": "24px",
+          "margin": "40px",
+          "maxWidth": "1200px"
+        }
+      },
+      "css": "--grid-desktop",
+      "purpose": "Desktop.",
+      "example": "Catalog with sidebar filters.",
+      "avoid": "Do not use on mobile.",
+      "source": "inventory.json · layout contract"
+    },
+    "grid.wide": {
+      "layer": "semantic",
+      "type": "grid",
+      "values": {
+        "*": {
+          "minWidth": "1440px",
+          "columns": 12,
+          "gutter": "30px",
+          "margin": "64px",
+          "maxWidth": "1440px"
+        }
+      },
+      "css": "--grid-wide",
+      "purpose": "Wide monitors.",
+      "example": "Catalog on a wide monitor.",
+      "avoid": "Do not use in the reader.",
+      "source": "inventory.json · layout contract"
+    }
+  }
+}

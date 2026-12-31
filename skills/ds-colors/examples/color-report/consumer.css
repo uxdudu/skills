@@ -1,0 +1,6 @@
+.card { background: var(--surface); color: var(--text); }
+.card__meta { color: var(--text-muted); }
+.dialog { background: var(--surface); color: var(--text); }
+.dialog__hint { color: var(--text-muted); }
+.tag { color: var(--text); }
+.legacy-note { color: var(--text-legacy); }

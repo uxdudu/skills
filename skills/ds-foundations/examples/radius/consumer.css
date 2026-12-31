@@ -1,0 +1,12 @@
+/* Exemplo de consumidor. */
+.button, .input { border-radius: var(--radius-control); }
+.book-card { border-radius: var(--radius-card); }
+.book-card img { border-radius: var(--radius-card-media); }
+.dialog { border-radius: var(--radius-dialog); }
+.chip { border-radius: var(--radius-chip); }
+.tooltip { border-radius: var(--radius-tooltip); }
+.panel { border-radius: var(--radius-xl); }
+
+.badge { border-radius: 6px; }
+.sheet { border-radius: 20px 20px 0 0; }
+.avatar { border-radius: 50%; }

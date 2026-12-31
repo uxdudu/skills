@@ -1,0 +1,227 @@
+{
+  "title": "Reading library",
+  "foundation": "spacing",
+  "scope": "Illustrative example · comfortable and compact densities · 1 stylesheet · data does not represent a real product.",
+  "modes": [
+    "confortável",
+    "compacto"
+  ],
+  "baseUnit": 4,
+  "files": [
+    "consumer.css"
+  ],
+  "tokens": {
+    "space.1": {
+      "layer": "primitive",
+      "values": {
+        "*": "2px"
+      },
+      "css": "--space-1",
+      "purpose": "Fine adjustment between icon and text.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.2": {
+      "layer": "primitive",
+      "values": {
+        "*": "4px"
+      },
+      "css": "--space-2",
+      "purpose": "Smallest gap between elements.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.3": {
+      "layer": "primitive",
+      "values": {
+        "*": "8px"
+      },
+      "css": "--space-3",
+      "purpose": "Inner spacing of compact controls.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.4": {
+      "layer": "primitive",
+      "values": {
+        "*": "12px"
+      },
+      "css": "--space-4",
+      "purpose": "Control spacing.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.5": {
+      "layer": "primitive",
+      "values": {
+        "*": "16px"
+      },
+      "css": "--space-5",
+      "purpose": "Default surface spacing.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.6": {
+      "layer": "primitive",
+      "values": {
+        "*": "18px"
+      },
+      "css": "--space-6",
+      "purpose": "Intermediate step inherited from the old layout.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.7": {
+      "layer": "primitive",
+      "values": {
+        "*": "24px"
+      },
+      "css": "--space-7",
+      "purpose": "Separation between blocks.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.8": {
+      "layer": "primitive",
+      "values": {
+        "*": "32px"
+      },
+      "css": "--space-8",
+      "purpose": "Separation between sections.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.10": {
+      "layer": "primitive",
+      "values": {
+        "*": "48px"
+      },
+      "css": "--space-10",
+      "purpose": "Desktop page margin.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.11": {
+      "layer": "primitive",
+      "values": {
+        "*": "44px"
+      },
+      "css": "--space-11",
+      "purpose": "Height reserved for bars.",
+      "example": "",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.12": {
+      "layer": "primitive",
+      "values": {
+        "*": "64px"
+      },
+      "css": "--space-12",
+      "purpose": "Page opening.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "type": "dimension"
+    },
+    "space.legacy-14": {
+      "layer": "primitive",
+      "values": {
+        "*": "14px"
+      },
+      "css": "--space-legacy-14",
+      "purpose": "Legacy form step.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · spacing scale",
+      "deprecated": "Migrate to space.4 or space.5.",
+      "type": "dimension"
+    },
+    "space.inset.sm": {
+      "layer": "semantic",
+      "values": {
+        "confortável": "@space.3",
+        "compacto": "@space.2"
+      },
+      "css": "--space-inset-sm",
+      "purpose": "Chip and tag padding.",
+      "example": "Filter chip.",
+      "avoid": "Do not use between blocks of text.",
+      "source": "inventory.json · density contract",
+      "type": "dimension"
+    },
+    "space.inset.md": {
+      "layer": "semantic",
+      "values": {
+        "confortável": "@space.5",
+        "compacto": "@space.4"
+      },
+      "css": "--space-inset-md",
+      "purpose": "Card and dialog padding.",
+      "example": "Book card.",
+      "avoid": "Do not use on small controls.",
+      "source": "inventory.json · density contract",
+      "documentedValues": {
+        "confortável": "14px"
+      },
+      "type": "dimension"
+    },
+    "space.stack.md": {
+      "layer": "semantic",
+      "values": {
+        "confortável": "@space.7",
+        "compacto": "@space.5"
+      },
+      "css": "--space-stack-md",
+      "purpose": "Vertical distance between blocks.",
+      "example": "Between summary and chapters.",
+      "avoid": "Do not use within components.",
+      "source": "inventory.json · density contract",
+      "type": "dimension"
+    },
+    "space.gap.list": {
+      "layer": "semantic",
+      "values": {
+        "confortável": "10px",
+        "compacto": "@space.3"
+      },
+      "css": "--space-gap-list",
+      "purpose": "Distance between list items.",
+      "example": "Chapter list.",
+      "source": "inventory.json · density contract",
+      "type": "dimension"
+    },
+    "space.page.margin": {
+      "layer": "semantic",
+      "values": {
+        "confortável": "@space.8",
+        "compacto": "@space.7"
+      },
+      "css": "--space-page-margin",
+      "purpose": "Page side margin.",
+      "example": "Full-screen reader.",
+      "avoid": "Do not use within cards.",
+      "source": "inventory.json · density contract",
+      "type": "dimension"
+    },
+    "space.overlap": {
+      "layer": "semantic",
+      "values": {
+        "*": "-8px"
+      },
+      "css": "--space-overlap",
+      "purpose": "Cover overlap over the header.",
+      "example": "Book cover on the details page.",
+      "avoid": "Do not use to join lists.",
+      "source": "inventory.json · density contract",
+      "type": "dimension"
+    }
+  }
+}

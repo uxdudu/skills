@@ -1,0 +1,252 @@
+{
+  "title": "Reading library",
+  "foundation": "shadow",
+  "scope": "Illustrative example · light and dark modes · 1 stylesheet · data does not represent a real product.",
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "files": [
+    "consumer.css"
+  ],
+  "tokens": {
+    "shadow.xs": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          {
+            "color": "rgb(17 24 39 / 0.06)",
+            "offsetX": "0px",
+            "offsetY": "1px",
+            "blur": "2px",
+            "spread": "0px"
+          }
+        ]
+      },
+      "css": "--shadow-xs",
+      "purpose": "Minimum separation.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.sm": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          {
+            "color": "rgb(17 24 39 / 0.06)",
+            "offsetX": "0px",
+            "offsetY": "1px",
+            "blur": "2px",
+            "spread": "0px"
+          },
+          {
+            "color": "rgb(17 24 39 / 0.08)",
+            "offsetX": "0px",
+            "offsetY": "2px",
+            "blur": "6px",
+            "spread": "-1px"
+          }
+        ]
+      },
+      "css": "--shadow-sm",
+      "purpose": "Resting cards.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.md": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          {
+            "color": "rgb(17 24 39 / 0.06)",
+            "offsetX": "0px",
+            "offsetY": "2px",
+            "blur": "4px",
+            "spread": "-1px"
+          },
+          {
+            "color": "rgb(17 24 39 / 0.12)",
+            "offsetX": "0px",
+            "offsetY": "8px",
+            "blur": "20px",
+            "spread": "-4px"
+          }
+        ]
+      },
+      "css": "--shadow-md",
+      "purpose": "Menus and popovers.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.lg": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          {
+            "color": "rgb(17 24 39 / 0.06)",
+            "offsetX": "0px",
+            "offsetY": "4px",
+            "blur": "8px",
+            "spread": "-2px"
+          },
+          {
+            "color": "rgb(17 24 39 / 0.18)",
+            "offsetX": "0px",
+            "offsetY": "18px",
+            "blur": "40px",
+            "spread": "-8px"
+          }
+        ]
+      },
+      "css": "--shadow-lg",
+      "purpose": "Dialogs.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.xl": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          {
+            "color": "rgb(17 24 39 / 0.04)",
+            "offsetX": "0px",
+            "offsetY": "1px",
+            "blur": "2px",
+            "spread": "0px"
+          },
+          {
+            "color": "rgb(17 24 39 / 0.06)",
+            "offsetX": "0px",
+            "offsetY": "4px",
+            "blur": "8px",
+            "spread": "-2px"
+          },
+          {
+            "color": "rgb(17 24 39 / 0.1)",
+            "offsetX": "0px",
+            "offsetY": "12px",
+            "blur": "24px",
+            "spread": "-6px"
+          },
+          {
+            "color": "rgb(17 24 39 / 0.2)",
+            "offsetX": "0px",
+            "offsetY": "32px",
+            "blur": "64px",
+            "spread": "-12px"
+          }
+        ]
+      },
+      "css": "--shadow-xl",
+      "purpose": "Toasts and floating elements.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.dark.sm": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          {
+            "color": "rgb(0 0 0 / 0.5)",
+            "offsetX": "0px",
+            "offsetY": "1px",
+            "blur": "2px",
+            "spread": "0px"
+          },
+          {
+            "color": "rgb(255 255 255 / 0.06)",
+            "offsetX": "0px",
+            "offsetY": "0px",
+            "blur": "0px",
+            "spread": "1px"
+          }
+        ]
+      },
+      "css": "--shadow-dark-sm",
+      "purpose": "Cards in dark mode, with a light outline.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.focus": {
+      "layer": "primitive",
+      "values": {
+        "*": "0 0 0 3px rgb(37 99 235 / 0.4)"
+      },
+      "css": "--shadow-focus",
+      "purpose": "Focus ring drawn using shadow.",
+      "example": "Focus on clickable cards.",
+      "source": "inventory.json · shadow scale",
+      "type": "shadow"
+    },
+    "shadow.legacy": {
+      "layer": "primitive",
+      "values": {
+        "*": "0 2px 4px #999999"
+      },
+      "css": "--shadow-legacy",
+      "purpose": "Legacy panel shadow.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · shadow scale",
+      "deprecated": "Migrate to elevation.raised.",
+      "type": "shadow"
+    },
+    "elevation.raised": {
+      "layer": "semantic",
+      "values": {
+        "light": "@shadow.sm",
+        "dark": "@shadow.dark.sm"
+      },
+      "css": "--elevation-raised",
+      "purpose": "Surfaces above the page.",
+      "example": "Book card.",
+      "avoid": "Do not use on list items.",
+      "source": "inventory.json · elevation contract",
+      "level": 1,
+      "type": "shadow"
+    },
+    "elevation.dropdown": {
+      "layer": "semantic",
+      "values": {
+        "*": "@shadow.md"
+      },
+      "css": "--elevation-dropdown",
+      "purpose": "Open menus.",
+      "example": "Sort by menu.",
+      "avoid": "Do not use on cards.",
+      "source": "inventory.json · elevation contract",
+      "level": 2,
+      "type": "shadow"
+    },
+    "elevation.dialog": {
+      "layer": "semantic",
+      "values": {
+        "*": "@shadow.sm"
+      },
+      "css": "--elevation-dialog",
+      "purpose": "Dialogs above the page.",
+      "example": "Loan dialog.",
+      "avoid": "Do not use on menus.",
+      "source": "inventory.json · elevation contract",
+      "level": 3,
+      "type": "shadow"
+    },
+    "elevation.toast": {
+      "layer": "semantic",
+      "values": {
+        "*": "@shadow.xl"
+      },
+      "css": "--elevation-toast",
+      "purpose": "Floating notices.",
+      "example": "Book returned.",
+      "source": "inventory.json · elevation contract",
+      "level": 4,
+      "type": "shadow"
+    }
+  }
+}

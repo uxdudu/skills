@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Hugeicons · @hugeicons/core-free-icons 4.4.0
+MIT License
+
+Copyright (c) 2025 Hugeicons
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reading library · Spacing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --color-gray-50: oklch(98.5% 0.002 247.839);
+  --color-gray-100: oklch(96.7% 0.003 264.542);
+  --color-gray-200: oklch(92.8% 0.006 264.531);
+  --color-gray-300: oklch(87.2% 0.01 258.338);
+  --color-gray-400: oklch(70.7% 0.022 261.325);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-800: oklch(27.8% 0.033 256.848);
+  --color-gray-900: oklch(21% 0.034 264.665);
+  --color-gray-950: oklch(13% 0.028 261.692);
+
+  --canvas: #fff;
+  --bg: var(--color-gray-50);
+  --surface: var(--color-gray-100);
+  --ink: var(--color-gray-900);
+  --body: var(--color-gray-800);
+  --muted: var(--color-gray-600);
+  --line: var(--color-gray-200);
+  --line-strong: var(--color-gray-300);
+  --dock-surface: color-mix(in oklch, var(--bg) 75%, transparent);
+
+  --pass-bg: #e7f5ee;
+  --pass-fg: #146449;
+  --fail-bg: #fcebef;
+  --fail-fg: #982c42;
+  --warn-bg: #fff1d9;
+  --warn-fg: #865009;
+  --info-bg: #eaf1ff;
+  --info-fg: #285497;
+  --audit-pass-base: #d9efe6;
+  --audit-pass-ink: #237d60;
+  --audit-pending-base: #fae9cf;
+  --audit-pending-ink: #a8611d;
+  --usage-mark: #5279bc;
+}
+
+.status[data-status=pass]{--badge-bg:var(--pass-bg);--badge-fg:var(--pass-fg)}
+.status[data-status=fail],[data-tone=fail]{--badge-bg:var(--fail-bg);--badge-fg:var(--fail-fg)}
+.status[data-status=near],[data-tone=warn]{--badge-bg:var(--warn-bg);--badge-fg:var(--warn-fg)}
+[data-tone=gap]{--badge-bg:var(--info-bg);--badge-fg:var(--info-fg)}
+
+:root{--radius:.5rem;--radius-sm:calc(var(--radius)*.5);--radius-lg:calc(var(--radius)*1.5);--radius-pill:calc(var(--radius)*999);--ease:cubic-bezier(.23,1,.32,1);--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,monospace;color-scheme:light}
+*{box-sizing:border-box}html{background:var(--canvas);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;color:var(--body);font:400 15px/26px Inter,ui-sans-serif,system-ui,sans-serif;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+code{font:400 13px/19.5px var(--mono);color:var(--ink);overflow-wrap:anywhere}
+small{display:block;color:var(--muted);font-size:13px;line-height:19.5px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:var(--radius-sm)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+main{max-width:720px;margin:0 auto;padding:100px 24px 180px}
+section{margin-top:104px;scroll-margin-top:48px}
+ol,ul{list-style:none;margin:0;padding:0}
+p{margin:0}
+.tag{display:inline-flex;align-items:center;font-size:12px;line-height:18px;font-weight:500;color:var(--badge-fg,var(--ink));background:var(--badge-bg);padding:1px 8px;border-radius:var(--radius-pill);white-space:nowrap}
+
+.intro{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px 14px;align-items:center}
+.mark{display:grid;place-items:center;width:56px;height:56px;border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+.mk-space{display:grid;gap:4px;justify-items:start}.mk-space i{height:4px;border-radius:1px;background:var(--usage-mark)}.mk-space i:nth-child(1){width:8px}.mk-space i:nth-child(2){width:16px}.mk-space i:nth-child(3){width:28px}
+.mk-radius{width:26px;height:26px;border:1.5px solid var(--ink);border-right:0;border-bottom:0;border-top-left-radius:14px;transform:translate(3px,3px)}
+.mk-border{width:28px;height:22px;border:3px solid var(--ink);border-radius:4px}
+.mk-shadow{width:28px;height:22px;border-radius:5px;background:var(--canvas);box-shadow:0 1px 2px rgb(0 0 0 / .08),0 6px 14px -4px rgb(0 0 0 / .22)}
+.mk-grid{display:flex;gap:3px}.mk-grid i{width:5px;height:26px;border-radius:1px;background:var(--usage-mark);opacity:.75}
+h1{margin:4px 0 0;font-size:15px;line-height:18px;font-weight:500;color:var(--ink)}
+.subtitle{color:var(--muted);font-size:15px;line-height:18px}
+.scope{grid-column:1/-1;max-width:600px;font-size:13px;line-height:1.5;color:var(--muted);text-wrap:pretty}
+
+.section-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+h2{margin:0;font-size:16px;line-height:24px;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+h3{margin:48px 0 8px;font-size:14px;line-height:20px;font-weight:500;color:var(--ink)}
+h3 span{color:var(--muted);font-weight:400;margin-left:4px}
+.rule{flex:1;height:1px;background:var(--line)}
+.lead{color:var(--muted);font-size:14px;line-height:22.4px;max-width:560px;text-wrap:pretty}
+.lead code{font-size:12.5px;color:var(--body)}
+h3+.lead{margin-bottom:12px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:24px 0 8px}
+.shown{color:var(--muted);font-size:13px;line-height:19.5px;font-variant-numeric:tabular-nums}
+.segmented{display:inline-flex;gap:2px;padding:3px;border-radius:var(--radius-pill);background:var(--surface)}
+.segmented button{font:500 13px/19.5px Inter,ui-sans-serif,system-ui,sans-serif;color:var(--muted);background:transparent;border:0;border-radius:var(--radius-pill);padding:5px 12px;cursor:pointer;transition:color 160ms var(--ease),background-color 160ms var(--ease);touch-action:manipulation}
+.segmented button span{color:var(--muted);font-variant-numeric:tabular-nums;margin-left:2px}
+.segmented button[aria-pressed=true]{color:var(--ink);background:var(--canvas);box-shadow:0 1px 2px color-mix(in oklch,var(--color-gray-950) 6%,transparent),0 0 0 .5px color-mix(in oklch,var(--color-gray-950) 8%,transparent)}
+.search{display:flex;align-items:center;gap:8px;width:min(100%,280px);padding:0 14px;height:34px;border-radius:var(--radius-pill);background:var(--surface)}
+.search svg{flex:none;color:var(--muted)}
+.search input{flex:1;min-width:0;border:0;background:transparent;font:400 14px/20px Inter,ui-sans-serif,system-ui,sans-serif;color:var(--ink);outline:0}
+.search:focus-within{box-shadow:inset 0 0 0 1px var(--ink)}
+.search input::placeholder{color:var(--muted)}
+.rows{border-top:1px solid var(--line)}
+.rows>li{border-bottom:1px solid var(--line)}
+.rows>li[hidden]{display:none}
+.empty-state{padding:24px 0;color:var(--muted);font-size:14px}
+.pm{display:contents}
+
+.token{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,.95fr) 148px;gap:16px;align-items:center;padding:14px 0}
+.token.wide{grid-template-columns:minmax(0,1fr) minmax(0,.95fr) 148px}
+.token.wide .spec{grid-column:1/-1;grid-row:2}
+.spec{display:flex;align-items:center;min-height:40px}
+.token-name,.token-value{display:grid;gap:2px;min-width:0}
+.token-name>span{font-size:13px;line-height:19.5px;color:var(--muted);text-wrap:pretty}
+.token-value small{font-size:12px;line-height:18px}
+.token-value code{font-size:12.5px}
+.token-tags{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}
+.sp-space{display:flex;align-items:center;width:88px;height:24px}
+.sp-space i{height:16px;border-radius:2px;background:color-mix(in oklch,var(--usage-mark) 22%,transparent);box-shadow:inset 1px 0 0 var(--usage-mark),inset -1px 0 0 var(--usage-mark)}
+.sp-space.over i{mask-image:linear-gradient(90deg,#000 80%,transparent)}
+.sp-radius{width:64px;height:44px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.sp-border{width:64px;height:40px;border:0 solid var(--ink);border-radius:6px;background:var(--canvas)}
+.sp-shadow{width:64px;height:40px;border-radius:8px;background:var(--canvas)}
+.token:has(.sp-shadow) .spec{padding-left:6px}
+.sp-ruler{position:relative;width:88px;height:24px;border-bottom:1px solid var(--line-strong)}
+.sp-ruler i{position:absolute;bottom:-4px;width:2px;height:20px;margin-left:-1px;border-radius:1px;background:var(--usage-mark)}
+.sp-grid{display:flex;gap:var(--g);width:100%;height:40px;padding:0 var(--m);border-radius:6px;background:repeating-linear-gradient(135deg,var(--surface) 0 4px,var(--canvas) 4px 7px);box-shadow:inset 0 0 0 1px var(--line)}
+.sp-grid i{flex:1;background:color-mix(in oklch,var(--usage-mark) 22%,var(--canvas));box-shadow:inset 0 0 0 1px color-mix(in oklch,var(--usage-mark) 45%,transparent)}
+.sp-icon{display:grid;place-items:center;min-width:44px;min-height:44px;color:var(--ink)}
+.sp-target{display:grid;place-items:center;color:var(--ink);border-radius:6px;outline:1px dashed var(--usage-mark);outline-offset:-1px;background:color-mix(in oklch,var(--usage-mark) 8%,transparent)}
+.sp-missing{display:grid;place-items:center;width:24px;height:24px;border-radius:5px;font-size:12px;color:var(--muted);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.sp-duration{position:relative;display:block;width:88px;height:24px}
+.sp-duration i{position:absolute;left:0;top:10px;height:4px;border-radius:2px;background:var(--usage-mark)}
+.sp-duration::before{content:"";position:absolute;inset:11px 0 auto;height:2px;background:var(--line)}
+.sp-duration b,.sp-easing b{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.sp-duration b{left:0;top:8px}
+.sp-easing{position:relative;display:block;width:56px;height:40px;color:var(--ink)}
+.sp-easing b{left:0;bottom:0}
+.nested{display:grid;grid-template-columns:96px minmax(0,1fr) 148px;gap:16px;align-items:center;padding:14px 0}
+.nest-demo{display:grid;width:80px;height:56px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.nest-demo i{background:var(--canvas);box-shadow:inset 0 0 0 1px var(--line-strong)}
+.nest-copy{display:grid;gap:2px;min-width:0}
+.nest-copy strong{font-weight:500;color:var(--ink);font-size:14px}
+.nest-copy code{font-size:12px}
+.nested .status{justify-self:end}
+
+.status{display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:var(--radius-pill);font-size:12px;line-height:18px;font-weight:500;white-space:nowrap;background:var(--badge-bg);color:var(--badge-fg)}
+.finding{display:grid;gap:8px;padding:18px 0;scroll-margin-top:32px}
+.finding-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.finding-name{display:grid;gap:2px;min-width:0}
+.finding-name strong{font-weight:500;color:var(--ink);font-size:14px}
+.finding-name>span{font-size:13px;line-height:19.5px;color:var(--muted)}
+.finding>p{font-size:14px;line-height:22.4px;color:var(--body);max-width:600px;text-wrap:pretty}
+.fix{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:10px 14px;border-radius:var(--radius);background:var(--surface)}
+.fix-label{font-size:13px;line-height:19.5px;color:var(--muted)}
+.swap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
+.arrow{display:inline-flex;color:var(--muted);margin:0 2px;align-self:center}
+.unverified{margin-top:24px;padding:16px 18px;border-radius:var(--radius-lg);box-shadow:inset 0 0 0 1px var(--line)}
+.unverified p{font-size:13px;line-height:20px;color:var(--muted)}
+.unverified p+p{margin-top:6px}
+.unverified strong{color:var(--ink);font-weight:500}
+
+.usage{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 32px;gap:6px 20px;align-items:center;padding:16px 0}
+.usage-name{display:flex;align-items:center;gap:8px;min-width:0;flex-wrap:wrap}
+.units{display:flex;flex-wrap:wrap;gap:3px}
+.units i{width:10px;height:10px;border-radius:calc(var(--radius-sm)*.5);background:var(--usage-mark)}
+.units em{font-style:normal;font-size:12px;color:var(--muted)}
+.count{text-align:right;font-variant-numeric:tabular-nums;font-weight:500;color:var(--ink);font-size:15px}
+.locations{grid-column:1/-1;font-family:var(--mono);font-size:12px;line-height:18px;color:var(--muted);overflow-wrap:anywhere}
+.note{margin-top:16px;font-size:13px;line-height:19.5px;color:var(--muted);text-wrap:pretty}
+.note code{font-size:12px;color:var(--body)}
+.loose{display:grid;gap:10px;padding:18px 0}
+.loose-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.loose-head small{font-family:var(--mono);font-size:12px}
+.decls{display:grid;gap:6px}
+.decls li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;font-size:13px}
+.decls code{font-size:12.5px}
+small.inline{display:inline;font-size:12px}
+
+.doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px 20px;padding:18px 0}
+.doc-name{display:grid;gap:2px;align-content:start}
+.doc-name span{font-size:13px;line-height:19.5px;color:var(--muted)}
+.doc p{font-size:14px;line-height:22.4px;color:var(--body)}
+.issues{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.issues li{font-size:12px;line-height:18px;color:var(--info-fg);background:var(--info-bg);padding:2px 9px;border-radius:var(--radius-pill)}
+.issues code{font-size:12px;color:inherit}
+details{margin-top:20px;font-size:14px}
+summary{cursor:pointer;color:var(--ink);font-weight:500;list-style:none;display:inline-flex;gap:6px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary>svg{flex:none;color:var(--muted)}
+details[open]>summary>svg{transform:rotate(45deg)}
+details ul{margin-top:12px;display:grid;gap:8px}
+details li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;font-size:13px;line-height:19.5px;color:var(--muted)}
+footer{margin-top:104px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;line-height:19.5px;color:var(--muted)}
+
+.dock{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:3;display:flex;gap:2px;padding:4px 6px;border-radius:var(--radius-pill);background:var(--dock-surface);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 1px 2px color-mix(in oklch,var(--color-gray-950) 5%,transparent),0 2px 4px color-mix(in oklch,var(--color-gray-950) 2%,transparent),0 0 0 .5px color-mix(in oklch,var(--color-gray-950) 8%,transparent)}
+.dock a{font-size:13px;line-height:19.5px;font-weight:500;color:var(--muted);text-decoration:none;padding:6px 14px;border-radius:var(--radius-pill);white-space:nowrap;transition:color 160ms var(--ease),background-color 160ms var(--ease);-webkit-tap-highlight-color:transparent}
+.dock a[aria-current]{color:var(--ink);background:var(--line)}
+.fade{position:fixed;left:0;right:0;bottom:0;height:120px;pointer-events:none;z-index:2}
+.fade i{position:absolute;inset:0}
+.fade i:nth-child(1){backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);mask-image:linear-gradient(to top,#000 55%,transparent 100%)}
+.fade i:nth-child(2){backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);mask-image:linear-gradient(to top,#000 30%,transparent 70%)}
+.fade i:nth-child(3){backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);mask-image:linear-gradient(to top,#000 0%,transparent 30%)}
+body[data-mode="0"] [data-m]:not([data-m="0"]){display:none}
+body[data-mode="1"] [data-m]:not([data-m="1"]){display:none}
+
+@media (prefers-reduced-motion:no-preference){
+  summary>svg{transition:transform 160ms var(--ease)}
+  .sp-duration b{transition:transform var(--d) cubic-bezier(.2,.8,.2,1)}
+  .sp-easing b{transition:transform 900ms var(--e)}
+}
+@media (hover:hover) and (pointer:fine){
+  .segmented button:hover,.dock a:hover{color:var(--ink)}
+  .token:hover .sp-duration b{transform:translateX(80px)}
+  .token:hover .sp-easing b{transform:translate(48px,-32px)}
+}
+@media (max-width:640px){
+  main{padding:56px 20px 160px}
+  section{margin-top:80px}
+  .token{grid-template-columns:72px minmax(0,1fr);gap:8px 14px}
+  .token .spec{grid-row:span 2}
+  .token-value{grid-column:2}
+  .token-tags{grid-column:2;justify-content:flex-start}
+  .token.wide{grid-template-columns:minmax(0,1fr)}
+  .token.wide .spec{grid-row:auto;grid-column:1}
+  .token.wide .token-value,.token.wide .token-tags{grid-column:1}
+  .sp-space,.sp-duration,.sp-ruler{width:64px}
+  .nested{grid-template-columns:1fr;gap:8px}
+  .finding-head{flex-direction:column;gap:8px}
+  .usage{grid-template-columns:minmax(0,1fr) 32px}
+  .units{grid-column:1/-1;grid-row:2}
+  .doc,details li{grid-template-columns:1fr}
+  .issues{grid-column:1}
+  .dock{padding:4px}
+  .dock a{padding:6px 8px}
+  .tools{flex-direction:column;align-items:stretch}
+  .segmented{align-self:flex-start;max-width:100%;overflow-x:auto}
+  .search{width:100%}
+}
+@media (pointer:coarse){.search input{font-size:16px}}
+
+.audit-overview{margin:30px 0 0;display:grid;gap:30px}
+.audit-score,.audit-tasks{background:var(--surface);border-radius:var(--radius-lg)}
+.audit-score{padding:24px}
+.audit-score h2,.audit-queue h2{margin:0;font-size:15px;line-height:1.4;font-weight:600;color:var(--ink)}
+.audit-scoreline{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 15px;margin:10px 0 16px}
+.audit-value{color:var(--ink);font-size:clamp(44px,7vw,64px);font-weight:500;line-height:1;letter-spacing:-.075em;font-variant-numeric:tabular-nums}
+.audit-value span{font-size:.54em;letter-spacing:-.06em;margin-left:.09em}
+.audit-caption{font-size:14px;line-height:1.5;color:var(--muted)}
+.audit-caption strong{font-weight:600;color:var(--ink)}
+.audit-strip{display:block;width:100%;height:48px;border-radius:var(--radius-sm);shape-rendering:crispEdges}
+.audit-pass-base{fill:var(--audit-pass-base)}.audit-pass-ink{fill:var(--audit-pass-ink)}
+.audit-pending-base{fill:var(--audit-pending-base)}.audit-pending-ink{fill:var(--audit-pending-ink)}
+.audit-glint{opacity:0;pointer-events:none;filter:brightness(.54);mask-image:linear-gradient(90deg,transparent calc(var(--audit-light,50%) - 56px),#000 var(--audit-light,50%),transparent calc(var(--audit-light,50%) + 56px))}
+.audit-legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;color:var(--body);font-size:13px;line-height:1.5;font-variant-numeric:tabular-nums}
+.audit-legend li{display:flex;gap:7px;align-items:center}
+.audit-legend i{flex:none;width:8px;height:8px;border-radius:1px}
+.audit-pass-key{background:var(--audit-pass-ink)}.audit-pending-key{background:var(--audit-pending-ink)}
+.audit-notice{margin-top:8px;color:var(--muted);font-size:13px;line-height:1.5}
+.audit-method{margin:15px 0 0;padding:11px 0 0;border:0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.5}
+.audit-method summary{color:var(--muted)}
+.audit-method dl{display:grid;gap:4px;margin:10px 0 6px}
+.audit-method dl div{display:flex;justify-content:space-between;gap:12px}
+.audit-method dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.audit-queue h2{margin-bottom:12px}
+.audit-tasks{overflow:hidden}
+.audit-tasks>li+li{border-top:1px solid var(--line)}
+.audit-tasks a{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 18px;text-decoration:none;transition:background-color 160ms var(--ease)}
+.audit-tasks a:focus-visible{outline-offset:-2px}
+.audit-tasks li:first-child a{border-start-start-radius:var(--radius-lg);border-start-end-radius:var(--radius-lg)}
+.audit-tasks li:last-child a{border-end-start-radius:var(--radius-lg);border-end-end-radius:var(--radius-lg)}
+.audit-icon{display:grid;place-items:center;color:var(--badge-fg,var(--muted))}
+.audit-task-copy{display:grid;gap:2px;overflow-wrap:anywhere;font-size:13px;line-height:1.45;color:var(--muted)}
+.audit-task-copy strong{font-size:14px;font-weight:600;color:var(--ink)}
+.audit-task-end{display:flex;align-items:center;gap:14px;color:var(--muted)}
+.audit-badge{display:flex;gap:5px;align-items:center;padding:2px 8px;border-radius:var(--radius-pill);background:var(--badge-bg);color:var(--badge-fg);font-size:12px;line-height:1.5;white-space:nowrap}
+.audit-badge b{font-weight:600;font-variant-numeric:tabular-nums}
+@media (hover:hover) and (pointer:fine){.audit-tasks a:hover{background:var(--line)}}
+@media (prefers-reduced-motion:no-preference){
+  .audit-grain{animation:audit-reveal 540ms var(--ease) backwards}
+  @keyframes audit-reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .audit-glint{transition:opacity 180ms var(--ease)}
+  .audit-strip:hover .audit-glint{opacity:.5}
+}
+@media (max-width:480px){
+  .audit-overview{gap:24px}.audit-score{padding:16px}.audit-strip{height:36px}
+  .audit-tasks a{padding:12px;gap:4px 8px;grid-template-columns:18px minmax(0,1fr) 16px}
+  .audit-icon{align-self:start}.audit-task-end{display:contents}.audit-task-end>svg{grid-column:3;grid-row:1}
+  .audit-badge{grid-column:2;grid-row:2;justify-self:start}
+}
+@media (prefers-reduced-motion:reduce){
+  .audit-tasks a{transition:none}
+  .audit-grain{animation:audit-appear 150ms var(--ease) backwards}
+  @keyframes audit-appear{from{opacity:.72}to{opacity:1}}
+}
+
+</style>
+</head>
+<body data-mode="0">
+<main>
+  <div id="resumo">
+  <header class="intro">
+    <span class="mark" aria-hidden="true"><span class="mk-space"><i></i><i></i><i></i></span></span>
+    <div><h1>Reading library</h1><p class="subtitle">Spacing · Confortável and Compacto · 1 consumer file</p></div>
+    <p class="scope">Illustrative example · comfortable and compact densities · 1 stylesheet · data does not represent a real product.</p>
+  </header>
+  <section class="audit-overview" aria-labelledby="audit-title">
+    <div class="audit-score">
+      <h2 id="audit-title">Audit results</h2>
+      <div class="audit-scoreline"><p class="audit-value">88.8<span>%</span></p><p class="audit-caption"><strong>32 of 36</strong> checks passed</p></div>
+      <svg class="audit-strip" viewBox="0 0 480 32" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id="audit-pass"><rect width="426.66666666666663" height="32"/></clipPath>
+      <clipPath id="audit-pending"><rect x="426.66666666666663" width="53.33333333333337" height="32"/></clipPath>
+      <g id="audit-texture"><path class="audit-pass-ink" clip-path="url(#audit-pass)" d="M0 0h3v3h-3zM8 0h3v3h-3zM16 0h3v3h-3zM24 0h3v3h-3zM32 0h3v3h-3zM40 0h3v3h-3zM48 0h3v3h-3zM56 0h3v3h-3zM64 0h3v3h-3zM72 0h3v3h-3zM80 0h3v3h-3zM88 0h3v3h-3zM96 0h3v3h-3zM104 0h3v3h-3zM112 0h3v3h-3zM120 0h3v3h-3zM128 0h3v3h-3zM136 0h3v3h-3zM144 0h3v3h-3zM152 0h3v3h-3zM160 0h3v3h-3zM168 0h3v3h-3zM176 0h3v3h-3zM184 0h3v3h-3zM192 0h3v3h-3zM200 0h3v3h-3zM208 0h3v3h-3zM216 0h3v3h-3zM224 0h3v3h-3zM232 0h3v3h-3zM240 0h3v3h-3zM248 0h3v3h-3zM256 0h3v3h-3zM264 0h3v3h-3zM272 0h3v3h-3zM276 0h3v3h-3zM280 0h3v3h-3zM288 0h3v3h-3zM292 0h3v3h-3zM296 0h3v3h-3zM304 0h3v3h-3zM308 0h3v3h-3zM312 0h3v3h-3zM320 0h3v3h-3zM324 0h3v3h-3zM328 0h3v3h-3zM336 0h3v3h-3zM340 0h3v3h-3zM344 0h3v3h-3zM352 0h3v3h-3zM356 0h3v3h-3zM360 0h3v3h-3zM368 0h3v3h-3zM372 0h3v3h-3zM376 0h3v3h-3zM384 0h3v3h-3zM388 0h3v3h-3zM392 0h3v3h-3zM396 0h3v3h-3zM400 0h3v3h-3zM404 0h3v3h-3zM408 0h3v3h-3zM412 0h3v3h-3zM416 0h3v3h-3zM420 0h3v3h-3zM424 0h3v3h-3zM428 0h3v3h-3zM432 0h3v3h-3zM436 0h3v3h-3zM440 0h3v3h-3zM444 0h3v3h-3zM448 0h3v3h-3zM452 0h3v3h-3zM456 0h3v3h-3zM460 0h3v3h-3zM464 0h3v3h-3zM468 0h3v3h-3zM472 0h3v3h-3zM476 0h3v3h-3zM4 4h3v3h-3zM20 4h3v3h-3zM36 4h3v3h-3zM52 4h3v3h-3zM68 4h3v3h-3zM84 4h3v3h-3zM100 4h3v3h-3zM108 4h3v3h-3zM116 4h3v3h-3zM124 4h3v3h-3zM132 4h3v3h-3zM140 4h3v3h-3zM148 4h3v3h-3zM156 4h3v3h-3zM164 4h3v3h-3zM172 4h3v3h-3zM180 4h3v3h-3zM188 4h3v3h-3zM196 4h3v3h-3zM204 4h3v3h-3zM212 4h3v3h-3zM220 4h3v3h-3zM228 4h3v3h-3zM236 4h3v3h-3zM244 4h3v3h-3zM252 4h3v3h-3zM260 4h3v3h-3zM268 4h3v3h-3zM276 4h3v3h-3zM284 4h3v3h-3zM292 4h3v3h-3zM300 4h3v3h-3zM308 4h3v3h-3zM316 4h3v3h-3zM324 4h3v3h-3zM332 4h3v3h-3zM340 4h3v3h-3zM348 4h3v3h-3zM356 4h3v3h-3zM364 4h3v3h-3zM372 4h3v3h-3zM380 4h3v3h-3zM388 4h3v3h-3zM396 4h3v3h-3zM404 4h3v3h-3zM412 4h3v3h-3zM420 4h3v3h-3zM428 4h3v3h-3zM436 4h3v3h-3zM444 4h3v3h-3zM452 4h3v3h-3zM460 4h3v3h-3zM468 4h3v3h-3zM476 4h3v3h-3zM0 8h3v3h-3zM8 8h3v3h-3zM16 8h3v3h-3zM24 8h3v3h-3zM32 8h3v3h-3zM40 8h3v3h-3zM48 8h3v3h-3zM56 8h3v3h-3zM64 8h3v3h-3zM72 8h3v3h-3zM80 8h3v3h-3zM88 8h3v3h-3zM96 8h3v3h-3zM104 8h3v3h-3zM112 8h3v3h-3zM120 8h3v3h-3zM128 8h3v3h-3zM136 8h3v3h-3zM144 8h3v3h-3zM152 8h3v3h-3zM160 8h3v3h-3zM168 8h3v3h-3zM176 8h3v3h-3zM184 8h3v3h-3zM192 8h3v3h-3zM200 8h3v3h-3zM208 8h3v3h-3zM216 8h3v3h-3zM224 8h3v3h-3zM232 8h3v3h-3zM240 8h3v3h-3zM248 8h3v3h-3zM252 8h3v3h-3zM256 8h3v3h-3zM264 8h3v3h-3zM268 8h3v3h-3zM272 8h3v3h-3zM280 8h3v3h-3zM284 8h3v3h-3zM288 8h3v3h-3zM296 8h3v3h-3zM300 8h3v3h-3zM304 8h3v3h-3zM312 8h3v3h-3zM316 8h3v3h-3zM320 8h3v3h-3zM328 8h3v3h-3zM332 8h3v3h-3zM336 8h3v3h-3zM344 8h3v3h-3zM348 8h3v3h-3zM352 8h3v3h-3zM360 8h3v3h-3zM364 8h3v3h-3zM368 8h3v3h-3zM372 8h3v3h-3zM376 8h3v3h-3zM380 8h3v3h-3zM384 8h3v3h-3zM388 8h3v3h-3zM392 8h3v3h-3zM396 8h3v3h-3zM400 8h3v3h-3zM404 8h3v3h-3zM408 8h3v3h-3zM412 8h3v3h-3zM416 8h3v3h-3zM420 8h3v3h-3zM424 8h3v3h-3zM428 8h3v3h-3zM432 8h3v3h-3zM436 8h3v3h-3zM440 8h3v3h-3zM444 8h3v3h-3zM448 8h3v3h-3zM452 8h3v3h-3zM456 8h3v3h-3zM460 8h3v3h-3zM464 8h3v3h-3zM468 8h3v3h-3zM472 8h3v3h-3zM476 8h3v3h-3zM12 12h3v3h-3zM28 12h3v3h-3zM44 12h3v3h-3zM60 12h3v3h-3zM76 12h3v3h-3zM92 12h3v3h-3zM100 12h3v3h-3zM108 12h3v3h-3zM116 12h3v3h-3zM124 12h3v3h-3zM132 12h3v3h-3zM140 12h3v3h-3zM148 12h3v3h-3zM156 12h3v3h-3zM164 12h3v3h-3zM172 12h3v3h-3zM180 12h3v3h-3zM188 12h3v3h-3zM196 12h3v3h-3zM204 12h3v3h-3zM212 12h3v3h-3zM220 12h3v3h-3zM228 12h3v3h-3zM236 12h3v3h-3zM244 12h3v3h-3zM252 12h3v3h-3zM260 12h3v3h-3zM268 12h3v3h-3zM276 12h3v3h-3zM284 12h3v3h-3zM292 12h3v3h-3zM300 12h3v3h-3zM308 12h3v3h-3zM316 12h3v3h-3zM324 12h3v3h-3zM332 12h3v3h-3zM340 12h3v3h-3zM348 12h3v3h-3zM356 12h3v3h-3zM364 12h3v3h-3zM372 12h3v3h-3zM380 12h3v3h-3zM388 12h3v3h-3zM396 12h3v3h-3zM404 12h3v3h-3zM412 12h3v3h-3zM420 12h3v3h-3zM428 12h3v3h-3zM436 12h3v3h-3zM444 12h3v3h-3zM452 12h3v3h-3zM456 12h3v3h-3zM460 12h3v3h-3zM468 12h3v3h-3zM472 12h3v3h-3zM476 12h3v3h-3zM0 16h3v3h-3zM8 16h3v3h-3zM16 16h3v3h-3zM24 16h3v3h-3zM32 16h3v3h-3zM40 16h3v3h-3zM48 16h3v3h-3zM56 16h3v3h-3zM64 16h3v3h-3zM72 16h3v3h-3zM80 16h3v3h-3zM88 16h3v3h-3zM96 16h3v3h-3zM104 16h3v3h-3zM112 16h3v3h-3zM116 16h3v3h-3zM120 16h3v3h-3zM128 16h3v3h-3zM132 16h3v3h-3zM136 16h3v3h-3zM144 16h3v3h-3zM148 16h3v3h-3zM152 16h3v3h-3zM160 16h3v3h-3zM164 16h3v3h-3zM168 16h3v3h-3zM176 16h3v3h-3zM180 16h3v3h-3zM184 16h3v3h-3zM192 16h3v3h-3zM196 16h3v3h-3zM200 16h3v3h-3zM208 16h3v3h-3zM212 16h3v3h-3zM216 16h3v3h-3zM224 16h3v3h-3zM228 16h3v3h-3zM232 16h3v3h-3zM236 16h3v3h-3zM240 16h3v3h-3zM244 16h3v3h-3zM248 16h3v3h-3zM252 16h3v3h-3zM256 16h3v3h-3zM260 16h3v3h-3zM264 16h3v3h-3zM268 16h3v3h-3zM272 16h3v3h-3zM276 16h3v3h-3zM280 16h3v3h-3zM284 16h3v3h-3zM288 16h3v3h-3zM292 16h3v3h-3zM296 16h3v3h-3zM300 16h3v3h-3zM304 16h3v3h-3zM308 16h3v3h-3zM312 16h3v3h-3zM316 16h3v3h-3zM320 16h3v3h-3zM324 16h3v3h-3zM328 16h3v3h-3zM332 16h3v3h-3zM336 16h3v3h-3zM340 16h3v3h-3zM344 16h3v3h-3zM348 16h3v3h-3zM352 16h3v3h-3zM356 16h3v3h-3zM360 16h3v3h-3zM364 16h3v3h-3zM368 16h3v3h-3zM372 16h3v3h-3zM376 16h3v3h-3zM380 16h3v3h-3zM384 16h3v3h-3zM388 16h3v3h-3zM392 16h3v3h-3zM396 16h3v3h-3zM400 16h3v3h-3zM404 16h3v3h-3zM408 16h3v3h-3zM412 16h3v3h-3zM416 16h3v3h-3zM420 16h3v3h-3zM424 16h3v3h-3zM428 16h3v3h-3zM432 16h3v3h-3zM436 16h3v3h-3zM440 16h3v3h-3zM444 16h3v3h-3zM448 16h3v3h-3zM452 16h3v3h-3zM456 16h3v3h-3zM460 16h3v3h-3zM464 16h3v3h-3zM468 16h3v3h-3zM472 16h3v3h-3zM476 16h3v3h-3zM4 20h3v3h-3zM12 20h3v3h-3zM20 20h3v3h-3zM28 20h3v3h-3zM36 20h3v3h-3zM44 20h3v3h-3zM52 20h3v3h-3zM60 20h3v3h-3zM68 20h3v3h-3zM76 20h3v3h-3zM84 20h3v3h-3zM92 20h3v3h-3zM100 20h3v3h-3zM108 20h3v3h-3zM116 20h3v3h-3zM124 20h3v3h-3zM132 20h3v3h-3zM140 20h3v3h-3zM148 20h3v3h-3zM156 20h3v3h-3zM164 20h3v3h-3zM172 20h3v3h-3zM180 20h3v3h-3zM188 20h3v3h-3zM196 20h3v3h-3zM204 20h3v3h-3zM212 20h3v3h-3zM220 20h3v3h-3zM228 20h3v3h-3zM236 20h3v3h-3zM244 20h3v3h-3zM252 20h3v3h-3zM260 20h3v3h-3zM268 20h3v3h-3zM276 20h3v3h-3zM284 20h3v3h-3zM292 20h3v3h-3zM300 20h3v3h-3zM304 20h3v3h-3zM308 20h3v3h-3zM316 20h3v3h-3zM320 20h3v3h-3zM324 20h3v3h-3zM332 20h3v3h-3zM336 20h3v3h-3zM340 20h3v3h-3zM348 20h3v3h-3zM352 20h3v3h-3zM356 20h3v3h-3zM364 20h3v3h-3zM368 20h3v3h-3zM372 20h3v3h-3zM380 20h3v3h-3zM384 20h3v3h-3zM388 20h3v3h-3zM396 20h3v3h-3zM400 20h3v3h-3zM404 20h3v3h-3zM412 20h3v3h-3zM416 20h3v3h-3zM420 20h3v3h-3zM424 20h3v3h-3zM428 20h3v3h-3zM432 20h3v3h-3zM436 20h3v3h-3zM440 20h3v3h-3zM444 20h3v3h-3zM448 20h3v3h-3zM452 20h3v3h-3zM456 20h3v3h-3zM460 20h3v3h-3zM464 20h3v3h-3zM468 20h3v3h-3zM472 20h3v3h-3zM476 20h3v3h-3zM0 24h3v3h-3zM8 24h3v3h-3zM16 24h3v3h-3zM24 24h3v3h-3zM32 24h3v3h-3zM40 24h3v3h-3zM48 24h3v3h-3zM56 24h3v3h-3zM64 24h3v3h-3zM72 24h3v3h-3zM80 24h3v3h-3zM88 24h3v3h-3zM92 24h3v3h-3zM96 24h3v3h-3zM104 24h3v3h-3zM108 24h3v3h-3zM112 24h3v3h-3zM120 24h3v3h-3zM124 24h3v3h-3zM128 24h3v3h-3zM136 24h3v3h-3zM140 24h3v3h-3zM144 24h3v3h-3zM152 24h3v3h-3zM156 24h3v3h-3zM160 24h3v3h-3zM168 24h3v3h-3zM172 24h3v3h-3zM176 24h3v3h-3zM184 24h3v3h-3zM188 24h3v3h-3zM192 24h3v3h-3zM200 24h3v3h-3zM204 24h3v3h-3zM208 24h3v3h-3zM212 24h3v3h-3zM216 24h3v3h-3zM220 24h3v3h-3zM224 24h3v3h-3zM228 24h3v3h-3zM232 24h3v3h-3zM236 24h3v3h-3zM240 24h3v3h-3zM244 24h3v3h-3zM248 24h3v3h-3zM252 24h3v3h-3zM256 24h3v3h-3zM260 24h3v3h-3zM264 24h3v3h-3zM268 24h3v3h-3zM272 24h3v3h-3zM276 24h3v3h-3zM280 24h3v3h-3zM284 24h3v3h-3zM288 24h3v3h-3zM292 24h3v3h-3zM296 24h3v3h-3zM300 24h3v3h-3zM304 24h3v3h-3zM308 24h3v3h-3zM312 24h3v3h-3zM316 24h3v3h-3zM320 24h3v3h-3zM324 24h3v3h-3zM328 24h3v3h-3zM332 24h3v3h-3zM336 24h3v3h-3zM340 24h3v3h-3zM344 24h3v3h-3zM348 24h3v3h-3zM352 24h3v3h-3zM356 24h3v3h-3zM360 24h3v3h-3zM364 24h3v3h-3zM368 24h3v3h-3zM372 24h3v3h-3zM376 24h3v3h-3zM380 24h3v3h-3zM384 24h3v3h-3zM388 24h3v3h-3zM392 24h3v3h-3zM396 24h3v3h-3zM400 24h3v3h-3zM404 24h3v3h-3zM408 24h3v3h-3zM412 24h3v3h-3zM416 24h3v3h-3zM420 24h3v3h-3zM424 24h3v3h-3zM428 24h3v3h-3zM432 24h3v3h-3zM436 24h3v3h-3zM440 24h3v3h-3zM444 24h3v3h-3zM448 24h3v3h-3zM452 24h3v3h-3zM456 24h3v3h-3zM460 24h3v3h-3zM464 24h3v3h-3zM468 24h3v3h-3zM472 24h3v3h-3zM476 24h3v3h-3zM4 28h3v3h-3zM12 28h3v3h-3zM20 28h3v3h-3zM28 28h3v3h-3zM36 28h3v3h-3zM44 28h3v3h-3zM52 28h3v3h-3zM60 28h3v3h-3zM68 28h3v3h-3zM76 28h3v3h-3zM84 28h3v3h-3zM92 28h3v3h-3zM100 28h3v3h-3zM108 28h3v3h-3zM116 28h3v3h-3zM124 28h3v3h-3zM132 28h3v3h-3zM140 28h3v3h-3zM148 28h3v3h-3zM156 28h3v3h-3zM164 28h3v3h-3zM172 28h3v3h-3zM180 28h3v3h-3zM188 28h3v3h-3zM196 28h3v3h-3zM204 28h3v3h-3zM212 28h3v3h-3zM220 28h3v3h-3zM228 28h3v3h-3zM236 28h3v3h-3zM244 28h3v3h-3zM252 28h3v3h-3zM260 28h3v3h-3zM268 28h3v3h-3zM276 28h3v3h-3zM280 28h3v3h-3zM284 28h3v3h-3zM292 28h3v3h-3zM296 28h3v3h-3zM300 28h3v3h-3zM308 28h3v3h-3zM312 28h3v3h-3zM316 28h3v3h-3zM324 28h3v3h-3zM328 28h3v3h-3zM332 28h3v3h-3zM340 28h3v3h-3zM344 28h3v3h-3zM348 28h3v3h-3zM356 28h3v3h-3zM360 28h3v3h-3zM364 28h3v3h-3zM372 28h3v3h-3zM376 28h3v3h-3zM380 28h3v3h-3zM388 28h3v3h-3zM392 28h3v3h-3zM396 28h3v3h-3zM400 28h3v3h-3zM404 28h3v3h-3zM408 28h3v3h-3zM412 28h3v3h-3zM416 28h3v3h-3zM420 28h3v3h-3zM424 28h3v3h-3zM428 28h3v3h-3zM432 28h3v3h-3zM436 28h3v3h-3zM440 28h3v3h-3zM444 28h3v3h-3zM448 28h3v3h-3zM452 28h3v3h-3zM456 28h3v3h-3zM460 28h3v3h-3zM464 28h3v3h-3zM468 28h3v3h-3zM472 28h3v3h-3zM476 28h3v3h-3z"/><path class="audit-pending-ink" clip-path="url(#audit-pending)" d="M92 0h3v3h-3zM108 0h3v3h-3zM124 0h3v3h-3zM140 0h3v3h-3zM156 0h3v3h-3zM172 0h3v3h-3zM188 0h3v3h-3zM204 0h3v3h-3zM212 0h3v3h-3zM220 0h3v3h-3zM228 0h3v3h-3zM236 0h3v3h-3zM244 0h3v3h-3zM252 0h3v3h-3zM260 0h3v3h-3zM268 0h3v3h-3zM276 0h3v3h-3zM284 0h3v3h-3zM292 0h3v3h-3zM300 0h3v3h-3zM308 0h3v3h-3zM316 0h3v3h-3zM324 0h3v3h-3zM332 0h3v3h-3zM340 0h3v3h-3zM348 0h3v3h-3zM356 0h3v3h-3zM364 0h3v3h-3zM372 0h3v3h-3zM380 0h3v3h-3zM388 0h3v3h-3zM396 0h3v3h-3zM404 0h3v3h-3zM412 0h3v3h-3zM420 0h3v3h-3zM428 0h3v3h-3zM436 0h3v3h-3zM444 0h3v3h-3zM452 0h3v3h-3zM460 0h3v3h-3zM468 0h3v3h-3zM476 0h3v3h-3zM8 4h3v3h-3zM16 4h3v3h-3zM24 4h3v3h-3zM32 4h3v3h-3zM40 4h3v3h-3zM48 4h3v3h-3zM56 4h3v3h-3zM64 4h3v3h-3zM72 4h3v3h-3zM80 4h3v3h-3zM88 4h3v3h-3zM96 4h3v3h-3zM104 4h3v3h-3zM112 4h3v3h-3zM120 4h3v3h-3zM128 4h3v3h-3zM136 4h3v3h-3zM144 4h3v3h-3zM152 4h3v3h-3zM160 4h3v3h-3zM168 4h3v3h-3zM176 4h3v3h-3zM184 4h3v3h-3zM192 4h3v3h-3zM200 4h3v3h-3zM208 4h3v3h-3zM216 4h3v3h-3zM224 4h3v3h-3zM232 4h3v3h-3zM240 4h3v3h-3zM248 4h3v3h-3zM256 4h3v3h-3zM264 4h3v3h-3zM272 4h3v3h-3zM280 4h3v3h-3zM288 4h3v3h-3zM296 4h3v3h-3zM304 4h3v3h-3zM312 4h3v3h-3zM320 4h3v3h-3zM328 4h3v3h-3zM336 4h3v3h-3zM344 4h3v3h-3zM352 4h3v3h-3zM360 4h3v3h-3zM368 4h3v3h-3zM376 4h3v3h-3zM380 4h3v3h-3zM384 4h3v3h-3zM392 4h3v3h-3zM396 4h3v3h-3zM400 4h3v3h-3zM408 4h3v3h-3zM412 4h3v3h-3zM416 4h3v3h-3zM424 4h3v3h-3zM428 4h3v3h-3zM432 4h3v3h-3zM440 4h3v3h-3zM444 4h3v3h-3zM448 4h3v3h-3zM456 4h3v3h-3zM460 4h3v3h-3zM464 4h3v3h-3zM472 4h3v3h-3zM476 4h3v3h-3zM116 8h3v3h-3zM132 8h3v3h-3zM148 8h3v3h-3zM164 8h3v3h-3zM180 8h3v3h-3zM196 8h3v3h-3zM212 8h3v3h-3zM228 8h3v3h-3zM236 8h3v3h-3zM244 8h3v3h-3zM252 8h3v3h-3zM260 8h3v3h-3zM268 8h3v3h-3zM276 8h3v3h-3zM284 8h3v3h-3zM292 8h3v3h-3zM300 8h3v3h-3zM308 8h3v3h-3zM316 8h3v3h-3zM324 8h3v3h-3zM332 8h3v3h-3zM340 8h3v3h-3zM348 8h3v3h-3zM356 8h3v3h-3zM364 8h3v3h-3zM372 8h3v3h-3zM380 8h3v3h-3zM388 8h3v3h-3zM396 8h3v3h-3zM404 8h3v3h-3zM412 8h3v3h-3zM420 8h3v3h-3zM428 8h3v3h-3zM436 8h3v3h-3zM444 8h3v3h-3zM452 8h3v3h-3zM460 8h3v3h-3zM468 8h3v3h-3zM476 8h3v3h-3zM0 12h3v3h-3zM16 12h3v3h-3zM32 12h3v3h-3zM40 12h3v3h-3zM48 12h3v3h-3zM56 12h3v3h-3zM64 12h3v3h-3zM72 12h3v3h-3zM80 12h3v3h-3zM88 12h3v3h-3zM96 12h3v3h-3zM104 12h3v3h-3zM112 12h3v3h-3zM120 12h3v3h-3zM128 12h3v3h-3zM136 12h3v3h-3zM144 12h3v3h-3zM152 12h3v3h-3zM160 12h3v3h-3zM168 12h3v3h-3zM176 12h3v3h-3zM184 12h3v3h-3zM192 12h3v3h-3zM200 12h3v3h-3zM208 12h3v3h-3zM216 12h3v3h-3zM224 12h3v3h-3zM232 12h3v3h-3zM240 12h3v3h-3zM248 12h3v3h-3zM256 12h3v3h-3zM264 12h3v3h-3zM272 12h3v3h-3zM280 12h3v3h-3zM288 12h3v3h-3zM296 12h3v3h-3zM304 12h3v3h-3zM312 12h3v3h-3zM320 12h3v3h-3zM328 12h3v3h-3zM336 12h3v3h-3zM344 12h3v3h-3zM352 12h3v3h-3zM360 12h3v3h-3zM368 12h3v3h-3zM376 12h3v3h-3zM384 12h3v3h-3zM392 12h3v3h-3zM400 12h3v3h-3zM404 12h3v3h-3zM408 12h3v3h-3zM416 12h3v3h-3zM420 12h3v3h-3zM424 12h3v3h-3zM432 12h3v3h-3zM436 12h3v3h-3zM440 12h3v3h-3zM448 12h3v3h-3zM452 12h3v3h-3zM456 12h3v3h-3zM464 12h3v3h-3zM468 12h3v3h-3zM472 12h3v3h-3zM268 16h3v3h-3zM284 16h3v3h-3zM300 16h3v3h-3zM316 16h3v3h-3zM332 16h3v3h-3zM348 16h3v3h-3zM364 16h3v3h-3zM380 16h3v3h-3zM388 16h3v3h-3zM396 16h3v3h-3zM404 16h3v3h-3zM412 16h3v3h-3zM420 16h3v3h-3zM428 16h3v3h-3zM436 16h3v3h-3zM444 16h3v3h-3zM452 16h3v3h-3zM460 16h3v3h-3zM468 16h3v3h-3zM476 16h3v3h-3zM72 20h3v3h-3zM88 20h3v3h-3zM104 20h3v3h-3zM120 20h3v3h-3zM136 20h3v3h-3zM152 20h3v3h-3zM168 20h3v3h-3zM184 20h3v3h-3zM192 20h3v3h-3zM200 20h3v3h-3zM208 20h3v3h-3zM216 20h3v3h-3zM224 20h3v3h-3zM232 20h3v3h-3zM240 20h3v3h-3zM248 20h3v3h-3zM256 20h3v3h-3zM264 20h3v3h-3zM272 20h3v3h-3zM280 20h3v3h-3zM288 20h3v3h-3zM296 20h3v3h-3zM304 20h3v3h-3zM312 20h3v3h-3zM320 20h3v3h-3zM328 20h3v3h-3zM336 20h3v3h-3zM344 20h3v3h-3zM352 20h3v3h-3zM360 20h3v3h-3zM368 20h3v3h-3zM376 20h3v3h-3zM384 20h3v3h-3zM392 20h3v3h-3zM400 20h3v3h-3zM408 20h3v3h-3zM416 20h3v3h-3zM424 20h3v3h-3zM432 20h3v3h-3zM440 20h3v3h-3zM448 20h3v3h-3zM456 20h3v3h-3zM464 20h3v3h-3zM472 20h3v3h-3zM292 24h3v3h-3zM308 24h3v3h-3zM324 24h3v3h-3zM340 24h3v3h-3zM356 24h3v3h-3zM372 24h3v3h-3zM388 24h3v3h-3zM404 24h3v3h-3zM412 24h3v3h-3zM420 24h3v3h-3zM428 24h3v3h-3zM436 24h3v3h-3zM444 24h3v3h-3zM452 24h3v3h-3zM460 24h3v3h-3zM468 24h3v3h-3zM476 24h3v3h-3zM96 28h3v3h-3zM112 28h3v3h-3zM128 28h3v3h-3zM144 28h3v3h-3zM160 28h3v3h-3zM176 28h3v3h-3zM192 28h3v3h-3zM208 28h3v3h-3zM216 28h3v3h-3zM224 28h3v3h-3zM232 28h3v3h-3zM240 28h3v3h-3zM248 28h3v3h-3zM256 28h3v3h-3zM264 28h3v3h-3zM272 28h3v3h-3zM280 28h3v3h-3zM288 28h3v3h-3zM296 28h3v3h-3zM304 28h3v3h-3zM312 28h3v3h-3zM320 28h3v3h-3zM328 28h3v3h-3zM336 28h3v3h-3zM344 28h3v3h-3zM352 28h3v3h-3zM360 28h3v3h-3zM368 28h3v3h-3zM376 28h3v3h-3zM384 28h3v3h-3zM392 28h3v3h-3zM400 28h3v3h-3zM408 28h3v3h-3zM416 28h3v3h-3zM424 28h3v3h-3zM432 28h3v3h-3zM440 28h3v3h-3zM448 28h3v3h-3zM456 28h3v3h-3zM464 28h3v3h-3zM472 28h3v3h-3z"/></g>
+    </defs>
+    <rect class="audit-pass-base" width="426.66666666666663" height="32"/>
+    <rect class="audit-pending-base" x="426.66666666666663" width="53.33333333333337" height="32"/>
+    <use class="audit-grain" href="#audit-texture"/>
+    <use class="audit-glint" href="#audit-texture"/>
+  </svg><ul class="audit-legend"><li><i class="audit-pass-key" aria-hidden="true"></i>32 passed</li><li><i class="audit-pending-key" aria-hidden="true"></i>4 pending</li></ul>
+
+      <details class="audit-method"><summary><svg data-icon="Add01" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.001 4.00101V20.001"/><path d="M20.001 12.001L4.00098 12.001"/></svg>What contributes to the score</summary><dl><div><dt>Tokens without failures</dt><dd>17 of 18</dd></div><div><dt>Documentation per token</dt><dd>15 of 18</dd></div></dl><p>The percentage displays up to one decimal place without rounding up. Warnings, hardcoded values, and usage data are excluded from the score and listed when they need review.</p></details>
+    </div>
+    <div class="audit-queue"><h2>What to fix</h2>
+      <ul class="audit-tasks" role="list"><li><a href="#achado-1" data-filter="findings:fail"><span class="audit-icon" data-tone="fail" aria-hidden="true"><svg data-icon="Alert02" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.9248 21H10.0752C5.44476 21 3.12955 21 2.27636 19.4939C1.42317 17.9879 2.60736 15.9914 4.97574 11.9985L6.90057 8.75333C9.17559 4.91778 10.3131 3 12 3C13.6869 3 14.8244 4.91777 17.0994 8.75332L19.0243 11.9985C21.3926 15.9914 22.5768 17.9879 21.7236 19.4939C20.8704 21 18.5552 21 13.9248 21Z"/><path d="M12 9V13"/><path d="M12.125 16.75H12M12.25 16.75C12.25 16.8881 12.1381 17 12 17C11.8619 17 11.75 16.8881 11.75 16.75C11.75 16.6119 11.8619 16.5 12 16.5C12.1381 16.5 12.25 16.6119 12.25 16.75Z"/></svg></span><span class="audit-task-copy"><strong>Reorder the scale</strong><span>space.11 · Confortável, Compacto: 44px follows space.10 (48px) and is smaller.</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="fail">Fix <b>1</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li><li><a href="#documentacao"><span class="audit-icon" data-tone="gap" aria-hidden="true"><svg data-icon="File01" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 7L16 7"/><path d="M8 11L12 11"/><path d="M13 21.5V21C13 18.1716 13 16.7574 13.8787 15.8787C14.7574 15 16.1716 15 19 15H19.5M20 13.3431V10C20 6.22876 20 4.34315 18.8284 3.17157C17.6569 2 15.7712 2 12 2C8.22877 2 6.34315 2 5.17157 3.17157C4 4.34314 4 6.22876 4 10L4 14.5442C4 17.7892 4 19.4117 4.88607 20.5107C5.06508 20.7327 5.26731 20.9349 5.48933 21.1139C6.58831 22 8.21082 22 11.4558 22C12.1614 22 12.5141 22 12.8372 21.886C12.9044 21.8623 12.9702 21.835 13.0345 21.8043C13.3436 21.6564 13.593 21.407 14.0919 20.9081L18.8284 16.1716C19.4065 15.5935 19.6955 15.3045 19.8478 14.9369C20 14.5694 20 14.1606 20 13.3431Z"/></svg></span><span class="audit-task-copy"><strong>Update documentation</strong><span>space.11: missing example.</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="gap">Complete <b>3</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li><li><a href="#soltos"><span class="audit-icon" data-tone="warn" aria-hidden="true"><svg data-icon="InformationCircle" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16V12"/><path d="M12.125 8.25H12M12.25 8.25C12.25 8.11193 12.1381 8 12 8C11.8619 8 11.75 8.11193 11.75 8.25C11.75 8.38807 11.8619 8.5 12 8.5C12.1381 8.5 12.25 8.38807 12.25 8.25Z"/></svg></span><span class="audit-task-copy"><strong>Bind hardcoded values to tokens</strong><span>.book-card · consumer.css:13:14</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="warn">Review <b>3</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li><li><a href="#uso" data-filter="usage:desc"><span class="audit-icon" data-tone="warn" aria-hidden="true"><svg data-icon="InformationCircle" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16V12"/><path d="M12.125 8.25H12M12.25 8.25C12.25 8.11193 12.1381 8 12 8C11.8619 8 11.75 8.11193 11.75 8.25C11.75 8.38807 11.8619 8.5 12 8.5C12.1381 8.5 12.25 8.38807 12.25 8.25Z"/></svg></span><span class="audit-task-copy"><strong>Migrate deprecated tokens in use</strong><span>space.legacy-14 · 1 reference in scope.</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="warn">Review <b>1</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li><li><a href="#achado-0" data-filter="findings:warn"><span class="audit-icon" data-tone="warn" aria-hidden="true"><svg data-icon="InformationCircle" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16V12"/><path d="M12.125 8.25H12M12.25 8.25C12.25 8.11193 12.1381 8 12 8C11.8619 8 11.75 8.11193 11.75 8.25C11.75 8.38807 11.8619 8.5 12 8.5C12.1381 8.5 12.25 8.38807 12.25 8.25Z"/></svg></span><span class="audit-task-copy"><strong>Align steps to the base grid</strong><span>space.6 · Confortável, Compacto: 18 px is off the 4 px grid.</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="warn">Review <b>1</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li><li><a href="#achado-2" data-filter="findings:warn"><span class="audit-icon" data-tone="warn" aria-hidden="true"><svg data-icon="InformationCircle" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16V12"/><path d="M12.125 8.25H12M12.25 8.25C12.25 8.11193 12.1381 8 12 8C11.8619 8 11.75 8.11193 11.75 8.25C11.75 8.38807 11.8619 8.5 12 8.5C12.1381 8.5 12.25 8.38807 12.25 8.25Z"/></svg></span><span class="audit-task-copy"><strong>Reference primitives from roles</strong><span>space.gap.list · Confortável: Direct value in a role token.</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="warn">Review <b>2</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li><li><a href="#achado-4" data-filter="findings:warn"><span class="audit-icon" data-tone="warn" aria-hidden="true"><svg data-icon="InformationCircle" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16V12"/><path d="M12.125 8.25H12M12.25 8.25C12.25 8.11193 12.1381 8 12 8C11.8619 8 11.75 8.11193 11.75 8.25C11.75 8.38807 11.8619 8.5 12 8.5C12.1381 8.5 12.25 8.38807 12.25 8.25Z"/></svg></span><span class="audit-task-copy"><strong>Review negative spacing</strong><span>space.overlap · Confortável, Compacto: A negative spacing token (-8px) hides overlap.</span></span><span class="audit-task-end"><span class="audit-badge" data-tone="warn">Review <b>1</b></span><svg data-icon="ArrowRight01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.00005 6C9.00005 6 15 10.4189 15 12C15 13.5812 9 18 9 18"/></svg></span></a></li></ul>
+    </div>
+  </section>
+  </div>
+
+  <section id="tokens" aria-labelledby="tokens-title">
+    <div class="section-head"><h2 id="tokens-title">Tokens</h2><span class="rule" aria-hidden="true"></span></div>
+    <p class="lead">The source scale and roles that reference it. The bar shows the real size of each step.</p>
+    <div class="tools"><div class="segmented" role="group" aria-label="Displayed mode" data-target="mode"><button type="button" data-value="0" aria-pressed="true">Confortável</button><button type="button" data-value="1" aria-pressed="false">Compacto</button></div><label class="search"><svg data-icon="Search01" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 17L21 21"/><path d="M19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C15.4183 19 19 15.4183 19 11Z"/></svg><span class="sr-only">Search token</span><input type="search" data-search placeholder="Search token or value" autocomplete="off"></label><span class="shown" data-shown="tokens" aria-live="polite">18 tokens</span></div>
+    <h3>Spacing <span>18</span></h3><ul class="rows" data-list="tokens"><li class="token" data-search="space.1 fine adjustment between icon and text. primitive 2px 2px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:2px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:2px"></i></span></span></span>
+      <span class="token-name"><code>space.1</code><span>Primitive · Fine adjustment between icon and text.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>2px</code><small></small></span><span class="pm" data-m="1"><code>2px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.2 smallest gap between elements. primitive 4px 4px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:4px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:4px"></i></span></span></span>
+      <span class="token-name"><code>space.2</code><span>Primitive · Smallest gap between elements.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>4px</code><small></small></span><span class="pm" data-m="1"><code>4px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.3 inner spacing of compact controls. primitive 8px 8px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:8px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:8px"></i></span></span></span>
+      <span class="token-name"><code>space.3</code><span>Primitive · Inner spacing of compact controls.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>8px</code><small></small></span><span class="pm" data-m="1"><code>8px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.4 control spacing. primitive 12px 12px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:12px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:12px"></i></span></span></span>
+      <span class="token-name"><code>space.4</code><span>Primitive · Control spacing.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>12px</code><small></small></span><span class="pm" data-m="1"><code>12px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.5 default surface spacing. primitive 16px 16px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:16px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:16px"></i></span></span></span>
+      <span class="token-name"><code>space.5</code><span>Primitive · Default surface spacing.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>16px</code><small></small></span><span class="pm" data-m="1"><code>16px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.6 intermediate step inherited from the old layout. primitive 18px 18px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:18px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:18px"></i></span></span></span>
+      <span class="token-name"><code>space.6</code><span>Primitive · Intermediate step inherited from the old layout.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>18px</code><small></small></span><span class="pm" data-m="1"><code>18px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="near">Warning</span></span>
+    </li><li class="token" data-search="space.7 separation between blocks. primitive 24px 24px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:24px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:24px"></i></span></span></span>
+      <span class="token-name"><code>space.7</code><span>Primitive · Separation between blocks.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>24px</code><small></small></span><span class="pm" data-m="1"><code>24px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.8 separation between sections. primitive 32px 32px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:32px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:32px"></i></span></span></span>
+      <span class="token-name"><code>space.8</code><span>Primitive · Separation between sections.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>32px</code><small></small></span><span class="pm" data-m="1"><code>32px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.10 desktop page margin. primitive 48px 48px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:48px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:48px"></i></span></span></span>
+      <span class="token-name"><code>space.10</code><span>Primitive · Desktop page margin.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>48px</code><small></small></span><span class="pm" data-m="1"><code>48px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.11 height reserved for bars. primitive 44px 44px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:44px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:44px"></i></span></span></span>
+      <span class="token-name"><code>space.11</code><span>Primitive · Height reserved for bars.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>44px</code><small></small></span><span class="pm" data-m="1"><code>44px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="fail">Fail</span></span>
+    </li><li class="token" data-search="space.12 page opening. primitive 64px 64px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:64px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:64px"></i></span></span></span>
+      <span class="token-name"><code>space.12</code><span>Primitive · Page opening.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>64px</code><small></small></span><span class="pm" data-m="1"><code>64px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.legacy-14 legacy form step. primitive 14px 14px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:14px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:14px"></i></span></span></span>
+      <span class="token-name"><code>space.legacy-14</code><span>Primitive · Legacy form step.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>14px</code><small></small></span><span class="pm" data-m="1"><code>14px</code><small></small></span></span>
+      <span class="token-tags"><span class="tag" data-tone="warn">Deprecated</span><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.inset.sm chip and tag padding. semantic 8px 4px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:8px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:4px"></i></span></span></span>
+      <span class="token-name"><code>space.inset.sm</code><span>Semantic · Chip and tag padding.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>8px</code><small>space.3</small></span><span class="pm" data-m="1"><code>4px</code><small>space.2</small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.inset.md card and dialog padding. semantic 16px 12px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:16px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:12px"></i></span></span></span>
+      <span class="token-name"><code>space.inset.md</code><span>Semantic · Card and dialog padding.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>16px</code><small>space.5</small></span><span class="pm" data-m="1"><code>12px</code><small>space.4</small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.stack.md vertical distance between blocks. semantic 24px 16px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:24px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:16px"></i></span></span></span>
+      <span class="token-name"><code>space.stack.md</code><span>Semantic · Vertical distance between blocks.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>24px</code><small>space.7</small></span><span class="pm" data-m="1"><code>16px</code><small>space.5</small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.gap.list distance between list items. semantic 10px 8px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:10px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:8px"></i></span></span></span>
+      <span class="token-name"><code>space.gap.list</code><span>Semantic · Distance between list items.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>10px</code><small></small></span><span class="pm" data-m="1"><code>8px</code><small>space.3</small></span></span>
+      <span class="token-tags"><span class="status" data-status="near">Warning</span></span>
+    </li><li class="token" data-search="space.page.margin page side margin. semantic 32px 24px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:32px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:24px"></i></span></span></span>
+      <span class="token-name"><code>space.page.margin</code><span>Semantic · Page side margin.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>32px</code><small>space.8</small></span><span class="pm" data-m="1"><code>24px</code><small>space.7</small></span></span>
+      <span class="token-tags"><span class="status" data-status="pass">Pass</span></span>
+    </li><li class="token" data-search="space.overlap cover overlap over the header. semantic -8px -8px">
+      <span class="spec"><span class="pm" data-m="0"><span class="sp-space"><i style="width:8px"></i></span></span><span class="pm" data-m="1"><span class="sp-space"><i style="width:8px"></i></span></span></span>
+      <span class="token-name"><code>space.overlap</code><span>Semantic · Cover overlap over the header.</span></span>
+      <span class="token-value"><span class="pm" data-m="0"><code>-8px</code><small></small></span><span class="pm" data-m="1"><code>-8px</code><small></small></span></span>
+      <span class="token-tags"><span class="status" data-status="near">Warning</span></span>
+    </li></ul>
+    <p class="empty-state" data-empty="tokens" hidden>No tokens match the search.</p>
+
+  </section>
+
+  <section id="achados" aria-labelledby="achados-title">
+    <div class="section-head"><h2 id="achados-title">Findings</h2><span class="rule" aria-hidden="true"></span></div>
+    <p class="lead">Rules measured on tokens and consumers, by mode. Failures reflect objective or contractual rules; warnings reflect context-dependent heuristics. Suggestions identify the closest existing token that resolves the finding.</p>
+    <div class="tools"><div class="segmented" role="group" aria-label="Filter findings" data-target="findings"><button type="button" data-value="all" aria-pressed="true">All <span>5</span></button><button type="button" data-value="fail" aria-pressed="false">Failures <span>1</span></button><button type="button" data-value="warn" aria-pressed="false">Warnings <span>4</span></button></div><span class="shown" data-shown="findings" aria-live="polite">5 findings</span></div>
+    <ul class="rows" data-list="findings"><li id="achado-0" class="finding" data-level="warn"><div class="finding-head"><span class="finding-name"><code>space.6</code><span>Align steps to the base grid · all modes</span></span><span class="status" data-status="near">Warning</span></div><p>18 px is off the 4 px grid. The nearest multiple is 20 px.</p><div class="fix"><span class="fix-label">Suggested value</span><span class="swap"><span>20px</span></span></div></li><li id="achado-1" class="finding" data-level="fail"><div class="finding-head"><span class="finding-name"><code>space.11</code><span>Reorder the scale · all modes</span></span><span class="status" data-status="fail">Fail</span></div><p>44px follows space.10 (48px) and is smaller. The scale must increase in name order.</p></li><li id="achado-2" class="finding" data-level="warn"><div class="finding-head"><span class="finding-name"><code>space.gap.list</code><span>Reference primitives from roles · Confortável</span></span><span class="status" data-status="near">Warning</span></div><p>Direct value in a role token. Reference a primitive so that the scale remains the single source.</p></li><li id="achado-3" class="finding" data-level="warn"><div class="finding-head"><span class="finding-name"><code>space.overlap</code><span>Reference primitives from roles · all modes</span></span><span class="status" data-status="near">Warning</span></div><p>Direct value in a role token. Reference a primitive so that the scale remains the single source.</p></li><li id="achado-4" class="finding" data-level="warn"><div class="finding-head"><span class="finding-name"><code>space.overlap</code><span>Review negative spacing · all modes</span></span><span class="status" data-status="near">Warning</span></div><p>A negative spacing token (-8px) hides overlap. Document the use case or handle it within the component.</p></li></ul>
+    <p class="empty-state" data-empty="findings" hidden>No findings in this filter.</p>
+    <div class="unverified"><p><strong>Not verified in this report.</strong> Rendered vertical rhythm, density on actual screens, margin collapse, and spacing inside third-party components.</p></div>
+  </section>
+
+  <section id="uso" aria-labelledby="uso-title">
+    <div class="section-head"><h2 id="uso-title">Usage</h2><span class="rule" aria-hidden="true"></span></div>
+    <p class="lead">Each square is a CSS rule referencing the token through <code>var()</code> in the supplied files. This does not measure traffic, rendered components, or Figma instances.</p>
+    <div class="tools"><div class="segmented" role="group" aria-label="Sort usage" data-target="usage"><button type="button" data-value="desc" aria-pressed="true">Most used</button><button type="button" data-value="asc" aria-pressed="false">Least used</button><button type="button" data-value="zero" aria-pressed="false">Unused</button></div><span class="shown" data-shown="usage" aria-live="polite">18 tokens</span></div>
+    <ul class="rows" data-list="usage"><li class="usage" data-count="3" data-name="space.inset.md"><div class="usage-name"><code>space.inset.md</code></div><span class="units" aria-hidden="true"><i></i><i></i><i></i></span><span class="count">3</span><p class="locations">consumer.css:2:18 · consumer.css:3:20 · consumer.css:4:40</p></li><li class="usage" data-count="2" data-name="space.stack.md"><div class="usage-name"><code>space.stack.md</code></div><span class="units" aria-hidden="true"><i></i><i></i></span><span class="count">2</span><p class="locations">consumer.css:6:35 · consumer.css:7:30</p></li><li class="usage" data-count="1" data-name="space.2"><div class="usage-name"><code>space.2</code></div><span class="units" aria-hidden="true"><i></i></span><span class="count">1</span><p class="locations">consumer.css:11:20</p></li><li class="usage" data-count="1" data-name="space.gap.list"><div class="usage-name"><code>space.gap.list</code></div><span class="units" aria-hidden="true"><i></i></span><span class="count">1</span><p class="locations">consumer.css:8:37</p></li><li class="usage" data-count="1" data-name="space.inset.sm"><div class="usage-name"><code>space.inset.sm</code></div><span class="units" aria-hidden="true"><i></i></span><span class="count">1</span><p class="locations">consumer.css:4:18</p></li><li class="usage" data-count="1" data-name="space.legacy-14"><div class="usage-name"><code>space.legacy-14</code><span class="tag" data-tone="warn">Deprecated</span></div><span class="units" aria-hidden="true"><i></i></span><span class="count">1</span><p class="locations">consumer.css:10:18</p></li><li class="usage" data-count="1" data-name="space.overlap"><div class="usage-name"><code>space.overlap</code></div><span class="units" aria-hidden="true"><i></i></span><span class="count">1</span><p class="locations">consumer.css:9:22</p></li><li class="usage" data-count="1" data-name="space.page.margin"><div class="usage-name"><code>space.page.margin</code></div><span class="units" aria-hidden="true"><i></i></span><span class="count">1</span><p class="locations">consumer.css:5:27</p></li><li class="usage" data-count="0" data-name="space.1"><div class="usage-name"><code>space.1</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.10"><div class="usage-name"><code>space.10</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.11"><div class="usage-name"><code>space.11</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.12"><div class="usage-name"><code>space.12</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.3"><div class="usage-name"><code>space.3</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.4"><div class="usage-name"><code>space.4</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.5"><div class="usage-name"><code>space.5</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.6"><div class="usage-name"><code>space.6</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.7"><div class="usage-name"><code>space.7</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li><li class="usage" data-count="0" data-name="space.8"><div class="usage-name"><code>space.8</code></div><span class="units" aria-hidden="true"></span><span class="count">0</span><p class="locations">No references in supplied files</p></li></ul>
+    <p class="empty-state" data-empty="usage" hidden>No unused tokens in this scope.</p>
+    <p class="note">2 primitives used directly in a consumer where a semantic role already exists: <code>space.2</code>, <code>space.legacy-14</code>. Check whether the architecture permits this.</p>
+
+    <h3 id="soltos">Hardcoded values</h3>
+    <p class="lead">Declarations with literal values where a token could be used, paired with the closest existing token.</p>
+    <ul class="rows"><li class="loose"><div class="loose-head"><code>.book-card</code><small>consumer.css:13:14</small></div><ul class="decls"><li><code>padding: 18px 24px</code><span class="arrow"><svg data-icon="ArrowRight02" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18.5 12L4.99997 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></span><code>space.6</code><small class="inline">same value</small><span class="arrow"><svg data-icon="ArrowRight02" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18.5 12L4.99997 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></span><code>space.stack.md</code><small class="inline">same value</small></li></ul></li><li class="loose"><div class="loose-head"><code>.toolbar</code><small>consumer.css:14:12</small></div><ul class="decls"><li><code>gap: 10px</code><span class="arrow"><svg data-icon="ArrowRight02" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18.5 12L4.99997 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></span><code>space.gap.list</code><small class="inline">same value</small></li></ul></li><li class="loose"><div class="loose-head"><code>.hero</code><small>consumer.css:15:9</small></div><ul class="decls"><li><code>margin-block: 3.5rem</code><span class="arrow"><svg data-icon="ArrowRight02" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18.5 12L4.99997 12"/><path d="M13 18C13 18 19 13.5811 19 12C19 10.4188 13 6 13 6"/></svg></span><code>space.10</code><small class="inline">48px for 3.5rem</small></li></ul></li></ul>
+  </section>
+
+  <section id="documentacao" aria-labelledby="documentacao-title">
+    <div class="section-head"><h2 id="documentacao-title">Documentation</h2><span class="rule" aria-hidden="true"></span></div>
+    <p class="lead">Missing fields and documented values that differ from the source.</p>
+    <ul class="rows"><li class="doc"><div class="doc-name"><code>space.11</code><span>Primitive</span></div><p>Height reserved for bars.</p><ul class="issues"><li>Missing example</li></ul></li><li class="doc"><div class="doc-name"><code>space.inset.md</code><span>Semantic</span></div><p>Card and dialog padding.</p><ul class="issues"><li>Confortável: documented <code>14px</code>, actual <code>16px</code></li></ul></li><li class="doc"><div class="doc-name"><code>space.gap.list</code><span>Semantic</span></div><p>Distance between list items.</p><ul class="issues"><li>Missing when to avoid</li></ul></li></ul>
+    <details><summary><svg data-icon="Add01" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.001 4.00101V20.001"/><path d="M20.001 12.001L4.00098 12.001"/></svg>15 complete tokens</summary><ul><li><code>space.1</code><span>Fine adjustment between icon and text.</span></li><li><code>space.2</code><span>Smallest gap between elements.</span></li><li><code>space.3</code><span>Inner spacing of compact controls.</span></li><li><code>space.4</code><span>Control spacing.</span></li><li><code>space.5</code><span>Default surface spacing.</span></li><li><code>space.6</code><span>Intermediate step inherited from the old layout.</span></li><li><code>space.7</code><span>Separation between blocks.</span></li><li><code>space.8</code><span>Separation between sections.</span></li><li><code>space.10</code><span>Desktop page margin.</span></li><li><code>space.12</code><span>Page opening.</span></li><li><code>space.legacy-14</code><span>Legacy form step.</span></li><li><code>space.inset.sm</code><span>Chip and tag padding.</span></li><li><code>space.stack.md</code><span>Vertical distance between blocks.</span></li><li><code>space.page.margin</code><span>Page side margin.</span></li><li><code>space.overlap</code><span>Cover overlap over the header.</span></li></ul></details>
+  </section>
+
+  <footer>Source: supplied inventory and consumer.css. Base grid: 4 px. Results apply to this scope.</footer>
+</main>
+<div class="fade" aria-hidden="true"><i></i><i></i><i></i></div>
+<nav class="dock" aria-label="Sections"><a href="#resumo" aria-current="location">Summary</a><a href="#tokens">Tokens</a><a href="#achados">Findings</a><a href="#uso">Usage</a><a href="#documentacao">Docs</a></nav>
+<script>
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const links=$$('.dock a');
+for(const a of $$('.audit-tasks a[data-filter]'))a.addEventListener('click',()=>{const [group,value]=a.dataset.filter.split(':');document.querySelector('[data-target="'+group+'"] [data-value="'+value+'"]')?.click();});
+const io=new IntersectionObserver(entries=>{for(const en of entries){if(!en.isIntersecting)continue;for(const a of links){if(a.getAttribute('href')==='#'+en.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');}}},{rootMargin:'-40% 0px -55% 0px'});
+for(const a of links){const s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s);}
+function update(name,unit){const rows=$$('[data-list="'+name+'"] > li'),n=rows.filter(r=>!r.hidden).length;const out=document.querySelector('[data-shown="'+name+'"]');if(out)out.textContent=n===rows.length?rows.length.toLocaleString('en')+' '+unit[rows.length===1?0:1]:n.toLocaleString('en')+" of "+rows.length.toLocaleString('en');const empty=document.querySelector('[data-empty="'+name+'"]');if(empty)empty.hidden=n>0;}
+const search=document.querySelector('[data-search]');
+if(search)search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();for(const r of $$('[data-list="tokens"] > li'))r.hidden=!!q&&!r.dataset.search.includes(q);for(const list of $$('[data-list="tokens"]')){const h=list.previousElementSibling;if(h&&h.tagName==='H3')h.hidden=[...list.children].every(r=>r.hidden);}update('tokens',['token','tokens']);});
+for(const g of $$('.segmented')){g.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;for(const x of g.querySelectorAll('button'))x.setAttribute('aria-pressed',String(x===b));const v=b.dataset.value,target=g.dataset.target;
+ if(target==='mode'){document.body.dataset.mode=v;}
+ else if(target==='findings'){for(const r of $$('[data-list="findings"] > li'))r.hidden=v!=='all'&&r.dataset.level!==v;update('findings',["finding","findings"]);}
+ else{const list=document.querySelector('[data-list="usage"]'),rows=$$(':scope > li',list);rows.sort((a,b)=>(v==='asc'?a.dataset.count-b.dataset.count:b.dataset.count-a.dataset.count)||a.dataset.name.localeCompare(b.dataset.name));for(const r of rows){const c=Number(r.dataset.count);r.hidden=v==='zero'?c!==0:v==='asc'?c===0:false;list.append(r);}update('usage',['token','tokens']);}});}
+
+const strip = document.querySelector('.audit-strip');
+const movingHover = matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+strip?.addEventListener('pointermove', (event) => {
+  if (event.pointerType !== 'mouse' || !movingHover.matches) return;
+  strip.style.setProperty('--audit-light', (event.clientX - strip.getBoundingClientRect().left) + 'px');
+});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+/* Exemplo de consumidor. Media queries não aceitam var(); o valor literal conta como uso do breakpoint. */
+.shelf { display: grid; grid-template-columns: repeat(var(--grid-mobile-columns), 1fr); gap: var(--grid-mobile-gutter); padding-inline: var(--grid-mobile-margin); }
+@media (min-width: 768px) {
+  .shelf { grid-template-columns: repeat(var(--grid-tablet-columns), 1fr); gap: var(--grid-tablet-gutter); }
+}
+@media (min-width: 1024px) {
+  .catalog { max-width: var(--grid-desktop-max-width); gap: var(--grid-desktop-gutter); }
+}
+@media (max-width: 767px) {
+  .filters { display: none; }
+}
+@media (min-width: 1100px) {
+  .catalog__aside { display: block; }
+}
+@media (max-width: 59.9375em) {
+  .reader__toc { position: static; }
+}

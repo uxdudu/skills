@@ -1,0 +1,170 @@
+{
+  "title": "Reading library",
+  "scope": "Teaching example · 1 stylesheet · light and dark modes. The data is not from a real product.",
+  "modes": [
+    "light",
+    "dark"
+  ],
+  "files": [
+    "consumer.css"
+  ],
+  "tokens": {
+    "gray.0": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#ffffff"
+      },
+      "purpose": "Step 0 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "gray.100": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#f4f4f4"
+      },
+      "purpose": "Step 100 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "gray.400": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#999999"
+      },
+      "purpose": "Step 400 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "gray.500": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#777777"
+      },
+      "purpose": "Step 500 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "gray.600": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#707070"
+      },
+      "purpose": "Step 600 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "gray.800": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#393939"
+      },
+      "purpose": "Step 800 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "gray.900": {
+      "layer": "primitive",
+      "family": "Neutrals",
+      "values": {
+        "*": "#171717"
+      },
+      "purpose": "Step 900 of the neutral scale.",
+      "source": "inventory.json · sample palette",
+      "example": "Source for theme aliases."
+    },
+    "surface.canvas": {
+      "layer": "semantic",
+      "css": "--surface",
+      "values": {
+        "light": "@gray.0",
+        "dark": "@gray.900"
+      },
+      "purpose": "Reading surface.",
+      "example": "Background of cards and dialogs.",
+      "source": "inventory.json · sample contract",
+      "avoid": "Do not apply as a text color.",
+      "surface": "Reading plane."
+    },
+    "text.default": {
+      "layer": "semantic",
+      "css": "--text",
+      "values": {
+        "light": "@gray.900",
+        "dark": "@gray.0"
+      },
+      "purpose": "Primary text.",
+      "example": "Dialog body.",
+      "source": "inventory.json · sample contract",
+      "avoid": "Do not use for dividers.",
+      "surface": "surface.canvas"
+    },
+    "text.muted": {
+      "layer": "semantic",
+      "css": "--text-muted",
+      "values": {
+        "light": "@gray.500",
+        "dark": "@gray.400"
+      },
+      "purpose": "Active supporting text.",
+      "example": "Card caption.",
+      "source": "inventory.json · sample contract",
+      "surface": "surface.canvas",
+      "documentedValues": {
+        "light": "#707070"
+      }
+    },
+    "text.legacy": {
+      "layer": "semantic",
+      "css": "--text-legacy",
+      "values": {
+        "light": "@gray.800",
+        "dark": "@gray.100"
+      },
+      "purpose": "Alias being migrated.",
+      "example": "Legacy note.",
+      "source": "inventory.json · sample contract",
+      "avoid": "New uses.",
+      "surface": "surface.canvas",
+      "deprecated": "Sample contract: migrate to text.default."
+    },
+    "text.caption": {
+      "layer": "semantic",
+      "css": "--text-caption",
+      "values": {
+        "light": "@gray.600",
+        "dark": "@gray.100"
+      },
+      "purpose": "Caption text.",
+      "example": "Label outside the CSS sample.",
+      "source": "inventory.json · sample contract",
+      "avoid": "Do not use as a border.",
+      "surface": "surface.canvas"
+    }
+  },
+  "pairs": [
+    {
+      "label": "Active caption / rest",
+      "fg": "text.muted",
+      "bg": "surface.canvas",
+      "minimum": 4.5,
+      "candidates": [
+        "gray.400",
+        "gray.600",
+        "gray.800"
+      ]
+    },
+    {
+      "label": "Primary text / rest",
+      "fg": "text.default",
+      "bg": "surface.canvas",
+      "minimum": 4.5
+    }
+  ]
+}

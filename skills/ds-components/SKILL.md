@@ -1,0 +1,27 @@
+---
+name: ds-components
+description: Design, compare, and evolve shared design system components and their public contracts. Use when implementing a component or variant, fixing shared behavior, reviewing consumer usage, or comparing Figma and code for anatomy, props, defaults, states, accessibility, or token bindings.
+---
+
+# Design system components
+
+Work from the existing component contract, design library and actual consumers. Keep a clear boundary between shared components, reusable compositions and screen-level layout.
+
+## Choose the workflow
+
+| Requested outcome | Read |
+| --- | --- |
+| Create, fix, or evolve a shared component, variant, or composition | [Implementation](references/implementation.md) |
+| Audit equivalence between a design library and its implementation | [Design-to-code parity](references/parity.md) |
+| Align both design and code | Establish discrepancies using the parity workflow, then apply the implementation workflow only to the authorized sources |
+
+For a read-only audit, do not silently change either artifact. Record the version, scope and evidence before comparing. If the design and code disagree, identify which source governs each dimension rather than assuming either is always authoritative.
+
+## Related skills
+
+- Component and foundation documentation across supported surfaces: `ds-docs`.
+- Product-wide design system adherence and scoring: `ds-audit`.
+- Changes to token definitions and foundations: `ds-colors`, `ds-typography`, or `ds-foundations`.
+- Code quality and safe integration independent of a design system: `design-engineering-quality`.
+
+Use the project's actual validation commands and the corresponding design or runtime evidence. Explain the changes, affected consumers and any limitations. Do not expand into release, publishing or access changes without authorization.

@@ -1,0 +1,288 @@
+{
+  "title": "Reading library",
+  "foundation": "motion",
+  "scope": "Illustrative example · 1 stylesheet · data does not represent a real product.",
+  "modes": [
+    "padrão"
+  ],
+  "files": [
+    "consumer.css"
+  ],
+  "tokens": {
+    "motion.duration.instant": {
+      "layer": "primitive",
+      "values": {
+        "*": "0ms"
+      },
+      "css": "--motion-duration-instant",
+      "purpose": "Change without transition.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "duration"
+    },
+    "motion.duration.fast": {
+      "layer": "primitive",
+      "values": {
+        "*": "100ms"
+      },
+      "css": "--motion-duration-fast",
+      "purpose": "Response on hover and press.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "duration"
+    },
+    "motion.duration.base": {
+      "layer": "primitive",
+      "values": {
+        "*": "200ms"
+      },
+      "css": "--motion-duration-base",
+      "purpose": "State changes.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "duration"
+    },
+    "motion.duration.moderate": {
+      "layer": "primitive",
+      "values": {
+        "*": "300ms"
+      },
+      "css": "--motion-duration-moderate",
+      "purpose": "Incoming layers.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "duration"
+    },
+    "motion.duration.slow": {
+      "layer": "primitive",
+      "values": {
+        "*": "450ms"
+      },
+      "css": "--motion-duration-slow",
+      "purpose": "Large panels.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "duration"
+    },
+    "motion.duration.slower": {
+      "layer": "primitive",
+      "values": {
+        "*": "400ms"
+      },
+      "css": "--motion-duration-slower",
+      "purpose": "Page transitions.",
+      "example": "",
+      "source": "inventory.json · motion scale",
+      "type": "duration"
+    },
+    "motion.easing.standard": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          0.2,
+          0,
+          0,
+          1
+        ]
+      },
+      "css": "--motion-easing-standard",
+      "purpose": "State changes on the same screen.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "cubicBezier"
+    },
+    "motion.easing.decelerate": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          0,
+          0,
+          0.2,
+          1
+        ]
+      },
+      "css": "--motion-easing-decelerate",
+      "purpose": "Incoming elements.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "cubicBezier"
+    },
+    "motion.easing.accelerate": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          0.4,
+          0,
+          1,
+          1
+        ]
+      },
+      "css": "--motion-easing-accelerate",
+      "purpose": "Outgoing elements.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "cubicBezier"
+    },
+    "motion.easing.linear": {
+      "layer": "primitive",
+      "values": {
+        "*": "linear"
+      },
+      "css": "--motion-easing-linear",
+      "purpose": "Progress and continuous rotation.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "cubicBezier"
+    },
+    "motion.easing.spring": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          0.34,
+          1.56,
+          0.64,
+          1
+        ]
+      },
+      "css": "--motion-easing-spring",
+      "purpose": "Confirmation with a slight bounce.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "cubicBezier"
+    },
+    "motion.easing.overshoot": {
+      "layer": "primitive",
+      "values": {
+        "*": [
+          1.2,
+          0,
+          0.5,
+          1
+        ]
+      },
+      "css": "--motion-easing-overshoot",
+      "purpose": "Experimental carousel easing.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · motion scale",
+      "type": "cubicBezier",
+      "deprecated": "Replaced by motion.easing.spring."
+    },
+    "motion.duration.hover": {
+      "layer": "semantic",
+      "values": {
+        "*": "@motion.duration.fast"
+      },
+      "css": "--motion-duration-hover",
+      "purpose": "Hover and press.",
+      "example": "Continue reading button.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "duration",
+      "role": "feedback"
+    },
+    "motion.duration.dialog.enter": {
+      "layer": "semantic",
+      "values": {
+        "*": "@motion.duration.moderate"
+      },
+      "css": "--motion-duration-dialog-enter",
+      "purpose": "Dialog entry.",
+      "example": "Loan dialog.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "duration",
+      "role": "enter"
+    },
+    "motion.duration.dialog.exit": {
+      "layer": "semantic",
+      "values": {
+        "*": "@motion.duration.slow"
+      },
+      "css": "--motion-duration-dialog-exit",
+      "purpose": "Dialog exit.",
+      "example": "Close dialog.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "duration",
+      "role": "exit"
+    },
+    "motion.duration.toast": {
+      "layer": "semantic",
+      "values": {
+        "*": "1200ms"
+      },
+      "css": "--motion-duration-toast",
+      "purpose": "Entry of notices.",
+      "example": "Book returned.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "duration",
+      "role": "enter"
+    },
+    "motion.duration.skeleton": {
+      "layer": "semantic",
+      "values": {
+        "*": "1500ms"
+      },
+      "css": "--motion-duration-skeleton",
+      "purpose": "Loading pulse.",
+      "example": "Loading bookshelf.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "duration",
+      "role": "ambient"
+    },
+    "motion.duration.ripple": {
+      "layer": "semantic",
+      "values": {
+        "*": "30ms"
+      },
+      "css": "--motion-duration-ripple",
+      "purpose": "Touch ripple.",
+      "example": "Tap a list item.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "duration",
+      "role": "feedback"
+    },
+    "motion.easing.enter": {
+      "layer": "semantic",
+      "values": {
+        "*": "@motion.easing.accelerate"
+      },
+      "css": "--motion-easing-enter",
+      "purpose": "Entry easing.",
+      "example": "Dialog and menu.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "cubicBezier",
+      "role": "enter"
+    },
+    "motion.easing.exit": {
+      "layer": "semantic",
+      "values": {
+        "*": "@motion.easing.accelerate"
+      },
+      "css": "--motion-easing-exit",
+      "purpose": "Exit easing.",
+      "example": "Close dialog.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "cubicBezier",
+      "role": "exit"
+    },
+    "motion.easing.drawer": {
+      "layer": "semantic",
+      "values": {
+        "*": "@motion.easing.linear"
+      },
+      "css": "--motion-easing-drawer",
+      "purpose": "Side drawer.",
+      "example": "Book index.",
+      "avoid": "Do not use outside this role.",
+      "source": "inventory.json · motion contract",
+      "type": "cubicBezier",
+      "role": "enter"
+    }
+  }
+}

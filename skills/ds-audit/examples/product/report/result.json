@@ -1,0 +1,335 @@
+{
+  "overall": 34,
+  "categories": [
+    {
+      "id": "tokens",
+      "label": "Tokens",
+      "weight": 40,
+      "checked": 23,
+      "passed": 6,
+      "score": 26.08695652173913,
+      "share": 50
+    },
+    {
+      "id": "componentes",
+      "label": "Components",
+      "weight": 40,
+      "checked": 7,
+      "passed": 3,
+      "score": 42.857142857142854,
+      "share": 50
+    }
+  ],
+  "findings": [
+    {
+      "category": "componentes",
+      "severity": "high",
+      "rule": "html-cru",
+      "file": "Checkout.tsx",
+      "line": 17,
+      "found": "<input>",
+      "expected": "Input",
+      "suggestion": {
+        "name": "Input"
+      },
+      "message": "HTML element where the design system provides Input."
+    },
+    {
+      "category": "componentes",
+      "severity": "high",
+      "rule": "html-cru",
+      "file": "Checkout.tsx",
+      "line": 20,
+      "found": "<button>",
+      "expected": "Button",
+      "suggestion": {
+        "name": "Button"
+      },
+      "message": "HTML element where the design system provides Button."
+    },
+    {
+      "category": "componentes",
+      "severity": "high",
+      "rule": "recriado",
+      "file": "Checkout.tsx",
+      "line": 7,
+      "found": "Card local",
+      "expected": "Card from @acme/ds",
+      "suggestion": {
+        "name": "Card"
+      },
+      "message": "Card is defined outside the design system. Use the official component or propose a new variant."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "inline-color",
+      "file": "Checkout.tsx",
+      "line": 4,
+      "found": "style background: #e5e7eb",
+      "expected": "color.gray.200",
+      "suggestion": {
+        "name": "color.gray.200",
+        "css": "--color-gray-200",
+        "value": "#e5e7eb",
+        "exact": true
+      },
+      "message": "Inline style with a literal value."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "inline-spacing",
+      "file": "Checkout.tsx",
+      "line": 4,
+      "found": "style padding: 6px",
+      "expected": "space.1",
+      "suggestion": {
+        "name": "space.1",
+        "css": "--space-1",
+        "value": "4px",
+        "exact": false
+      },
+      "message": "Inline style with a literal value."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "inline-radius",
+      "file": "Checkout.tsx",
+      "line": 4,
+      "found": "style borderRadius: 4px",
+      "expected": "radius.sm",
+      "suggestion": {
+        "name": "radius.sm",
+        "css": "--radius-sm",
+        "value": "4px",
+        "exact": true
+      },
+      "message": "Inline style with a literal value."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-color",
+      "file": "checkout.css",
+      "line": 2,
+      "found": "background: #ffffff",
+      "expected": "color.surface.default",
+      "suggestion": {
+        "name": "color.surface.default",
+        "css": "--color-surface-default",
+        "value": "#ffffff",
+        "exact": true
+      },
+      "message": "Value matches token color.surface.default; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-radius",
+      "file": "checkout.css",
+      "line": 2,
+      "found": "border-radius: 8px",
+      "expected": "radius.md",
+      "suggestion": {
+        "name": "radius.md",
+        "css": "--radius-md",
+        "value": "8px",
+        "exact": true
+      },
+      "message": "Value matches token radius.md; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "literal-spacing",
+      "file": "checkout.css",
+      "line": 2,
+      "found": "padding: 18px",
+      "expected": "space.4",
+      "suggestion": {
+        "name": "space.4",
+        "css": "--space-4",
+        "value": "16px",
+        "exact": false
+      },
+      "message": "No token for this value. The closest is space.4 (16px); confirm whether it is appropriate or a token is missing."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "literal-shadow",
+      "file": "checkout.css",
+      "line": 2,
+      "found": "box-shadow: 0 1px 2px rgba(0,0,0,.06)",
+      "expected": null,
+      "suggestion": null,
+      "message": "Literal value without an equivalent token."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-fontSize",
+      "file": "checkout.css",
+      "line": 3,
+      "found": "font-size: 20px",
+      "expected": "font.size.lg",
+      "suggestion": {
+        "name": "font.size.lg",
+        "css": "--font-size-lg",
+        "value": "20px",
+        "exact": true
+      },
+      "message": "Value matches token font.size.lg; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-color",
+      "file": "checkout.css",
+      "line": 4,
+      "found": "color: #4b5563",
+      "expected": "color.text.muted",
+      "suggestion": {
+        "name": "color.text.muted",
+        "css": "--color-text-muted",
+        "value": "#4b5563",
+        "exact": true
+      },
+      "message": "Value matches token color.text.muted; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-fontSize",
+      "file": "checkout.css",
+      "line": 4,
+      "found": "font-size: 14px",
+      "expected": "font.size.sm",
+      "suggestion": {
+        "name": "font.size.sm",
+        "css": "--font-size-sm",
+        "value": "14px",
+        "exact": true
+      },
+      "message": "Value matches token font.size.sm; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-color",
+      "file": "checkout.css",
+      "line": 5,
+      "found": "color: #dc2626",
+      "expected": "color.feedback.error",
+      "suggestion": {
+        "name": "color.feedback.error",
+        "css": "--color-feedback-error",
+        "value": "#dc2626",
+        "exact": true
+      },
+      "message": "Value matches token color.feedback.error; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "literal-radius",
+      "file": "checkout.css",
+      "line": 5,
+      "found": "border-radius: 6px",
+      "expected": "radius.sm",
+      "suggestion": {
+        "name": "radius.sm",
+        "css": "--radius-sm",
+        "value": "4px",
+        "exact": false
+      },
+      "message": "No token for this value. The closest is radius.sm (4px); confirm whether it is appropriate or a token is missing."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-spacing",
+      "file": "checkout.css",
+      "line": 6,
+      "found": "padding: 12px",
+      "expected": "space.3",
+      "suggestion": {
+        "name": "space.3",
+        "css": "--space-3",
+        "value": "12px",
+        "exact": true
+      },
+      "message": "Value matches token space.3; use the token."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "literal-fontSize",
+      "file": "checkout.css",
+      "line": 7,
+      "found": "font-size: 22px",
+      "expected": "font.size.lg",
+      "suggestion": {
+        "name": "font.size.lg",
+        "css": "--font-size-lg",
+        "value": "20px",
+        "exact": false
+      },
+      "message": "No token for this value. The closest is font.size.lg (20px); confirm whether it is appropriate or a token is missing."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "literal-color",
+      "file": "checkout.css",
+      "line": 8,
+      "found": "background: #f3f4f6",
+      "expected": "color.surface.subtle",
+      "suggestion": {
+        "name": "color.surface.subtle",
+        "css": "--color-surface-subtle",
+        "value": "#f9fafb",
+        "exact": false
+      },
+      "message": "No token for this value. The closest is color.surface.subtle (#f9fafb); confirm whether it is appropriate or a token is missing."
+    },
+    {
+      "category": "tokens",
+      "severity": "medium",
+      "rule": "literal-spacing",
+      "file": "checkout.css",
+      "line": 8,
+      "found": "padding: 10px",
+      "expected": "space.2",
+      "suggestion": {
+        "name": "space.2",
+        "css": "--space-2",
+        "value": "8px",
+        "exact": false
+      },
+      "message": "No token for this value. The closest is space.2 (8px); confirm whether it is appropriate or a token is missing."
+    },
+    {
+      "category": "tokens",
+      "severity": "high",
+      "rule": "literal-spacing",
+      "file": "checkout.css",
+      "line": 8,
+      "found": "gap: 16px",
+      "expected": "space.4",
+      "suggestion": {
+        "name": "space.4",
+        "css": "--space-4",
+        "value": "16px",
+        "exact": true
+      },
+      "message": "Value matches token space.4; use the token."
+    }
+  ],
+  "unmeasured": [
+    "variantes",
+    "figma"
+  ]
+}

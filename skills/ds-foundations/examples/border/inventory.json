@@ -1,0 +1,178 @@
+{
+  "title": "Reading library",
+  "foundation": "border",
+  "scope": "Illustrative example · 1 stylesheet · data does not represent a real product.",
+  "modes": [
+    "padrão"
+  ],
+  "files": [
+    "consumer.css"
+  ],
+  "rules": {
+    "focusMin": 2
+  },
+  "tokens": {
+    "border.width.hairline": {
+      "layer": "primitive",
+      "values": {
+        "*": "0.5px"
+      },
+      "css": "--border-width-hairline",
+      "purpose": "Thin divider on dense screens.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · border scale",
+      "type": "dimension"
+    },
+    "border.width.1": {
+      "layer": "primitive",
+      "values": {
+        "*": "1px"
+      },
+      "css": "--border-width-1",
+      "purpose": "Default outline.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · border scale",
+      "type": "dimension"
+    },
+    "border.width.2": {
+      "layer": "primitive",
+      "values": {
+        "*": "2px"
+      },
+      "css": "--border-width-2",
+      "purpose": "Strong outline and focus.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · border scale",
+      "type": "dimension"
+    },
+    "border.width.4": {
+      "layer": "primitive",
+      "values": {
+        "*": "4px"
+      },
+      "css": "--border-width-4",
+      "purpose": "Selection indicator.",
+      "example": "Source for semantic roles.",
+      "source": "inventory.json · border scale",
+      "type": "dimension"
+    },
+    "border.width.thin": {
+      "layer": "primitive",
+      "values": {
+        "*": "1px"
+      },
+      "css": "--border-width-thin",
+      "purpose": "Table outline.",
+      "example": "",
+      "source": "inventory.json · border scale",
+      "type": "dimension"
+    },
+    "border.style.solid": {
+      "layer": "primitive",
+      "type": "strokeStyle",
+      "values": {
+        "*": "solid"
+      },
+      "css": "--border-style-solid",
+      "purpose": "Solid stroke.",
+      "example": "Cards and fields.",
+      "source": "inventory.json · border scale"
+    },
+    "border.style.dashed": {
+      "layer": "primitive",
+      "type": "strokeStyle",
+      "values": {
+        "*": "dashed"
+      },
+      "css": "--border-style-dashed",
+      "purpose": "Dashed stroke.",
+      "example": "File drop zone.",
+      "source": "inventory.json · border scale"
+    },
+    "border.width.default": {
+      "layer": "semantic",
+      "values": {
+        "*": "@border.width.1"
+      },
+      "css": "--border-width-default",
+      "purpose": "Card outline.",
+      "example": "Card on the shelf.",
+      "avoid": "Do not use as focus.",
+      "source": "inventory.json · border contract",
+      "type": "dimension"
+    },
+    "border.width.strong": {
+      "layer": "semantic",
+      "values": {
+        "*": "@border.width.2"
+      },
+      "css": "--border-width-strong",
+      "purpose": "Highlight outline.",
+      "example": "Selected card.",
+      "avoid": "Do not use on long lists.",
+      "source": "inventory.json · border contract",
+      "type": "dimension"
+    },
+    "border.width.focus": {
+      "layer": "semantic",
+      "values": {
+        "*": "@border.width.1"
+      },
+      "css": "--border-width-focus",
+      "purpose": "Focus ring.",
+      "example": "Keyboard focus on buttons.",
+      "avoid": "Do not use decoratively.",
+      "source": "inventory.json · border contract",
+      "role": "focus",
+      "type": "dimension"
+    },
+    "border.width.control": {
+      "layer": "semantic",
+      "values": {
+        "*": "@border.width.hairline"
+      },
+      "css": "--border-width-control",
+      "purpose": "Field outline.",
+      "example": "Search field.",
+      "avoid": "Do not use on cards.",
+      "source": "inventory.json · border contract",
+      "role": "control",
+      "type": "dimension"
+    },
+    "border.width.divider": {
+      "layer": "semantic",
+      "values": {
+        "*": "@border.width.hairline"
+      },
+      "css": "--border-width-divider",
+      "purpose": "Divider between items.",
+      "example": "Chapter list.",
+      "source": "inventory.json · border contract",
+      "type": "dimension"
+    },
+    "border.width.selected": {
+      "layer": "semantic",
+      "values": {
+        "*": "2px"
+      },
+      "css": "--border-width-selected",
+      "purpose": "Selected tab.",
+      "example": "Chapters tab.",
+      "avoid": "Do not use on cards.",
+      "source": "inventory.json · border contract",
+      "type": "dimension"
+    },
+    "border.style.placeholder": {
+      "layer": "semantic",
+      "type": "strokeStyle",
+      "values": {
+        "*": "@border.style.dashed"
+      },
+      "css": "--border-style-placeholder",
+      "purpose": "Empty space to fill.",
+      "example": "Drop book cover.",
+      "avoid": "Do not use for fields with errors.",
+      "source": "inventory.json · border contract"
+    }
+  }
+}

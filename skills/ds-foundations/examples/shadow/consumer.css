@@ -1,0 +1,10 @@
+/* Exemplo de consumidor. */
+.book-card { box-shadow: var(--elevation-raised); }
+.menu { box-shadow: var(--elevation-dropdown); }
+.dialog { box-shadow: var(--elevation-dialog); }
+.toast { box-shadow: var(--elevation-toast); }
+.book-card:focus-visible { box-shadow: var(--shadow-focus); }
+.legacy-panel { box-shadow: var(--shadow-legacy); }
+
+.book-card:hover { box-shadow: 0 6px 16px rgba(17, 24, 39, 0.12); }
+.popover { box-shadow: 0 10px 30px -6px rgb(0 0 0 / 0.2), 0 2px 4px rgb(0 0 0 / 0.06); }

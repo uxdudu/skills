@@ -1,0 +1,10 @@
+# Typography in Figma
+
+Confirm the file and node from the URL, scope (selection, page, or library), and whether the request is for inventory or parity with code. Use the available connector or API with read access. Text styles and variables are distinct: a style groups text properties and may have fields bound to numeric variables (size, line height, spacing, weight) or string variables (family, font style).
+
+1. Collect text styles with ID, key, name, description, font family and style, size, line height, spacing, and variables bound to each field. Collect typography variable collections with modes and values by mode. Retain IDs even when normalizing names.
+2. Normalize units before comparing with code: percentage line height becomes a number (150% → 1.5); in pixels, divide by size; `AUTO` uses font metrics and is not comparable, so mark it as such. Percentage spacing becomes `em` (−2% → −0.02 em). The font style name (“Semi Bold”) must be mapped to the numeric weight of the family; do not assume the mapping transfers between families.
+3. In scoped text nodes, read the applied style and ranges with mixed styles. Record text with neither style nor variable (unbound), an applied style with overwritten fields (override), and instances overriding component text. Values equal to a style without binding are coincidences, not usage. “Unused on this page” does not mean “unused in the library”.
+4. Deliver `style/key | family and weight | normalized size/line height/spacing | bound variables | observed uses | documentation | gap`. For code parity, add the corresponding style and field-by-field discrepancies. To make changes, preserve the prior state, apply to the correct file, and reread affected styles, variables, and bindings; if only guidance is possible, mark as pending.
+
+Sources: [TextNode](https://developers.figma.com/docs/plugins/api/TextNode/), [TextStyle](https://developers.figma.com/docs/plugins/api/TextStyle/), [variable endpoints](https://developers.figma.com/docs/rest-api/variables-endpoints/).

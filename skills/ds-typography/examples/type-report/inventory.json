@@ -1,0 +1,63 @@
+{
+  "title": "Reading library",
+  "scope": "Teaching example · 1 stylesheet · mobile and desktop modes. The data is not from a real product.",
+  "base": 16,
+  "modes": ["mobile", "desktop"],
+  "files": ["consumer.css"],
+  "tokens": {
+    "font.family.sans": { "layer": "primitive", "type": "fontFamily", "css": "--font-family-sans", "values": { "*": ["Inter", "system-ui", "sans-serif"] }, "faces": [400, 500, 600], "purpose": "Interface and reading family.", "example": "Body, labels, and section headings.", "source": "inventory.json · sample contract" },
+    "font.family.serif": { "layer": "primitive", "type": "fontFamily", "css": "--font-family-serif", "values": { "*": ["Source Serif 4", "Georgia", "serif"] }, "faces": { "min": 200, "max": 900 }, "purpose": "Editorial family for highlights.", "example": "Cover heading.", "source": "inventory.json · sample contract" },
+    "font.size.100": { "layer": "primitive", "type": "fontSize", "css": "--font-size-100", "values": { "*": "0.75rem" }, "purpose": "Step 100 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.size.200": { "layer": "primitive", "type": "fontSize", "css": "--font-size-200", "values": { "*": "0.875rem" }, "purpose": "Step 200 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.size.300": { "layer": "primitive", "type": "fontSize", "css": "--font-size-300", "values": { "*": "1rem" }, "purpose": "Step 300 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.size.400": { "layer": "primitive", "type": "fontSize", "css": "--font-size-400", "values": { "*": "1.25rem" }, "purpose": "Step 400 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.size.500": { "layer": "primitive", "type": "fontSize", "css": "--font-size-500", "values": { "*": "1.5rem" }, "purpose": "Step 500 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.size.600": { "layer": "primitive", "type": "fontSize", "css": "--font-size-600", "values": { "*": "2rem" }, "purpose": "Step 600 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.size.700": { "layer": "primitive", "type": "fontSize", "css": "--font-size-700", "values": { "*": "2.5rem" }, "purpose": "Step 700 of the scale.", "example": "Source for styles.", "source": "inventory.json · sample scale" },
+    "font.weight.light": { "layer": "primitive", "type": "fontWeight", "values": { "*": 300 }, "purpose": "Light weight for large sizes.", "example": "Highlights above 28 px.", "source": "inventory.json · sample contract" },
+    "font.weight.regular": { "layer": "primitive", "type": "fontWeight", "values": { "*": 400 }, "purpose": "Reading weight.", "example": "Body and captions.", "source": "inventory.json · sample contract" },
+    "font.weight.medium": { "layer": "primitive", "type": "fontWeight", "values": { "*": 500 }, "purpose": "Light-emphasis weight.", "example": "Labels.", "source": "inventory.json · sample contract" },
+    "font.weight.semibold": { "layer": "primitive", "type": "fontWeight", "values": { "*": 600 }, "purpose": "Heading weight.", "example": "Section headings.", "source": "inventory.json · sample contract" },
+    "font.line-height.tight": { "layer": "primitive", "type": "lineHeight", "values": { "*": 1.1 }, "purpose": "Display line height.", "example": "Single-line headings.", "source": "inventory.json · sample contract" },
+    "font.line-height.snug": { "layer": "primitive", "type": "lineHeight", "values": { "*": 1.25 }, "purpose": "Heading line height.", "example": "Headings up to two lines.", "source": "inventory.json · sample contract" },
+    "font.line-height.normal": { "layer": "primitive", "type": "lineHeight", "values": { "*": 1.5 }, "purpose": "Reading line height.", "example": "Paragraphs.", "source": "inventory.json · sample contract" },
+    "font.tracking.tight": { "layer": "primitive", "type": "letterSpacing", "values": { "*": "-0.02em" }, "purpose": "Tight spacing for large headings.", "example": "From 24 px.", "source": "inventory.json · sample contract" },
+    "font.tracking.none": { "layer": "primitive", "type": "letterSpacing", "values": { "*": "0em" }, "purpose": "No adjustment.", "example": "Body text.", "source": "inventory.json · sample contract" },
+    "font.tracking.caps": { "layer": "primitive", "type": "letterSpacing", "values": { "*": "0.06em" }, "purpose": "Looser spacing for small uppercase text.", "example": "Uppercase labels.", "source": "inventory.json · sample contract" },
+
+    "text.display": { "layer": "semantic", "type": "typography", "role": "display", "css": "--text-display", "sample": "Reading that goes with you", "values": {
+        "mobile": { "fontFamily": "@font.family.serif", "fontSize": "@font.size.600", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.tight", "letterSpacing": "@font.tracking.tight" },
+        "desktop": { "fontFamily": "@font.family.serif", "fontSize": "@font.size.700", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.tight", "letterSpacing": "@font.tracking.tight" } },
+      "purpose": "Cover heading, one per screen.", "example": "Home page header.", "source": "inventory.json · sample contract", "avoid": "Do not use for section headings." },
+    "text.heading.1": { "layer": "semantic", "type": "typography", "role": "heading", "level": 1, "css": "--text-heading-1", "values": {
+        "mobile": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.500", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.tight" },
+        "desktop": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.600", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.tight" } },
+      "purpose": "Main page heading.", "example": "Article heading.", "source": "inventory.json · sample contract", "avoid": "Do not repeat on the same page." },
+    "text.heading.2": { "layer": "semantic", "type": "typography", "role": "heading", "level": 2, "css": "--text-heading-2", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.400", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Section heading.", "example": "Article sections.", "source": "inventory.json · sample contract", "avoid": "Do not use for field labels." },
+    "text.heading.3": { "layer": "semantic", "type": "typography", "role": "heading", "level": 3, "css": "--text-heading-3", "values": {
+        "mobile": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.300", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.none" },
+        "desktop": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.500", "fontWeight": "@font.weight.semibold", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Subsection heading.", "example": "Card header.", "source": "inventory.json · sample contract" },
+    "text.body": { "layer": "semantic", "type": "typography", "role": "body", "css": "--text-body", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.300", "fontWeight": "@font.weight.regular", "lineHeight": "@font.line-height.normal", "letterSpacing": "@font.tracking.none" } },
+      "documentedValues": { "*": { "fontSize": "15px" } },
+      "purpose": "Body text.", "example": "Article paragraphs and long descriptions.", "source": "inventory.json · sample contract", "avoid": "Do not use in dense table cells." },
+    "text.body-sm": { "layer": "semantic", "type": "typography", "role": "ui", "wraps": true, "css": "--text-body-sm", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.200", "fontWeight": "@font.weight.light", "lineHeight": "@font.line-height.normal", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Secondary interface text.", "example": "Card description.", "source": "inventory.json · sample contract" },
+    "text.caption": { "layer": "semantic", "type": "typography", "role": "caption", "css": "--text-caption", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.100", "fontWeight": "@font.weight.regular", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Captions and metadata.", "example": "Updated date.", "source": "inventory.json · sample contract", "avoid": "Do not use for mandatory instructions." },
+    "text.label": { "layer": "semantic", "type": "typography", "role": "label", "uppercase": true, "css": "--text-label", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.100", "fontWeight": "@font.weight.medium", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Short uppercase labels.", "example": "“New” label.", "avoid": "Do not use in sentences.", "source": "inventory.json · sample contract" },
+    "text.input": { "layer": "semantic", "type": "typography", "role": "input", "css": "--text-input", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "@font.size.200", "fontWeight": "@font.weight.regular", "lineHeight": "@font.line-height.snug", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Text entered in fields.", "example": "Search field." },
+    "text.lead-legacy": { "layer": "semantic", "type": "typography", "role": "body", "css": "--text-lead-legacy", "deprecated": "Replaced by text.body; migrate consumers.", "values": {
+        "*": { "fontFamily": "@font.family.sans", "fontSize": "18px", "fontWeight": "@font.weight.regular", "lineHeight": "28px", "letterSpacing": "@font.tracking.none" } },
+      "purpose": "Legacy opening paragraph.", "example": "Article introduction.", "source": "inventory.json · sample contract", "avoid": "Do not use on new screens." }
+  }
+}

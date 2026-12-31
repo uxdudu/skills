@@ -1,0 +1,8 @@
+/* Exemplo de consumidor. */
+.icon { width: var(--icon-size-md); height: var(--icon-size-md); stroke-width: var(--icon-stroke-default); }
+.badge .icon { width: var(--icon-size-xs); height: var(--icon-size-xs); }
+.nav .icon { width: var(--icon-size-lg); height: var(--icon-size-lg); }
+.icon-button { inline-size: var(--icon-target-default); block-size: var(--icon-target-default); }
+.table .icon-button { inline-size: var(--icon-target-compact); block-size: var(--icon-target-compact); }
+.toolbar .icon { width: 18px; height: 18px; }
+.chip__icon { stroke-width: 1.75; }

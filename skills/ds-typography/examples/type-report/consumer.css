@@ -1,0 +1,21 @@
+/* Exemplo de consumidor. As referências var() seguem os nomes gerados pelo Style Dictionary com expand. */
+.page-title { font-family: var(--text-display-font-family); font-size: var(--text-display-font-size); font-weight: var(--text-display-font-weight); line-height: var(--text-display-line-height); letter-spacing: var(--text-display-letter-spacing); }
+.article h1 { font-family: var(--text-heading-1-font-family); font-size: var(--text-heading-1-font-size); line-height: var(--text-heading-1-line-height); }
+.article h2 { font-size: var(--text-heading-2-font-size); font-weight: var(--text-heading-2-font-weight); line-height: var(--text-heading-2-line-height); }
+.card__title { font-size: var(--text-heading-3-font-size); font-weight: var(--text-heading-3-font-weight); }
+.article p { font-size: var(--text-body-font-size); line-height: var(--text-body-line-height); }
+.dialog__body { font-size: var(--text-body-font-size); line-height: var(--text-body-line-height); }
+.card__text { font-size: var(--text-body-sm-font-size); font-weight: var(--text-body-sm-font-weight); line-height: var(--text-body-sm-line-height); }
+.list__text { font-size: var(--text-body-sm-font-size); line-height: var(--text-body-sm-line-height); }
+.table td { font-size: var(--text-body-sm-font-size); }
+.meta { font-size: var(--text-caption-font-size); line-height: var(--text-caption-line-height); }
+.search input { font-size: var(--text-input-font-size); }
+.intro { font-size: var(--text-lead-legacy-font-size); line-height: var(--text-lead-legacy-line-height); }
+.chip { font-size: var(--font-size-200); }
+
+.promo__title { font-size: 23px; line-height: 30px; font-weight: 700; }
+.price { font: 600 1.125rem/1.2 Inter, sans-serif; font-variant-numeric: tabular-nums; }
+.footnote { font-size: 11px; letter-spacing: 0.2px; }
+@media (min-width: 64rem) {
+  .promo__title { font-size: 2.125rem; }
+}
